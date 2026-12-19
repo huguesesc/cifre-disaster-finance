@@ -1,0 +1,630 @@
+Public Disclosure Authorized
+
+
+
+
+                                                             Mozambique Digital Acceleration Project (P176459)
+                                                                    Implementation Support Mission
+                                                                        November 18 – 25, 2024
+                                                                             Aide Memoire
+
+                                      I.       Introduction
+                               1. A World Bank (WB) team conducted a hybrid Implementation Support Mission (ISM)1 to Maputo,
+                               Mozambique, during November 18 to 25, 2024, to review implementation of activities under the
+                               Mozambique Digital Acceleration Project (P176459). The mission met with representatives from the Ministry
+                               of Transport and Communications (MTC), the Ministry of Science, Technology and Higher Education
+Public Disclosure Authorized
+
+
+
+
+                               (MCTES), the Ministry of Education and Human Development (MINEDH), the Mozambique National Institute
+                               of Communications (INCM), the Universal Service and Access Fund (FSAU), the National Institute of
+                               Electronic Government (INAGE), the National Institute of Information and Communication Technologies
+                               (INTIC), the Centre for Research and Technology Transfer for Community Development (CITT), the Institute
+                               of Open and Distance Education (IEDA), the National Authority for Professional Education (ANEP), the
+                               National Roads Administration (ANE), the National Agency for Geospatial Development (ADE) and wishes to
+                               express their appreciation for all participants for their availability and engagement throughout the mission. This
+                               Aide Memoire (AM) was discussed at the wrap up meeting on November 25, 2024. The final version of this AM
+                               was endorsed by WB management and can be publicly disclosed, in line with the World Bank’s Access to
+                               Information Policy.
+
+
+                                      II.      Overall Project Performance
+Public Disclosure Authorized
+
+
+
+
+                                   Key project Data: Mozambique Digital Acceleration Project (MDAP), P176459
+                                   PDO: To increase digital adoption and inclusion, and to support selected foundations for accelerated digital transformation
+                                   Date signed:       Effectiveness Date:     Closing date: July 31, 2028
+                                   August 26, 2022 November 8, 2022
+                                   Total amount IDA: $200M                    Disbursed IDA: $65.5M, 33%         Undisbursed IDA: $134.26M, 67%2
+
+
+                                      III.     Overall Project Implementation Status
+                                   Key Project Ratings                                                   Previous (April 2024)           Current (Nov 2024)
+                                   Progress towards achievement of PDO                                   Satisfactory                    Moderately Satisfactory
+
+                                   Overall Implementation Progress (IP)                                  Moderately Satisfactory         Moderately Satisfactory
+Public Disclosure Authorized
+
+
+
+
+                                   Component 1: Digital Access and Inclusion                             Satisfactory                    Moderately Satisfactory
+                                   Component 2: Foundations for Accelerated Digital                      Satisfactory                    Moderately Satisfactory
+                                   Transformation
+                                   Component 3: Project Management, Institutional Coordination           Moderately Satisfactory         Moderately Satisfactory
+                                   and Citizen Engagement
+                                   Component 4: Contingent Emergency Response Component                  Satisfactory                    Moderately Satisfactory
+                                   (CERC)
+
+                               1
+                                 The mission was led by Anne-Elisabeth Costafrolaz (Digital Development Specialist, Task Team Leader) and comprised Cecilia
+                               Paradi-Guilford (Senior Digital Development Specialist, co-Task Team Leader), Emmanuel Taban (Senior Transport Specialist, co-
+                               Task Team Leader), André Loureiro (Senior Economist), Ana Menezes (Senior Education Specialist), António Chamuço (Senior
+                               Procurement Specialist), Sheila Pene (Financial Management Specialist), Sofia Alexandra Da Silva Antunes (Senior Environment
+                               Specialist), Mario Rizzolio (Social Development Specialist), Helton Chigamane Sociado Huo (Environment Engineer), Juliana Arsenio
+                               Come (Social Development Specialist), Jaqueline Pateguana (Cyber Security Consultant), Suzana Ruas (Digital Development
+                               Consultant), Pedro Chilenge (Transport Consultant), Sadya Yunus Makda (Transport Consultant) and Marina Mwanga (Team
+                               Assistant).
+                               2
+                                 The figures do not sum up to 100% because of the conversion rate between USD and SDR.
+                                                                                                                                                Page 1 of 12
+ Financial Management                                               Satisfactory                 Moderately Satisfactory
+ Project Management                                                 Moderately Satisfactory      Moderately Satisfactory
+ Environmental and Social Risk                                      Moderately Satisfactory      Moderately Satisfactory
+ Procurement                                                        Satisfactory                 Satisfactory
+ Monitoring and Evaluation                                          Moderately Satisfactory      Moderately Satisfactory
+
+
+    A. Summary of Project Status
+2. Current project performance status: Although disbursements have slightly increased from 28% in May
+2024 to 33% in November 2024, and although there has been notable progress in the advancement of
+procurement activities, progress in terms of results on the ground is still lagging behind after two years of
+implementation. Most of the activities for which procurement has been completed are still at an early stage of
+implementation, while contracts have yet to be signed for more than 15 important activities. As a result, the
+Project Development Objective (PDO) rating has been downgraded from Satisfactory (S) to Moderately
+Satisfactory (MS), as have the ratings for the individual project components. However, the WB team welcomes
+the enhanced performance of the Project Implementation Unit (PIU) and the advancement of key contract
+awards, and expects the PDO and Implementation Status ratings to be upgraded to Satisfactory at the next ISR
+if results increase significantly and disbursements continue to advance, as expected in 2025. Projected
+disbursements for the implementation of activities (excluding the CERC) are US$18M up to June 2025 and a
+further US$40M up to December 2025, with expected results in terms of improved rural coverage (subsidies for
+telecom towers in rural areas), enhanced digital inclusion (investments for the Community Multimedia Centers,
+launch of the digital device scheme and digital literacy campaigns, Coding4Girls program) and enhanced ability
+to use ICT in the education sector (connectivity for universities through MoRENet, connectivity and equipment
+for schools and distance learning centers). The project remains on track to achieve the PDO.
+3. Prioritization of activities: As the PIU, in coordination with all beneficiary institutions (BIs), is in the process
+of finalizing the Annual Work Plan and Budget (AWPB) for 2025, the mission reiterated the need for the various
+BIs to further prioritize their activities for 2025 and focus on those that would have the greatest impact,
+particularly for external beneficiaries, and to ensure enhanced synergies between initiatives carried out by
+different ministries and the achievements of expected results under the project. The project involves no fewer
+than 12 BIs, and the conflicting priorities led to greater complexity, which impacted on implementation as the
+number of activities requested created a significant bottleneck in procurement. A prioritization exercise was
+carried out during the mission to ensure that the PIU procurement team had clear guidelines on which activities
+to prioritize due to their greater expected impact. In addition, the mission reviewed the new activities proposed
+for 2025, with a view to significantly reducing their number. It was emphasized that all activities must be fully
+aligned with the project's objectives and indicators, as well as with the Government’s Internet for All agenda,
+and that no new activities should be accepted that are not included in the initial list of activities in the financing
+agreement, particularly for institutions that have fallen behind in the implementation of their respective ongoing
+activities. MTC and MCTES are also encouraged to convene the Project Steering Committee and validate the
+AWPB for 2025 as soon as possible. Finally, the mission also highlighted the importance of ensuring, across the
+portfolio as a whole, steady progress in project implementation. Advancing on the most important and significant
+activities in this project will not only contribute to its success but also demonstrate effective use of funds,
+supporting broader portfolio objectives and reducing the likelihood of project fund being reallocated.
+4. Proposed restructuring: The project continues to see notable differences in delivery across BIs, with some
+sub-components (e.g. 1.2 - Enabling environment for digital investment, inclusion and resilience and 2.1 -
+Digital infrastructure and equipment for government) making more progress than others (e.g. 1.3 - Digital
+inclusion initiatives and 2.2 – Cybersecurity and Data Protection). While more hands-on support will be
+provided to BIs lagging behind to accelerate implementation of their respective activities, the mission also agreed
+on the need to restructure the project, de-prioritizing sub-components that are not progressing in terms of
+disbursements, and allocating more resources to activities that can be easily scaled up and lead to faster impact.
+The restructuring would not affect the project's PDO or theory of change, but would result in a reallocation of
+                                                                                                        Page 2 of 12
+funds between subcomponents, with adjustments for related indicators. In particular, this would imply more
+budget for investments in community access points, connectivity and IT equipment for government institutions
+and schools, and emergency telecommunications equipment and quality of service monitoring, versus reduced
+budget for digital skills training and cybersecurity investments. Likewise, a significant budget was allocated for
+establishing and operationalizing the Data Protection Office over a six-year period; however, these activities
+cannot proceed as the creation of the office is still contingent on the passage of the Data Protection Law, and
+therefore, some of the budget may be reallocated to other activities. The proposed restructuring is scheduled for
+completion in March 2025.
+    B. Status of Project Components
+Component 1 - Digital Access and Inclusion
+5. 1.1 - Enabling environment for the telecom sector: The mission noted progress on (i) emergency
+telecommunications equipment, with the contract signed and the equipment installation scheduled for
+completion in March 2025, which will help increase the resilience of emergency communications, and (ii) the
+legal and regulatory assistance for INCM to improve the enabling environment for telecommunications with a
+focus on competition, spectrum management and infrastructure sharing, for which the contract has been signed.
+Procurement is expected to be completed shortly for a number of other activities, including the software and
+equipment for the big data platform, the implementation of a crowdsourcing-based platform for internet quality
+of service (QoS) assessment, a technical assistance (TA) on price indices for telecommunications services, and
+a study to examine the feasibility of installing Internet exchange points (IXPs) in the North and Central regions.
+The two main activities delayed for this sub-component involve coordination between INTIC and INCM: the
+TA to support the development of the national Digital Transformation Strategy, and the consultancy for the
+implementation of a national survey on the use of digital services, with operational support from the National
+Statistics Institute (INE). The mission stressed the need to finalize the Terms of Reference (TORs) for these two
+activities by December 2024 at the latest, as those have been delayed by several months now. Moving forward
+with the preparation of the Digital Transformation Strategy, in particular, will be key to achieve a more coherent
+approach to digital initiatives and reduce the risk of multiplying disparate and dispersed efforts.
+6. 1.2 - Digital connectivity and access in rural areas. The infrastructure mapping and rural digital connectivity
+feasibility study is underway, and progress has been made on identifying the areas to be covered by the project
+(see map in Annex 4, INCM to confirm the areas by December 15) and on approaches to leverage private capital
+investment. The study includes support for the preparation of the tender documents, so it is expected that the
+tender for investments in rural connectivity (US$40M) will be launched in the first half of 2025. Discussions are
+still ongoing with FSAU regarding the recruitment of a universal service operator. The study notes that (i)
+currently 42% of sites financed by FSAU are inactive due to operator abandonment, (ii) some are in profitable
+areas that would not require the use of universal service funds to ensure coverage, and this therefore requires a
+paradigm shift, in terms of site selection and business model, with more market-based approaches encouraging
+private capital investment and creating new market dynamics. With regard to the Community Multimedia
+Centres (CMC), which function as digital inclusion, education and community development centres, the
+procurement for the provision of furniture and ICT equipment is being completed for almost all lots. Following
+visits by the PIU's Environmental and Social team to several CMCs, it was determined that minor rehabilitation
+works should be carried out to ensure readiness before the equipment is installed and CITT is finalizing the
+TORs to hire contractors to carry out these rehabilitation activities. CITT is now also benefiting from a
+consultancy to help it design a sustainable business model for the CMCs and digital plazas, including on the
+basis of an international benchmarking of the success and challenges of this type of community centres.
+7. 1.3 - Digital inclusion initiatives: The rate of disbursement for this sub-component remains very low. The
+mission highlighted significant delays in the procurement of (i) TA for the development of the Digital Inclusion
+Strategy and Action Plan, and (ii) the feasibility study for digital literacy campaigns. These two activities are on
+the critical path for the subcomponent as they will inform US$20M of investments, and the mission reiterated
+to INAGE and MCTES the need to expedite proposal evaluations as a matter of urgency. The mission also
+stressed the urgency of finalizing by the end of December 2024 the TORs for MCTES programs dedicated to
+
+                                                                                                     Page 3 of 12
+girls (Coding4Girls) and people with disabilities, with MCTES encouraged to be more ambitious and increase
+the number of beneficiaries for these activities to reach scale. With regard to digital devices for the population
+as a whole, and women and young people in particular, the contract for the consultancy to design the program
+has been signed, and the TA will examine how the ProEnergia+ Grant Facility (P175295) could be used to
+manage financing windows for digital devices, as such an approach would speed up procurement while
+promoting synergies between digital and off-grid solar energy. Other activities for which TORs have been
+approved and for which procurement is due to begin include CITT's community radio programs to raise
+awareness of the benefits associated with using digital services, training for CMC coordinators (who will act as
+digital ambassadors in the communities) and CMC IT staff, and harmonization of ICT training manuals.
+Component 2 - Foundations for Accelerated Digital Transformation
+8. 2.1 - Core digital infrastructure for the Government: Since the last mission, significant progress has been
+made on the MTC's ‘’quick wins’’, namely (i) IT equipment for the paperless cabinet, (ii) IT equipment to
+support the digitalization of MTC, and (iii) the videoconferencing room for MTC, with implementation for all
+three of them scheduled for completion by December 2024. In addition, procurement for the feasibility study for
+the extension of the Government Communications Network (GovNet) has progressed, albeit rather slowly due
+to repeated postponements of evaluation dates, and the combined technical and financial evaluation report is due
+to be sent to the Bank by December 13. INAGE has submitted TORs for the reinforcement of the power supply
+to the Maluana government data centre, but the Bank insisted that they work closely with the ProEnergia+ EDM
+PIU to ensure the quality of the technical specifications. Finally, all activities of ADE progressed well, including
+the provision of digital services and IT equipment and the renewal of ArcGIS licenses.
+9. 2.2 - Cybersecurity and data protection: The rate of disbursement for this sub-component remains very
+low, as only training activities and workshops have been implemented. Five consultants have also been recruited
+to strengthen INAGE's and INTIC's internal capacities in network security, digital application and platform
+security, and cybersecurity, and a senior legal specialist is now supporting INTIC thanks to project financing.
+The recruitment of two data protection specialists for INTIC has also been launched. The mission underlined the
+need to ensure timely completion of procurement for (i) the legal assistance on cybersecurity, data protection
+and cybercrime for INTIC, (ii) TA to strengthen the institutional capacity of the Government and Academic
+Computer Security Incident Response Teams (CSIRT), (iii) consulting services for the assessment and mapping
+of national telecommunications critical infrastructure and design of a CSIRT in the telecommunications sector,
+(iv) TA to define an architecture for the national CSIRT ecosystem, and (v) cybersecurity awareness campaigns
+for the general population. The remainder of this subcomponent's activities, including the operationalization and
+equipping of CSIRTs, will depend on the completion of these activities. The mission also noted that activities
+relating to data protection, including the establishment of the Data Protection Office, must be prioritized, which
+requires rapid adoption of the Data Protection Law and a general strengthening of the legal and regulatory
+framework.
+10. 2.3 - Digital technology adoption and skills development in the education sector:
+a) With regard to primary and secondary education, the recruitment of a consultant to support MINEDH has
+been blocked for months (due to an initially negative due diligence for the first candidate) and the mission
+stressed the need to complete the evaluation report and document all stages. It was explained that not doing so
+would result in mis-procurement. Procurement has started for a digital skills gap analysis and development of
+an institutional capacity building plan for MINEDH, one of the deliverables being a tailored capacity building
+plan for different groups including MINEDH IT technicians, other MINEDH staff and teachers/tutors. The
+mission encouraged MINEDH to rapidly finalize the TORS for (i) the digitalization of the content of modules
+for the Secondary Distance Education Program - 2nd Cycle (PESD2), for which the mission stressed the need
+to ensure alignment with the same activity financed by MozLearning (P172657) for PESD1, (ii) implementation
+of videoconferencing rooms for MINEDH, Provincial Education Directorates (DPEs) and Teacher Training
+Institutes (IFPs), and (iii) IT equipment for IFPs and Núcleos Pedagógicos, which still require some work on
+technical specifications for intended use, and modalities for the inventory system and equipment maintenance.
+Following a meeting with MINEDH on October 10, the WB has advanced discussions with two UN agencies,
+
+                                                                                                     Page 4 of 12
+UNICEF and the International Telecommunication Union (ITU), on the Giga initiative3 for mapping and
+assessing school connectivity, with a Memorandum of Understanding being finalized. The mapping will form
+the basis for planned investments in broadband connectivity and IT equipment for schools, identifying groups
+of schools to be connected under the WB digital and education projects.
+b) With regard to the higher education sector, the mission confirmed that the priority is the purchase of more
+bandwidth through the Research and Education Network (MoRENet) for universities and educational
+institutions (for the backbone and last mile segments) for US$7.5M to complement the impact of the
+Improvement of Skills Development in Mozambique Project (MozSkills, P167054). The technical specifications
+have been finalized and the mission recommended the PIU to proceed rapidly with the launch of the tender,
+using similar bidding documents prepared for the MozSkills project to speed up the process. Procurement is
+underway for the TA to revise INAGE/MoRENet's business plan in order to improve its sustainability. With
+regard to consultancy services to support ANEP in improving and upgrading the electronic vocational training
+information management system (SEGI) platform, the evaluation of proposals is currently being finalized.
+Component 3 - Project Management, Institutional Coordination and Citizen Engagement
+11. Project Management Unit (PIU): The PIU was significantly expanded in 2024 with the recruitment of two
+Component Managers, a Procurement Specialist, a Procurement Assistant, Environmental and Social Specialists,
+a Monitoring and Evaluation Officer and a Senior Accountant, and this is beginning to bear fruit with
+significantly greater capacity to implement the project observed over the past few months. It is now essential to
+(i) urgently complete the recruitment of the Operations Manager who will be key to ensuring more effective
+project management and coordination with stakeholders, noting that the WB team has concerns about the
+ongoing recruitment and reminds the client of the need to ensure a fully transparent and documented process;
+(ii) ensure reinforced supervision by the Project Coordinator and close monitoring of performance to ensure that
+all new staff are fully able to contribute to the project. The mission recommended that the PIU commit to (i)
+ensuring more regular follow-up with BIs, particularly for those whose activities are lagging furthest behind, (ii)
+optimizing the online activity tracker to enable easier visualization of progress and delays in implementing
+activities, and (iii) developing a system for monitoring contract implementation. Finally, building on the
+planning workshop with all BIs that took place in September 2024, it was noted that the PIU should continue to
+encourage greater collaboration between institutions, as BIs work largely in isolation on their respective
+activities, and engage more systematically in communication and citizen engagement activities.
+12. Institutional capacity building: The training plans for all BIs are already underway, and BIs were
+encouraged to finalize all logistical arrangements for the remaining trainings by December 2024 so they can
+utilize the budgets allocated for training under the 2024 plan. In addition, for 2025, training courses relating to
+digital transformation, cybersecurity and cloud computing, in which several institutions have expressed interest,
+will be aggregated to cater to the needs of various BIs simultaneously. A study tour to Rwanda for project BIs
+will also be organized, with a focus on the digital inclusion initiatives implemented there. As highlighted in
+previous missions, ensuring clarity in the ownership of activities, particularly those involving multiple BIs,
+would also significantly contribute to accelerating implementation.
+13. Coordination with other projects: The mission stressed the importance of ensuring coordination with other
+projects that share complementarities with MDAP and together form a comprehensive package to stimulate
+digital transformation in Mozambique. These include ProEnergia+, which includes a US$10M component
+aimed at improving internet access in underserved areas, building on synergies with the energy sector, and the
+Digital Economy and Governance Project (EDGE, P172350), which aims to improve public services through
+digital technologies, strengthen data governance, and build digital skills and capacity within government. To
+ensure this, the MDAP PIU Component 1 Manager has been tasked with supporting the development of the
+broadband activities under ProEnergia+, and the Component 2 Manager will have regular meetings with the
+EDGE PIU within INAGE. Finally, the Environmental and Social Specialists in the MDAP PIU are now working
+closely with the ProEnergia+ PIU based at FUNAE to harmonize environmental and social requirements across
+projects. On the education side, coordination is also happening with the MozSkills, MozLearning and Integra
+
+3
+    https://giga.global/
+                                                                                                    Page 5 of 12
+projects to ensure that investments in connectivity and equipment under MDAP are complemented by sector-
+specific accompanying measures (teacher training, content development, governance, etc) so that they translate
+into the integration of ICT into the learning and teaching process and improved education outcomes.
+14. Monitoring and Evaluation (M&E): The PIU completed the mapping for the Geo-Enabling initiative for
+Monitoring and Supervision (GEMS) and worked on an M&E plan to fill gaps in data availability. It has been
+agreed that (i) the PIU will finalize the M&E plan incorporating the WB's comments, (ii) the PIU, in
+collaboration with the BIs, will review the definition and sources of project indicators so that they can be possibly
+adjusted during the proposed project restructuring, and (iii) the PIU will ensure that all BIs are aware of the data
+collection requirements for the project.
+Component 4 – Contingency Emergency Response Component (CERC)
+15. The mission stressed the need to close the CERC roadwork activities as soon as possible. ANE reported
+overall physical progress of 92% and financial progress of 78%. At provincial level, out of 21 roadworks
+contracts, 9 have been completed (42.8%) and at municipal level, out of 8 contracts, 5 have been completed
+(62.5%). Delays in some works are attributed to interruptions caused by non-compliance with protocols and
+occupational health and safety policies, following accidents in June and July 2024 (see below for details).
+Supervision reports have been regularly submitted by the supervision consultants, with only the October report
+for the Central and Northern regions still pending. ANE confirmed that all works will be completed by December
+2024, and the WB team stressed the importance of timely payments and contracts closure.
+      C. Environmental and Social (E&S) Risks
+16. Digital part of the project: The E&S performance remains rated as Moderately Satisfactory (MS), with the
+E&S risk categorized as Substantial (S). The provisions of the Environmental and Social Commitment Plan
+(ESCP) are being implemented in accordance with the defined milestones. The recruitment of the Social
+Specialist, which was still pending during the last ISM, was finalized in August 2024. The PIU has been
+submitting timely Quarterly Performance Reports. The Grievance Redress Mechanism (GRM) is under
+operationalization, and the project GRM Manual was reviewed and approved by the Bank. Multiple grievance
+submission channels are available, including an electronic platform4, a hotline, complaint boxes, WhatsApp
+messaging, USSD, and email. The PIU has submitted TORs to the Bank for the dissemination of the GRM and
+for training the Focal Points responsible for its operation, which are currently under review by the Bank. To
+date, only one complaint has been submitted (on November 11, 2024), regarding procurement, and it is being
+addressed by the PIU. The development and implementation of the GBV Assessment and Action Plan are
+delayed, as it should have been finalized in February 2023. This delay is attributed to the late recruitment of the
+Social Specialist. TORs for the GBV Assessment and Action Plan are to be submitted to the Bank by December
+12, 2024, while the TORs for engaging MDAP's stakeholders and affected parties are under review by the Bank.
+17. CERC: One severe and two serious accidents occurred on the CERC activities implemented by ANE, on
+June 6 and 7 and July 20, 2024, respectively. These accidents involved three project workers, resulting in two
+lost-time injuries and one fatality. The first accident involved a bulldozer operator who suffered burns to his face
+and upper right arm while inspecting the bulldozer's overheated radiator. In the second accident, a truck failed
+to brake and ended up crushing the legs of a company worker who was lying on the floor resting (outside the
+road), resulting in injuries. In the third accident, a third party's vehicle collided with a flagman, who lost his life.
+Thereafter, regular meetings were held between the WB and ANE. ANE was asked to identify sites that did not
+comply with environmental and safety requirements. For the six sites where several E&S deficiencies had been
+identified, works were suspended on August 5, 2024. A joint visit to the six sites by the WB and ANE took place
+the week of September 18, to assess the extent to which corrective measures had been implemented. The
+suspension of works was lifted only when ANE was able to prove that the minimum conditions for resuming the
+works had been implemented, on November 5, 2024. The updated action plan for the six critical sites was
+reviewed during the ISM. While most of the activities and measures have already been implemented, some are
+still behind schedule. In particular, it was suggested that each region or province should identify a company
+
+4
+    https://ola.padim.gov.mz/
+                                                                                                         Page 6 of 12
+capable of managing hazardous waste, in order to make this activity more efficient and cost-effective. In
+addition, it was recommended (i) to submit all ongoing incident investigation reports and corrective action plans
+in accordance with the ESIRT process; (ii) to provide a list of borrow pits used under the CERC, indicating those
+whose environmental licenses are up to date and those whose licenses have expired, as well as an action plan to
+resolve the problem ; (iii) ensure that all vehicles, equipment and machinery used are checked and inspected
+daily to ensure safety; and (iv) report on the implementation of the action plan on a weekly basis, providing
+evidence of all actions completed and outlining the strategy for remedying any delayed action.
+    D. Financial Management
+18. The mission reviewed the project FM arrangements and consequently, the project performance has been
+downgraded to Moderately Satisfactory (MS) given that: (i) Statements of Expenditures (SOEs) are not
+submitted timely; (ii) at the time of this mission, the designated account had been inactive for 5 months despite
+the DFIL requiring monthly documentation; and (iii) the need to provide adequate documentation to support
+project expenditures following the most recent FM supervision and audit findings. The project unaudited interim
+financial reports (IFRs) for the quarter ended September 30 were submitted to the WB timely; however, they
+were not accepted due to discrepancies in the presentation of the IFR. The first audited financial statement of
+the project fiscal year ended December 31, 2023, was not submitted on time, as it was done on October 7, 2024,
+3 months past the due date. The auditor issued an unqualified audit opinion on the financial statements. The
+auditors raised some internal control issues in their Management Letter, including the following: (i) lack of
+accounting software to record and monitor transactions; (ii) expenditures not duly justified.
+    E. Procurement
+19. The mission reviewed the progress of project implementation and is satisfied with the overall progress of
+implementation, while recognizing that there are still challenges in implementing a project with numerous
+beneficiary agencies. Challenges include the beneficiaries' quality preparation of their respective TORs and
+Technical Specifications before the procurement process can be initiated. It has been noted that the limited
+quality of these, is a key reason for a delayed launch of project activities, requiring several iterations with the
+beneficiary agencies, before the TORs/Specifications can be considered adequate for the procurement process.
+The use of an agreed template with key mandatory sections for the ToRs is essential, and the template should be
+circulated to all beneficiaries, as previously noted. In particular, it should be made clear that Technical
+Specifications should not include brand names or other proprietary information.
+20. It was also noted that the evaluation of bids and proposals is a lengthy exercise and that recurring delays
+with regards to evaluations were observed, especially for Subcomponents 1.3, 2.1 and 2.2, mainly due to the
+lack of availability of Evaluation Committee members. It is therefore of the utmost importance that the
+beneficiary agencies nominate qualified and readily available members, and for the PIU to ensure due follow-
+up.
+21. Finally, the quality and completeness of the information contained in STEP remains a matter of concern. It
+was reiterated that STEP should be used in real time, in order to capture implementation progress and avoid
+lagging indicators. The PIU should regularly discuss activities with beneficiary agencies and agree on the timing
+of their contribution submission or make an associated update to the procurement plan to avoid red flags.
+The table in Annex 1 summarizes the actions agreed during this mission and the associated completion deadlines.
+
+Annex 1: Actions to be undertaken
+
+Theme              Agreed Actions                                           Responsible Party      Timeline
+Project            Complete recruitment of the Operations Manager           PIU                    Dec 20, 2024
+Management
+and                Complete evaluations of all PIU members for 2024         PIU                    Jan 20, 2025
+Coordination
+                                                                                                   Feb 28, 2025
+                                                                                                    Page 7 of 12
+              Optimize the online activity tracker to enable easier          PIU
+              visualization of progress and delays in implementing
+              activities, and develop a system for monitoring contract
+              implementation
+Component 1   Finalize the TORs for (i) the National Digital                 INTIC + INCM       Jan 15, 2024
+              Transformation Strategy, and (ii) the national survey on
+              the use of digital services                                                       March 30,
+                                                                                                2024
+              Agree on the approach and finalize the bidding documents
+              for the rural connectivity investments                         INCM + FSAU
+                                                                                                Feb 15, 2025
+              Complete procurement for (i) TA for the development of
+              the digital inclusion strategy and action plan, and (ii) the
+                                                                             INAGE/MCTES +
+              feasibility study for digital literacy campaigns
+                                                                             PIU                Dec 20, 2024
+              Finalize TORs for MCTES programs dedicated to girls in
+              schools (Coding4Girls) and people with disabilities            MCTES
+Component 2   Complete procurement for the feasibility study for the         INAGE + PIU        Feb 15, 2025
+              extension of the Government Communications Network
+
+              Complete procurement for (i) the legal assistance on
+              cybersecurity, data protection and cybercrime for INTIC,       INAGE/INTIC/INCM   Feb 29, 2025
+              (ii) TA to strengthen the institutional capacity of the        + PIU
+              Government and Academic Computer Security Incident
+              Response Teams (CSIRT), (iii) consulting services for the
+              assessment and mapping of national telecommunications
+              critical infrastructure and design of a CSIRT in the
+              telecommunications sector, (iv) TA to define an
+              architecture for the national CSIRT ecosystem
+                                                                             MINEDH/MTC +
+              Complete recruitment of a consultant to support MINEDH         PIU                Dec 20, 2024
+
+              Launch procurement for (i) the purchase of more
+              bandwidth through the Research and Education Network
+              (MoRENet) for universities and educational institutions,       PIU                Jan 15, 2024
+              (ii) the digitalization of content for PESD2), (iii)
+              implementation of videoconferencing rooms for
+              MINEDH, DPEs and IFPs, and (iv) IT equipment for IFPs
+              and Núcleos Pedagógicos
+CERC          Complete all roadworks and close all contracts                 ANE                Dec 31, 2024
+E&S Risks     Launch activities for the dissemination of the GRM and         PIU                March 15, 2025
+              for training the Focal Points responsible for its operation
+                                                                             PIU                June 30, 2025
+              Finalize GBV Assessment and Action Plan
+                                                                             PIU                Throughout
+              Conduct E&S screening of activities                                               implementation
+
+Financial     Finalized FY25 Annual Work Plan and Budget                     PIU                Dec 31, 2024
+Management
+              Submit the statement of expenditures monthly                   PIU                Throughout
+                                                                                                implementation
+              Have the accounting software fully operational
+                                                                             PIU
+                                                                                                Dec 31, 2024
+
+
+
+
+                                                                                                 Page 8 of 12
+        Annex 2: Actions from last ISM
+
+Theme          Agreed Actions                                                    Responsible   Timeline        Status
+                                                                                 Party
+Project        Complete pending PIU recruitments: Operations Manager             PIU           June 28, 2024   Delayed (for
+Management     and Social Specialist                                                                           Operations Manager)
+and
+Coordination   Restart regular meetings with beneficiary institutions                                          Ongoing
+                                                                                 PIU           May 24, 2024
+
+               Develop KPIs for MDAP PIU to track performance                    PIU           May 24, 2024    Completed
+
+               Launch tender for hiring of a consultancy firm to support         PIU           June 14, 2024   Delayed
+               with project communications
+
+                                                                                               May 31, 2024    Completed
+               Organize a workshop with all BIs to clarify procurement           PIU
+               processes, E&S instruments and FM requirements
+
+               Enhance M&E implementation (including plans to fill in                          May 31, 2024    Ongoing
+                                                                                 PIU
+               data gaps)
+
+Component 1    Complete procurement for (i) emergency telecom                    PIU           July 15, 2024   Completed for (i),
+               equipment, (ii) legal and regulatory TA for INCM, (iii) big                                     (ii), (iv), (v), and
+               data platform, (iv) furniture and equipment for CMCs, (v)                                       (vii). Delayed for (iii)
+               sustainability study for CMCs and digital plazas, (vi) TA for                                   and (vi)
+               Digital Inclusion and Action Plan, (vii) feasibility study for
+               digital device scheme
+
+                                                                                 INCM          May 31, 2024
+               Finalize TORs for (i) crowdsourcing-based platform for                                          Completed
+               QoS monitoring, (ii) drive test system for QoS monitoring,
+               (iii) feasibility study for national satellite program, (iv) TA
+               on price indices
+                                                                                               May 24, 2024
+                                                                                 INTIC                         Completed
+               Finalize TORs for feasibility studies on IXPs
+                                                                                               May 31, 2024    Completed
+               Finalize TORs for (i) training of CMC Coordinators and IT
+               staff and (ii) awareness radio programs                           CITT
+                                                                                               June 07, 2024
+               Finalize TORs for (i) the recruitment of a universal service
+               operator for FSAU currently non-operational sites and (ii) a                                    Ongoing
+                                                                                 FSAU
+               platform for monitoring FSAU sites
+
+               Finalize TORs for MCTES programs dedicated to girls                             June 07, 2024
+               (Coding4Girls) and people with disabilities (digital devices      MCTES                         Delayed
+               and physical signage in public access points)
+
+               Finalize approach and TORs for (i) National Digital                             May 31, 2024
+               Transformation Strategy, (ii) national survey on usage of         INCM +                        Delayed
+               digital services                                                  INTIC
+                                                                                               May 24, 2024    Completed
+                                                                                 INAGE +
+               Finalize TORs for digital literacy feasibility study
+                                                                                 CITT +
+                                                                                 INCM
+Component 2    Complete procurement for (i) IT equipment for the Cabinet         PIU           July 15, 2024   Completed for (i),
+               paperless, (ii) IT equipment in support of MTC’s                                                (ii), (iii), (vii)
+               digitalization, (iii) videoconferencing room for MTC, (iv)
+
+                                                                                                                  Page 9 of 12
+                GovNet feasibility study, (v) TA for the Gov CSIRT and the                               Delayed for (iv), (v),
+                academic CSIRT, (vi) legal assistance for INTIC, (vii)                                   (vi) and (viii)
+                recruitment of cyber specialists for INTIC and INAGE,
+                (viii) MINEDH consultant
+
+                Initiate procurement for (i) digital services and IT                                     Completed
+                equipment, (ii) renewal of ArcGIS licenses for ADE, (iii)
+                                                                               PIU       May 24, 2024
+                consultancy services for the assessment and mapping of
+                national critical telecommunications infrastructures for the
+                establishment of a telecoms sector CSIRT, (iv) technical
+                assistance to help strengthen cybersecurity measures for
+                MTC institutions, (v) cybersecurity awareness campaigns
+                for the general population, (vi) consultancy services to
+                support ANEP with the improvement and upgrade of the
+                TVET SEGI platform                                                                       Completed
+                                                                               INTIC     May 24, 2024
+                Finalize TORs for (i) TA to define an architecture for the
+                national CSIRT ecosystem, and (ii) recruitment of two data
+                protection specialists for INTIC
+
+                Finalize TORs for (i) a digital skills gap analysis and                                  Completed for (i).
+                develop of an institutional building plan, (ii)                                          Delayed for (ii) and
+                                                                               MINEDH    May 31, 2024
+                videoconferencing rooms for the Provincial Directorates of                               (iii)
+                Education (DPEs) and Teacher Training Institutes (IFPs),
+                and (iii) the mapping and connectivity assessment of
+                schools.
+
+                                                                                                         Completed for (ii)
+                Finalize TORs for (i) for energy + dark fiber to the Maluana
+                                                                               INAGE     May 31, 2024    and (iii)
+                data center, (ii) purchasing more bandwidth for MoRENet
+                and (iii) TA to revise INAGE/MoRENet’s business plan
+                                                                                                         Delayed for (i)
+Institutional   Launch tenders for firms to implement training plans for       PIU       June 15, 2024   Mostly completed
+capacity        2024                                                                                     (only few trainings
+building                                                                                                 pending)
+CERC            Complete financial analysis to see if works for Quissico       ANE PIU   May 20, 2024    Completed
+                municipalities can be included
+                                                                               ANE       Oct 31, 2024    Delayed
+                Complete implementation of all CERC activities
+                                                                                                         Completed
+                Organize monitoring mission to visit sites                     ANE/WB    Aug 30, 2024
+E&S Risks       Update the Project's Operations Manual on the E&S Section      PIU       July 31, 2024   Completed
+
+                Complete the recruitment of the Social Specialist              PIU       June 28, 2024   Completed
+
+                Develop TORs for the consultancy to prepare e-Waste            PIU       June 30, 2024   Completed
+                Protocols
+                                                                               PIU       July 31, 2024   Completed
+                Develop TORs for a Consultancy to Facilitate an ESF
+                training to all Project implementing partners                  PIU       June 30, 2024   Completed
+
+                Operationalize SEA/SH-sensitive GRM                            PIU       June 30, 2024   Completed
+
+                Sign GBV/SEA/SH CoC
+
+
+
+                                                                                                           Page 10 of 12
+Annex 3: List of key counterparts met
+ NAME                         POSITION                                             INSTITUTION
+
+ Horacio Parquinio            National Director of Communications                  MTC
+ Moutinho Bitone              Technician                                           MTC
+ Eusébio Oreste               Engineer                                             MTC
+ José Sambo                   Director Nacional de TICs                            MCTES
+ Vilton dos Santos            Deputy Director                                      MCTES
+ Fernando Ketulo              Technician                                           MCTES
+ Mahalana Chipanga            Technician                                           MCTES
+ Gércio Janela                Technician                                           MCTES
+ Vilson Pereira               Cybersecurity Engineer                               INCM
+ Socrates Titoce              Officer                                              FSAU
+ Sergio Mapsanganhe           Deputy General Director                              INAGE
+ Lino Chico                   GovNet National Director                             INAGE
+ Alberto Banze                Lead Planification and Coordination                  INAGE
+ Leonel Nhavene               Manager of Cybersecurity                             INAGE/MoRENet
+ Armando Cossa                Head of Department of Engineering and Networks       INAGE
+
+ Gilberto Ngoca               MoRENet Coordinator                                  INAGE/MoRENet
+ Constantino Sotomane         Technical Director                                   INTIC
+ Eugenio Jeremias             Director of the Cyber Security and Data Protection   INTIC
+                              Division
+ Sergio Guivala               Cybersecurity Specialist                             INTIC
+ Eugenio Macumbe              Director of the Digital Governance Division          INTIC
+ Amancio Ubisse               Head of the Planning and Cooperation Department      INTIC
+ Ivone Muocha                 Deputy Director                                      CITT
+ Cesar Mendoso                Program Director for Community Development           CITT
+ Henrique Cau                 Director                                             CITT
+ Buci Novel                   Head of Human Resources Department                   CITT
+ João Pires Massinga          Head of Department for Community Development         CITT
+                              Operations
+ António Alafo                Head of IT                                           ANEP
+ Valter Chirindza             Technician                                           ANEP
+ Kauxique Maganlal            Minister’s Advisor                                   MINEDH
+ Manuel Simbine               Director of IED                                      MINEDH
+ José Mathe                   Deputy Director of Planning                          MINEDH
+ Adelino Jorge                Head of IT Department                                MINEDH
+ Benício Armindo              Head of IT Department - IEDA                         MINEDH
+ Odete Semião                 General Manager                                      ADE
+ Pedro Meque Junior           IT Specialist                                        ADE
+ Sérgio Niquisse              Geospatial Intelligence Specialist                   ADE
+ Mauro Zulo                   Head of the Maintenance Department                   ANE
+
+                                                                                      Page 11 of 12
+ Calado Ouana                  Director of Planning                               ANE
+ Luis Rego                     Component Manager 1                                PIU
+ Zauria Saifodine              Component Manager 2                                PIU
+ Dirce Dembele                 Environmental Safeguards Specialist                PIU
+ Aderito Nhantumbo             Social Safeguards Specialist                       PIU
+ Jorge Estafeira               Monitoring and Evaluation Officer                  PIU
+ Amelia Machava                Procurement Assistant                              PIU
+ Deiby Gomes                   Procurement Trainee                                PIU
+ Sara Sinai                    Finance Specialist                                 PIU
+ Valter Mapoissa               Finance Specialist                                 PIU
+
+
+Annex 4: Areas pre-selected for rural connectivity investments (combination of yellow and red
+zones), pending validation by INCM
+
+
+
+
+                                                                                     Page 12 of 12
+

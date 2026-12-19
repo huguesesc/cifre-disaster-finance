@@ -35,6 +35,7 @@ for row in records:
 # Run bundled offline sub-verifiers
 for script in [
     root / "evidence" / "mozambique_freddy_procurement" / "reproduce_27_contracts.py",
+    root / "evidence" / "mozambique_freddy_procurement" / "reproduce_execution_27.py",
     root / "evidence" / "xai_xai_chilaulene" / "check_xai_xai.py",
 ]:
     res = subprocess.run([sys.executable, str(script)], capture_output=True, text=True, check=True)
@@ -44,4 +45,4 @@ print(
     "earliest of 27 contracts signed +157d (2023-11-24), mobilizing/not started +220d (2024-01-26), "
     "Gita top-up +24d, Limpopo lot conversion matched, TF-17375 100% disbursed by 2015-11-09."
 )
-print("27-contract STEP match and Xai-Xai-Chilaulene timeline sub-checks passed offline. Descriptive bounds only; no causal inference claimed.")
+print("27-contract STEP match, PRISE 2024 execution join and Xai-Xai-Chilaulene timeline sub-checks passed offline. Descriptive bounds only; no causal inference claimed.")

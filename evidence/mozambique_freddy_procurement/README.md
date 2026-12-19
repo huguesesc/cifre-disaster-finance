@@ -74,7 +74,51 @@ Anchors from the existing audited accounts in `evidence/mozambique_freddy/padim-
 ```bash
 cd /workspace/cifre/handoff/evidence/mozambique_freddy_procurement
 python3 reproduce_27_contracts.py
+python3 reproduce_execution_27.py
 sha256sum -c SHA256SUMS
 ```
 
-Both commands are fully offline and exit with status `0`.
+All commands are fully offline and exit with status `0`.
+
+---
+
+## 6. Execution Layer: 27 Contracts vs ANE PRISE/PESOE 2024 CERC Table (added 2026-12-19)
+
+Descriptive only; no causal claims. Files: `prise_2024_cerc_extract.txt` / `.csv`, `contract_execution_27.csv`, `reproduce_execution_27.py` (offline verifier, stdlib only), `build_execution_27.py` (builder; needs poppler `pdftotext`, not part of the offline check), `sources/`.
+
+### 6.1 Source and page numbering
+`evidence/xai_xai_chilaulene/sources/fe_prise_2024.pdf` (Fundo de Estradas / ANE, *Relatório Anual PRISE/PESOE de 2024*). `prise_2024_cerc_extract.txt` is verbatim `pdftotext -layout` for **PDF pages 26–28** (Tabela 13, Tabela 14, narrative that CERC works were complete except 9 provincial works and 2 in Quelimane) and **77–80** (Tabela 60, the road-level CERC table), each preceded by `=== PAGE N ===` where N is the **PDF page index**. The report's own printed page = PDF page − 2 (Tabela 60 = printed pp. 75–78). `prise_2024_cerc_extract.csv` has both `pdf_page` and `printed_page`; `contract_execution_27.csv:prise2024_page` uses the **printed** page (consistent with the earlier "Tabela 60, p. 75" citation).
+
+### 6.2 Unit
+The Tabela 60 header reads **`(1,000 MT)`** for Budget and Expense, so **MZN = printed value × 1,000**; both are stored in plain MZN with 2 decimals (`*_kmt` columns keep the printed thousands). Check: the Gaza 3-road package (R451 + R851 + NC Xai-Xai–Chilaulene; one merged cell) prints 191 168.84 budget = 191 168.84 expense → **MZN 191,168,840.00 ≈ 191.17m**, matching the FY2024 execution already recorded; the Tabela 60 total of 3 408 113.73 equals Tabela 13's "3 408 114" and the Bank-financed 3,547m MT envelope in the narrative is a different (larger) figure.
+
+### 6.3 Extract structure
+Tabela 60 budget/expense cells are **merged cells** spanning several road rows. `row_type` is `road` (physical km/units, no money), `group_budget` (the merged cell; `budget_group` ids G1…, I1…, Z1…, MA1…), or `summary` (province/municipality subtotals, repeated on the same page). Cell membership was transcribed from the cell's vertical position (`pdftotext -bbox`) and then **confirmed arithmetically**: cells sum to every province/municipality line, provinces to the national provincial line (2,611,952.68k), and cells + supervision to the grand total (3,408,113.73k; expense 3,089,879.01k). Municipal summary lines (Alto Molócue, Lichinga) repeat the same value as their bridge cell and are counted once. Every number in the CSV is asserted by the builder to occur in the txt (two figures printed across two lines are checked in parts).
+
+### 6.4 Matching rules (`match_basis`)
+Each STEP contract is matched to the merged cell(s) whose road names coincide with the road names in the STEP description. Tiers, strongest first:
+- `road_names_exact` (18): all named roads inside one cell (Mandlakazi = Manjacaze).
+- `road_names_partial` (1, WB#1786161): R522 + R953 named; STEP text truncated at 200 chars and mentions N7 Vanduzi/Catandica, absent from Tabela 60.
+- `road_names_4_of_5` (1, WB#1785734): 4 of 5 roads in cell I4; STEP also lists NC Chicuque–Monguê, which PRISE prints inside cell I2 (WB#1785732's cell). Contract figures use the cells as printed; WB#1785732's physical km therefore include that road.
+- `partial_road_name_residual_group` (1, WB#1786165): only R1005 matches by name; the cell is chosen by elimination within Sofala. **Weakest match.**
+- `municipality_name` (2: Alto Molócue, Lichinga) and `municipality_lot_order_and_amount` (4: Matola Lots 1–2, Milange Lots 12–13): PRISE gives no lot numbers; lots are assigned by order/size within the municipality (the reverse assignment would imply ≈20 MZN/USD).
+Each row also records `implied_mzn_per_usd` = PRISE budget ÷ STEP USD (63.3–64.1 across matched cells); this consistency (not used to choose cells, except as the tie-break for the lot assignments) is a sanity signal only.
+
+### 6.5 Coverage and statistics (output of `reproduce_execution_27.py`)
+- Matched **27/27** (provincial **21/21**, municipal **6/6**); **unmatched 0**. The unmatched path (status `unmatched`, blank numerics) is implemented and checked but unused.
+- No double counting: each merged cell is used by exactly one contract (checked). PRISE budget over the 27: **MZN 2,838,065,460.00**, executed **MZN 2,564,903,670.00** (90.38%) vs STEP **US$53,154,295.33** (implied ≈63.9 MZN/USD). Provincial: budget 2,611,952,670.00 / executed 2,342,182,450.00 (the 21 contracts account for the **entire** national provincial CERC budget line); municipal: 226,112,790.00 / 222,721,220.00. Out of the PRISE CERC total (3,408,113,730.00) the remainder is Quelimane (356,281,630.00; no contract among the 27) and supervision/M&E (213,766,630.00).
+- Signing lag (days since ANE receipt; min/p25/median/p75/max, inclusive quartiles): all 157/183/191/267/356; provincial 157/182/185/209/310; municipal 267/277.75/319.5/341/356.
+- Physical status from the Tabela 60 realization column: 19 completed (all rows 100%), 6 partial, 2 with no 2024 execution (WB#1786158 R650 Milange–Morrire prints 0.00 budget/expense; WB#1784356 N13 Cuamba–Mandimba prints no budget/expense/km, so its numeric cells are blank, not zero). Provincial 13/6/2; municipal 6/0/0. These are km-realization statuses, not engineering acceptance.
+- Cross-check: Aide Memoire P176459 (2024-11-25, ¶15) reports ANE physical 92% / financial 78%, provincial 21 contracts (9 completed), municipal 8 contracts (5 completed); STEP-27 has 21 provincial (equal) and 6 municipal contracts. PRISE counts 13/21 and 6/6 fully realized at 31 Dec 2024; the dates and definitions differ and no reconciliation is claimed. ISR indicator "Kms of road reconstructed and enhanced under the CERC": 2,999 km at 20-Jun-2025 (previous 2,999 at 30-Nov-2025, current 2,999 at 31-Mar-2026 in the 2026 ISR) vs PRISE 2024 total 2,517 km done.
+
+### 6.6 Newer-source check (2026-12-19)
+- **Found and saved:** World Bank P176459 ISR Seq 8, archived 24-Jun-2026 (ISR07973), `https://documents1.worldbank.org/curated/en/099062426170013064/pdf/P176459-bac5aedb-3de6-4e23-939f-771c6d851686.pdf` → `sources/p176459_isr_2026-06-24.pdf` (+ `.txt` via `pdftotext -layout`). It carries only the km indicator above; no contract-level data.
+- `sources/p176459_am_2024-11-25.txt` is `pdftotext -layout` of the existing Aide Memoire PDF, used for the verifier's text cross-check.
+- **Not found:** a Fundo de Estradas / ANE PRISE/PESOE **2025** annual report (web searches for "Fundo de Estradas Relatório Anual PRISE PESOE 2025" returned no relevant document). No other 2025 ISR was identified in the search; the Jun-2025 ISR was already in the bundle (`evidence/mozambique_freddy/padim-isr-jun25.pdf`). A 2025 PRISE, if published, would not change the 2024 execution figures but could show later expenditure.
+
+### 6.7 Limitations
+1. PRISE figures are FY2024 budget/expense for ANE's CERC programme by merged cell, not contract payments; cumulative payments before 2024 are not in this table (CERC works expense in 2023 was zero in the audited PADIM statements).
+2. Cell membership is inferred from layout, verified only through sums and the ≈63.9 MZN/USD consistency; the Chicuque–Monguê placement and the lot assignments (Matola, Milange) are the least certain.
+3. One match (WB#1786165) is weak; two matched rows have no 2024 money in the table; statuses use km realization only.
+4. STEP descriptions are truncated at 200 chars in `matched_contracts.csv`.
+5. Descriptive only: no inference about causes of lags or of incomplete works.
