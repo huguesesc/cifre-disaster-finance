@@ -1,0 +1,20 @@
+project,financing_id,stage,period_start,period_end,cash_usd,source,pdf_page,qualification
+portfolio,Freddy CERC,activation_authorization,2023-05-03,2023-05-03,,water-restructuring.pdf,8,Distinct from PADIM borrower effective reallocation 28 April
+P172350,D9060,allocation,2023-05-03,2023-05-03,50000000,water-restructuring.pdf,8,Portfolio allocation not a receipt
+P172350,D9060,opening_cash_balance,2024-01-01,2024-01-01,47651157,edge-24.pdf,12,Opening FY24 CERC account balance not dated receipts
+P172350,D9060,cerc_expenses,2024-01-01,2024-12-31,29797922,edge-24.pdf,18,Includes 1.826030m current-period Forex-account expense plus 27.971892m CERC-account expenses
+P172350,D9060,cerc_account_expenses,2024-01-01,2024-12-31,27971892,edge-24.pdf,18,Subset of component expenses not additional
+P172350,D9060,closing_cash_balance,2024-12-31,2024-12-31,19679266,edge-24.pdf,12,Year-end CERC accounts
+P175266,D9430,allocation,2023-05-03,2023-05-03,20000000,water-restructuring.pdf,8,Portfolio allocation not a receipt
+P175266,D9430,cerc_expenses,2023-01-01,2023-12-31,764132,pdunm-25.pdf,17,Implementing organization expenses carried in two audit vintages
+P175266,D9430,cerc_expenses,2024-01-01,2024-12-31,15675386,pdunm-24.pdf,18,Also FY25 comparative; do not copy this amount to D9410
+P175266,D9430,cerc_expenses,2025-01-01,2025-12-31,3284023,pdunm-25.pdf,17,Component total includes 272575 in consultancy
+P175266,D9430,implementing_agency_expenses,2025-01-01,2025-12-31,3011448,pdunm-25.pdf,17,Same-series narrower FY25 implementing organization line
+P173518,D9410,allocation,2023-05-03,2023-05-03,30000000,water-restructuring.pdf,8,Component 4; subsequent recipient cash and expense ledger not recovered
+P173518,D9410,contract_signed_actual,2023-10-26,2023-10-26,,water-proc-24.pdf,3,MZ-DNGRH-CERC-RSTWSP-W005; estimated 675000 not award or payment
+P173518,D9410,contract_signed_actual,2024-06-18,2024-06-18,,water-proc-26.pdf,3,MZ-DNAAS-CERC-RSTWSP-68-RFQ Milange; estimated 200000 not award or payment
+P176459,71820,allocation,2023-05-03,2023-05-03,50000000,water-restructuring.pdf,8,Portfolio allocation not a receipt
+P176459,71820,borrower_agency_receipt,2023-06-20,2023-06-20,50000000,padim-24.pdf,18,Borrower FY24 Notes 2 and 4; project share of pooled ANE account; 2023 omitted then restated
+P176459,71820,cerc_expenses,2023-01-01,2023-12-31,12884,padim-24.pdf,14,Restated FY23 no works expenses reported
+P176459,71820,cerc_expenses,2024-01-01,2024-12-31,43099800,padim-24.pdf,14,Project-specific outflows; includes works
+P176459,71820,closing_cash_balance,2024-12-31,2024-12-31,6887317,padim-24.pdf,20,PADIM attributions only; difference of one dollar from ledger arithmetic

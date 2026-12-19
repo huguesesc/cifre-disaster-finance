@@ -1,0 +1,825 @@
+Public Disclosure Authorized   Public Disclosure Authorized   Public Disclosure Authorized   Public Disclosure Authorized
+
+
+
+
+                                                                    -
+                                                                                                MIN|DA
+
+
+
+
+                                4:4~4~j
+                                                                                               M
+                                                                                               NICA
+
+
+
+
+                                                                  - . TAL
+                                                                                               E TRAN
+                                                                                              MAC
+MINISTÉRIO DAS COMUNICAÇÕES E TRANSFORMAÇÃO DIGITAL
+
+PROJECTO DE ECONOMIA DIGITAL E GOVERNO ELECTRÓNICO - EDGE (Doação n° D9060)
+
+DEMONSTRAÇÕES FINANCEIRAS
+
+PARA O ANO FINDO EM 31 DE DEZEMBRO DE 2024
+
+
+CONTEÚDO                                                            PÁGINAS
+
+INFORMAÇÃO DA ORGANIZAÇÃO                                                 2-3
+
+DECLARAÇÃO DE RESPONSABILIDADE DE GESTÃO                                      4
+
+RELATÓRIO DO AUDITOR INDEPENDENTE                                        5-7
+
+DEMONSTRAÇÃO DE RECEITAS, DESPESAS E SALDO DE FUNDOS
+                                                                              8
+SALDO DA CONTA CUT MZN                                                        9
+SALDO DA CONTA DESIGNADA FOREX USD
+                                                                          10
+SALDO DAS CONTAS CERC USD
+                                                                          11
+
+ANÁLISE ORÇAMENTAL (ORÇADO VS REALIZADO)                                  12
+
+NOTAS ÀS DEMONSTRAÇÕES FINANCEIRAS                                     13-17
+                                                                                                   2
+
+ MINISTÉRIO DAS COMUNICAÇÕES E TRANSFORMAÇÃO DIGITAL
+
+ PROJECTO DE ECONOMIA DIGITAL E GOVERNO ELECTRÓNICO - EDGE (Doação no D9060)
+
+ DEMONSTRAÇÕES FINANCEIRAS
+
+ PARA O ANO FINDO EM 31 DE DEZEMBRO DE 2024
+
+
+ INFORMAÇÕES DA ORGANIZAÇÃO
+
+ REPRESENTANTES AUTORIZADOS
+
+MCTD
+Nilza Sandra Miquidade (Secretária Permanente)
+
+Mouzinho Mário (Coordenador Adjunto e Especialista do Ensino Superior)
+
+Luísa Rosalina dos Santos Coelho da Rocha (Especialista Sénior Financeira)
+
+Rachida Aligy Ussen Mamade (Directora Nacional adjunta de Planificação Estatística e Cooperação)
+
+Alfredo Ulemba (Especialista de Procurement)
+
+
+CERC FNDS
+Cláudio André Borges (Presidente do Conselho de Administração)
+
+Pedro Daniel Zucula (Coordebador do Projecto)
+
+Luís Uiliamo (Responsável pela área de Procurement)
+
+Tânia Chicane (Gestora Financeira)
+
+
+CERC EDM
+Ivo Jossias (Gestor do projecto)
+
+Eliseu Moiane (Gestor Financeiro)
+
+
+CERC FUNAE
+Filipe MondIane (Director do Projecto)
+
+Ali Amade (Gestor Financeiro)
+
+Victório Domingos (Gestor de Contratos)
+
+CERC MINEDH
+José Colete Mutepua (Director Nacional da DIEE)
+
+João Assale (Responsável pela Direção de Administração e Finanças)
+MINISTÉRIO DAS COMUNICAÇÕES E TRANSFORMAÇÃO DIGITAL
+
+PROJECTO DE ECONOMIA DIGITAL E GOVERNO ELECTRÓNICO - EDGE (Doação n° D9060)
+
+DEMONSTRAÇÕES FINANCEIRAS
+
+PARA O ANO FINDO EM 31 DE DEZEMBRO DE 2024
+
+
+INFORMAÇÕES DA ORGANIZAÇÃO (Continuação)
+
+CERC MISAU
+António Chambal (Coordenador do Projecto)
+
+Eulália Madime (Diretora de Administração e Finanças)
+
+ENDEREÇO                             Av. Patrice Lumumba
+                                     N° 770, R/C
+                                     Cidade de Maputo, Moçambique
+
+
+BANCO                                Banco de Moçambique (Conta Designada):
+
+
+
+AUDITORES                            Kreston Mozambique, Lda
+                                     Cnr Rua/Av. Valentim Siti & Kwame Nkrumah
+                                     No. 1067
+                                     CP 883 Maputo,
+                                     Mozambique
+
+
+CADASTRO                             O Projeto encontra-se cadastrada em Moçambique
+                                                                                                                  4'
+
+  MINISTÉRIO DAS COMUNICAÇÕES E TRANSFORMAÇÃO DIGITAL
+
+  PROJECTO DE ECONOMIA DIGITAL E GOVERNO ELECTRÓN [CO - EDGE (Doação n D9060)
+
+  DEMONSTRAÇÕES FINANCEIRAS
+
+  PARA O ANO FINDO EM 31 DE DEZEMBRO DE 2024
+
+  DECLARAÇÃO DE RESPONSABILIDADE DE GESTÃO
+
+
+ A Gestão é responsável pela preparação, integridade e apresentação adequada das demonstrações
+                                                                                                   financeiras da
+ Organização. As demonstrações financeiras apresentadas foram preparadas de acordo
+                                                                                            com os principios e
+ critérios contabilisticos geralmente aceites nas Organizações Sem Fins Lucrativos e as políticas contabilísticas
+ conforme descrito na Nota 2 às demonstrações financeiras e obedecem aos requisitos
+                                                                                      da lei Moçambicana.
+ A Gestão considera que, na preparação das demonstrações financeiras, utilizou as políticas
+                                                                                            as contabilísticas mais
+ adequadas, aplicadas de forma consistente e suportadas por julgamentos e estimativas
+                                                                                          razoáveis e prudentes, e
+ de acordo com os fundamentos contabilísticos descritos na Nota 2 das demonstrações
+                                                                                        financeiras. A Gestão está
+ satisfeita com o fato de que as informações contidas nas demonstrações financeiras apresentam
+                                                                                                   adequadamente
+ os resultados das actividades da organização para o ano então findo e a posição
+                                                                                 financeira da organização.
+ A Gestão tem a responsabilidade de garantir que os registros contabilísticos sejam
+                                                                                       mantidos. Os registros
+ contabilísticos devem divulgar com precisão razoável a posição financeira da organização
+                                                                                           para permitir que a
+ Gestão garanta que as demonstrações financeiras estejam de acordo com a legislação
+                                                                                    pertinente.
+ A Organização operou em um ambiente bem estabelecido e controlado, bem documentado
+                                                                                                  e regularmente
+ revisto. Isso incorpora procedimentos de gestão de risco e controle interno, que
+                                                                                    são projectados para fornecer
+ garantia razoável, mas não absoluta, de que os ativos estão protegidos e os riscos enfrentados pela Organiz.ação
+ são controlados.
+
+Os auditores externos da Organização. Kreston Mozambíque, Lda, auditaram
+                                                                         as demonstrações financeiras,
+conforme estabelecido nas páginas 5 - 7.
+
+As demonstrações financeiras apresentadas nas páginas 8 a 17 foram
+                                                                          aprovadas em
+assinadas em nome da organização por:
+
+
+
+
+                                                                               Ca NTABILISTA
+Data:                                                                          Data:     % -cx 2
+                                                                                                                  5
+
+
+
+
+ RELATÓRIO DO AUDITOR INDEPENDENTE PARA AO MINISTÉRIO DAS COMUNICAÇÕES
+                                                                       E
+ TRANSFORMAÇÃO    DIGITAL PROJECTO DE ECONOMIA DIGITAL E GOVERNO
+ ELECTRÓNICO - EDGE (Doação n° D9060)
+
+ Opinião
+
+ Auditámos      as demonstrações    financeiras     do MINISTÉRIO DAS COMUNICAÇÕES                           E
+ TRANSFORMAÇAO           DIGITAL PROJECTO DE ECONOMIA DIGITAL E GOVERNO
+ ELECTRÓNICO - EDGE (Doação n° D9060) financiado pelo BANCO MUNDIAL, apresentadas nas páginas
+ 8 a 17, que compõem a demonstração de receitas e despesas, análises orçamentais para o período findo em 31
+                                                                                                            de
+ Dezembro de 2024, e um resumo das políticas contabilísticas significativas e outras notas explicativas.
+
+Em nossa opinião, as demonstrações financeiras que acompanham apresentam de forma apropriada, em todos os
+aspectos materiais, de acordo com os princípios e critérios contabilísticos geralmente aceites nas Associações
+Sem Fins Lucrativos e o Memorando de Entendimento assinado com o respectivo doador, tal como descrito na
+nota 2.
+
+Base para opinião
+
+ Conduzimos nossa auditoria de acordo com as Normas Internacionais de Auditoria, em particular as ISAs 240,
+250, 260, 330, 800 e 805, conforme exigido pelo contrato de parceria. As nossas responsabilidades de acordo
+ com essas normas são descritas na secção Responsabilidades do Auditor pela Auditoria das Demonstrações
+Financeiras do nosso relatório. Somos independentes da Organização, de acordo com o Código de Ética para
+Contabilistas Profissionais da Federação Internacional de Contabilistas (IFAC) e outros requisitos de
+independência aplicáveis à realização de auditorias de demonstrações financeiras em Moçambique. Cumprimos
+as nossas outras responsabilidades éticas de acordo com o Código de Ética para Contabilistas Profissionais
+                                                                                                              da
+Federação Internacional de Contabilistas (IFAC) e de acordo com outros requisitos éticos aplicáveis à realização
+de auditorias em Moçambique. Acreditamos que a evidência de auditoria obtida é suficiente e apropriada para
+fundamentar a nossa opinião.
+
+
+Responsabilidades da Administração pelas Demonstrações Financeiras
+
+A Administração é responsável pela preparação e apresentação adequada das demonstrações financeiras
+                                                                                                           de
+acordo com a Nota 2 às demonstrações financeiras, e pelos controles internos que a Administração determinar
+serem necessários para permitir a preparação de demonstrações financeiras livres de distorção relevante,
+                                                                                                         seja
+devido a fraude ou erro.
+
+Na preparação das demonstrações financeiras, os gestores são responsáveis por avaliar a capacidade da
+Organização em continuidade, divulgando, conforme aplicável, os assuntos relacionados à continuidade
+operacional e usando a base de contabilidade de continuidade operacional, a menos que a Administração pretenda
+liquidar a Organização e cessar as operações, ou não tiver alternativa realista.
+
+Os nossos objectivos são obter segurança razoável sobre se as demonstrações financeiras, como um todo, livres
+de distorção relevante, independentemente se causada por fraude ou erro, e emitir um relatório de auditoria
+                                                                                                            que
+inclua a nossa opinião.
+                                                                                                                         6
+
+
+
+
+    RELATÓRIO DO AUDITOR INDEPENDENTE PARA AO MINISTÉRIO DAS COMUNICAÇÕES
+                                                                          E
+    TRANSFORMAÇÃO DIGITAL PROJECTO DE ECONOMIA DIGITAL E
+                                                                   GOVERNO
+    ELECTRÓNICO - EDGE (Doação n° D9060) (Continuação)
+
+
+    Responsabilidades do Auditor pela Auditoria das Demonstrações Financeiras
+
+    A garantia razoável é um alto nível de garantia, mas não é uma garantia de que uma auditoria
+                                                                                                     conduzida de
+    acordo com as ISAs sempre detetará uma distorção relevante quando ela existir. As distorções podem
+                                                                                                        resultar de
+    fraude ou erro e são consideradas relevantes se, individualmente ou em conjunto, puder ser razoavelmente
+    esperado que influenciem as decisões económicas dos usuários tomadas com base nessas
+                                                                                                   demonstrações
+    financeiras.
+
+Como parte de uma auditoria de acordo com as ISAs, exercemos julgamento profissional e mantemos
+                                                                                                cepticismo
+profissional ao longo da auditoria. Nós também:
+
+•      Identificar e avaliar os riscos de distorção relevante nas demonstrações financeiras,
+                                                                                              seja devido a fraude ou
+       erro, planear e executar procedimentos de auditoria que atendam a esses riscos e obter evidência de auditoria
+       que seja suficiente e apropriada para fundamentar a nossa opinião. O risco de não detectar uma
+                                                                                                            distorção
+       relevante resultante de fraude é maior do que aquela resultante de erro, pois a
+                                                                                       fraude pode envolver conluio,
+       falsificação, omissões intencionais, declarações falsas ou a anulação do controle interno.
+
+•       Obter uma compreensão do controle interno relevante para a auditoria, a fim de
+                                                                                       projectar procedimentos de
+       auditoria que sejam apropriados nas circunstâncias, mas não com o objetivo de expressar uma opinião
+                                                                                                            sobre
+       a eficácia do controle interno da organização.
+
+•      Avaliar a adequação das políticas contabilísticas utilizadas e as respectivas divulgações
+                                                                                                   feitas pela Gestão.
+o     Concluir sobre a adequação do uso da Gestão da base contabilística em continuidade
+                                                                                         e com base na evidência
+      de auditoria obtida, se existe uma incerteza material relacionada a eventos ou condições que podem
+                                                                                                           lançar
+      dúvidas significativas sobre a capacidade da organização de continuar a operar. Se concluirmos que
+                                                                                                           existe
+      uma incerteza relevante, devemos chamar atenção no nosso relatório de auditoria para as respectivas
+      divulgações nas demonstrações financeiras ou, se as divulgações forem inadequadas, modificar
+                                                                                                         a nossa
+      opinião. As nossas conclusões são baseadas na evidência de auditoria obtida até a data do relatório
+                                                                                                               de
+      auditoria. No entanto, eventos ou condições futuras podem fazer com que a continuidade da organização
+                                                                                                             seja
+      afectada.
+                                                                                                                7
+
+
+
+
+ RELATÓRIO DO AUDITOR INDEPENDENTE PARA O MINISTÉRIO DAS
+                                                         COMUNICAÇÕES E
+ TRANSFORMAÇÃO    DIGITAL PROJECTO DE ECONOMIA DIGITAL E GOVERNO
+ ELECTRÓNICO - EDGE (Doação n° D9060) (Continuação)
+
+
+ Responsabilidades do Auditor pela Auditoria das Demonstrações Financeiras (Continuação)
+
+ •   Obter provas de auditoria suficientes relativas às informações financeiras
+                                                                                da organização para expressar uma
+     opinião sobre as Demonstrações Financeiras. Somos responsáveis pela direção, supervisão
+                                                                                                 e desempenho da
+     auditoria da organização. Continuamos a ser os únicos responsáveis pelo nosso parecer
+                                                                                              de auditoria.
+
+•    Avaliar a apresentação geral, a estrutura e o conteúdo das demonstrações
+                                                                                  financeiras, incluindo as
+     divulgações, e se as demonstrações financeiras representam as transações e eventos subjacentes
+                                                                                                     de uma
+     maneira que alcance uma apresentação adequada.
+
+Comunicamo-nos com a Gestão sobre, entre outros assuntos, o escopo planeado e a
+                                                                                          época da auditoria e
+resultados significativos da auditoria, incluindo quaisquer deficiências significativas
+                                                                                        no controle interno que
+identificamos durante nossa auditoria.
+
+
+
+
+Kreston Mozambique, Lda
+                                                                                Maputo,-___
+Empresa de auditoriaregistrada,Licença no. 05/SACIOCAM/2014
+                                                                                                          8
+ MINISTÉRIO DAS COMUNICAÇÕES E TRANSFORMAÇÃO DIGITAL
+
+ PROJECTO DE ECONOMIA DIGITAL E GOVERNO ELECTRÓNICO - EDGE (Doação no D9060)
+
+ DEMONSTRAÇÃO DE RECEITAS, DESPESAS E SALDOS DE FUNDOS
+
+ PARA O ANO FTNDO EM 31 DE DEZEMBRO DE 2024
+
+                                                           Notas             2024                2024
+                                                                             USD                 MZN
+  RECEITAS
+ Transferências feitas pelo Banco Mundial                    3         1,913,406          121,061,198
+ Pagamentos Directos                                         3         4.036,637          255,398,029
+ Devolução de valores utilizados inde'idamcnte   -   CUT
+ MZN - 134WBMCTEST                                           3           255,428            15,875,046
+ Despesas suportadas pela Mozskills                          3            6,233              402,288
+                                                                     6,211,704          392,736,561
+ DESPESAS
+ Demais Despesas com Pessoal                                 4           (54,572)          (3322,050)
+ Bens e Serviços
+     Bens                                                    5             (3,099)            (200,»,1
+     Serviços                                                5        (1,136,143)          (72,743.615)
+ Despesa de Capital                                          6        (2,131,658)        (134,870,024)
+ CERCs                                                       7       (29.797,922)      (1,885.314,900)
+ Total das despesas                                                (33,123,394)      (2,096,650,589)
+
+ Na conta:
+ Conta CUT MZN - 134WBMCTEST                                            953,896            61,564,426
+
+ CERCs                                                              47,651,157         3,014.888,704
+ SALDO DO FUNDO NO INICIO DO PERIODO                               52,105,038        3,297,897,181
+
+ SALDO DO FUNDO NO FINAL DO PERÍODO                                25,193,348        1,593,983,153
+
+Saido do Fundo no Final Na conta representado por,
+Conta CUT MZN - 134WBMCTEST                                           1.100,691          69.640,744
+Movimento da conta Forex USD                                          4,413,391         279,235,249
+CERCs                                                                19.679.266        1245,107.160
+SALDO DO FUNDO NO FINAL DO PERÍODO                                 25,193,348        1,593,983,153
+
+
+
+
+GESTÃO                                                             CONTABILISTA
+Data:              2 o2                                            Data:
+                                                                                                                9
+
+
+ MINISTÉRIO DAS COMUNICAÇÕES E TRANSFORMAÇÃO DIGITAL
+
+ PROJECTO DE ECONOMIA DIGITAL E GOVERNO ELECTRÓNICO - EDGE (Doação no D9060)
+
+SALDO DA CONTA CUT MZN
+
+PARA O ANO FINDO EM 31 DE DEZEMBRO DE 2024
+
+ Saldo à 01 de Janeiro de 2024                                     Nota               USD               MZN
+ Conta CUT MZN - 134WBMCTEST                                                      953,896      61,564,426
+                                                                                 953,896       61,564,426
+ Recebido:
+ Transferidos da CUT USD <USD 1.00000)                                           11X00,000         63,270,000)
+ Devolução de valores utilizados indevidamente   -   CUT MZN
+
+
+
+
+                                                               -
+  34WB3MCTEST                                                       3             255,428          15,875,046
+ Despesas pagas pelo Mozskilfs                                                      6,233          402288S
+                                                                               1,261,661       79,547,334
+ De duções:
+Componente !                                                                     (234,657)      (15,143.996)
+Componente i
+Componente IV                                                                     <122,513)       (7,906,510)
+Gastos pelo Ministerio da Justiça                                                 (262,664)      16,785,513v
+Transferido para o Ministerio da Justiça                                          (495,032)     (31,635,000)
+                                                                              (1,114,866)     (71,471,019)
+Saldo à 31 de Dezembro de 2024
+
+Conta CUT MZN - 134WBMCTEST                                                    1,100,691      69,640,744
+                                                                              1,100,691       69,640,744
+
+
+
+
+GESTÃO                                                                    CON 1 \BILISTA
+Data: 3o.- ý         Z a?                                                 Data:$c       o     .2
+                                                                                    10
+
+
+MINISTÉRIO DAS COMUNICAÇÕES E TRANSFORMAÇÃO DIGITAL
+
+PROJECTO DE ECONOMIA DIGITAL E GOVERNO ELECTRÓNICO - EDGE (Doação n 09060)
+
+SALDO DA CONTA DESIGNADA FOREX USD
+
+PARA O ANO FINDO EM 31 DE DEZEMBRO DE 2024
+
+ Saldo à 01 de Janeiro de 2024                               USD              MZN
+ Conta Designada N°. 00555661005                       3,499,985        221,444,051
+                                                      3,499,985       221,444,051
+ Recebido:
+ Transferências feitas pelo Banco Mundial
+          Fevereiro - 2024                               859,119        54,356,459
+          Junho - 2024                                   145,966         9,235,269
+          Novembro - 2024                                908,321        57,469470
+                                                      1,913,406       121,061,198
+Deduções:
+Transferencia para a CUI ineticais                     (1,000,000)      (63270,000)
+                                                     (-1,000,000)    _63,270,000)
+Saldo à 31 de Dezembro de 2024
+Conta Desinada N°, 00555661005                       4,413,391        279,235,249
+
+
+
+
+                                                    CONTABILISTA
+Data:    5z          k W
+                     4                              Data:
+ MINISTÉRIO DAS COMUNICAÇÕES E TRANSFORMAÇÃO DIGITAL
+
+ PROJECTO DE ECONOMIA DIGITAL E GOVERNO ELECTRÓNICO               EDGE (Doação n° D9060)
+
+ SALDO DAS CONTAS DAS CERC
+
+ PARA O ANO FINDO EM 31 DE DEZEMBRO DE 2024
+
+
+ Saldo à 01 de Janeiro de 2024                                         USD                        N
+ EDM - Componente de resposta e emergência pós Freddy           15,00,000             949,050,000
+ FNDS - Componente de resposta e emergência pós Freddy          19,041,377         1,204,747,923
+ FUNAE - Componente de resposta e emergência pós Freddy          2,78 !459           175.982,911
+ MINIEDI1 - Componente de resposta e emergência pós Freddy       2,828,321           178.947,870
+ MISA U - Componente de resposta e emergància pós Freddv         8,000,000          506160,000
+                                                              47,651,157        3.014,888.704
+
+ EDM - Componente de resposta e emergência pós Freddy            <3,849,222)       (243,540.2971
+ FNDS - Componente de resposta e emergência pós Freddy         (17,689,162)      <1, 119,193,291)
+ FUNAE - Componente de resposta e emergência pós Freddy            (100,005)          (6,327.310
+ MINEDI1 - Componente de resposta e emergência pós Freddy       t2,551,680)        (161,445,062)
+MISAU - Componente de resposta e emergência pós Freddy            5,607,853)        (3 5 4 ,8 0 8 94 0
+                                                             (29,797,922)      (1,885,314,900>
+Saldo à 31 de Dezembro de 2024
+EDM -P172350 (IDA-D9060)-CERC conta n° 5065601032              11,150,778          705.509,724
+FNDS-CERC conta n'3327601008                                    1,352,215           85,554,643
+FUNAE, FP -Fundo de emergência conta r'4849601016              2,681,454           169.655,595
+MINEDII-Proj CE RC-Comp de resp emerg conta n° 4759601007        276,642            17,503,139
+MEFDNT-FUND-Comum-MISAI-Moz CERC/IN conta n° 4256601001        4,218.177          266,884,059
+                                                             19,679,266        1,245,107,160
+
+
+
+
+GESýAO                \O,                                            ABILISTA
+Data:             .                                          Doa:
+                                                               ta:              C
+                                                                                                                                                                                          12ý
+
+    MiNISTÉRIO DAS COMUNICAÇÖES E TRANSFORMAÇÄO DIGITAL
+
+    PROJECTO DE ECONOMLX DIGITAL E GOVERNO ELECTRÖNICO - EDGE (Doaçäo n" D9060)
+
+    ANÅLISE ORCAMENTAL (ORCADO VS REALIZADO)
+
+    PARA 0 ANO FINDO EM 31 DE DEZEMBRO DE 2024
+
+     ComponeIles       Descriçio                                      Orçament        NPertndo        *Remlizado           **Relisd            o              Porreallar      R,alldo
+                                                                                                 2"tcriur     2924                    2024           2124            äloiat             21)34
+    Actkiidade de 2024 (Jaocir) - Deemb,
+
+    Compmne I         Gn.. Amklnm,esc           Cibemitie                                                   24,n57
+                                                                       29%1           43.%2                                   219334SW         2X8653,5        21M i U3             $3
+
+
+         cm nen l            smas k aIdeilias   e Scrvko   Digitas     :4»M)e0,7I                                                                  yx),
+
+               Uh     ak.odoPia"xlo                                     4,2503AM       23163                                                    12263
+                                                                                                                                                 243             9                  32
+    VmWponet IV       CFRC                                               t,7X492                                                                          l                        59,w
+    Ministri, dh JuåK, Aib   ao    nsirtifyuis, Rm,6                                                                 -75                        7
+                                                                     -- 7.628-53    1,5.00           2,0675                   316            34.774.434       63.612,4                   15ä
+
+* R.aIizado em Metical - (M2N       I,84I.232,559)
+**RcaIIndo cm Delar Pi)
+                                                                                                       436,617
+                                                                                                    3A>123394
+
+
+
+
+GE TAO                                                                                                                              C6N'ABILISTA
+Data:         Jp .                                                                                                                  Data:             c> - c:)7
+                                                                                                              13
+
+
+MINISTÉRIO DAS COMUNICAÇÕES E TRANSFORMAÇÃO DIGITAL
+
+PROJECTO DE ECONOMIA DIGITAL E GOVERNO ELECTRÓNICO - EDGE (Doação n° D9060)
+
+NOTAS ÀS DEMONSTRAÇÕES FINANCEIRAS
+
+PARA O ANO FINDO EM 31 DE DEZEMBRO DE 2024
+
+1. Perfil de organização
+
+    O Governo de Moçambique e o Banco Mundial celebraram em 15 de Outubro de 2021 um acordo de
+    doação no valor USD 150,000,000 (Cento e cinquenta milhões de dólares americanos), para a
+    implementação do Projecto de Economia Digital e Governo Electrónico (EDGE) no período de 2022 a
+    2026. O objectivo de desenvolvimento do Projecto EDGE é aumentar o acesso à identificação oficial,
+    serviços públicos digitais e oportunidades de negócios digitais.
+
+    Os principais beneficiários do Projecto incluem os utilizadores dos principais serviços públicos e
+    instituições seleccionadas. Os utilizadores incluem indivíduos e empresas que beneficiarão de um melhor
+    acesso à informação e serviços administrativos, melhor acesso à identificação legal, menor tempo para
+    realização de transacções, oportunidades de negócio, bem como diminuição da corrupção em pequena
+    escala.
+    As instituições públicas beneficiárias incluem:
+
+            INTIC e INAGE, que receberão investimentos e assistência técnica do projecto;
+
+           MCTD através de unidades relevantes;
+
+           MJACR e MINT, através de unidades relevantes; MEF para a criação da "Comissão de
+           Orçamento e Controlo de Despesas Digitais" e do seu secretariado.
+
+   O Projecto tem as seguintes Componentes:
+
+     •   Componente 1: Reformas Analógicas, Conectividade Governamental e Segurança Cibernética
+
+             o   Reformas Analógicas;
+
+     •   Componente II: Sistemas de Identificação e Serviços Digitais
+
+             o   Registo Civil e Identificação
+
+     •   Componente III - Gestão do Projecto
+
+             o   Monitoria e Avaliação;
+             o   Gestão Financeira.
+
+     •   Componente IV: CERCS - Componente de Resposta de Emergência Contingente
+         o Permite a resposta rápida a emergências com fundos reprogramados do projeto.
+
+             No âmbito da componente 4, foram transferidos recursos para as seguintes entidades:
+              • EDM         USD 15.008.860,77
+              • FUNAE USD 2.781.458,56
+              " FNDS        USD 19.041.376,70
+              " MINED USD 2.828.321,48
+              " MISAU USD 10.339.982,49
+                                                                                                                                                      14
+
+MINISTÉRIO DAS COMUNICAÇÕES E TRANSFORMAÇÃO DIGITAL
+
+PROJECTO DE ECONOMIA DIGITAL E GOVERNO ELECTRÓNICO - EDGE (Doação no D9060)
+
+NOTAS ÀS DEMONSTRAÇÕES FINANCEIRAS
+
+PARA O ANO FINDO EM 31 DE DEZEMBRO DE 2024
+
+2.    Políticas contabilísticas significativas
+     As principais políticas contabilísticas aplicadas pela unidade implementadora do projecto EDGE no
+     MINISTÉRIO DAS COMUNICAÇÕES E TRANSFORMAÇÃO DIGITAL são resumidas como
+     segue:
+
+a)   Convenção de Contabilidade
+     Estas demonstrações financeiras foram preparadas com base no regime de caixa e de acordo com as
+     regras de gestão acordadas com o doador. Nesta base, os recebimentos não são registados até serem
+     recebidos em dinheiro e as despesas são reconhecidas no ano em que ocorre o respectivo pagamento,
+     independentemente dos períodos em que ocorreram os respectivos compromissos. As informações
+     contabilísticas do Projecto serão produzidas neste regime em conformidade com os requisitos do
+     Governo, que estão alinhados com as Normas Internacionais de Contabilidade do Sector Público.
+
+b)   Moedas estrangeiras
+     Os registos contabilísticos são mantidos em dolar americano e os valores recebidos na moeda de origem
+     são convertidos para meticais ao câmbio oficial em vigor na data da conversão. As transações em outras
+     moedas são convertidas para meticais à taxa de câmbio em vigor na data da transação.
+     As demonstrações financeiras são apresentadas em dolar americano e em meticais, que são as moedas de
+     representação do projecto.
+
+c)   Meios Imobilizados
+
+     Consideram-se meios imobilizados, todos os bens que são propriedade do projecto que nele permanecem
+     por um período superior a um ano, que conservem a sua forma natural, e que se destinem ao uso na
+     implementação do Projecto. As compras de equipamentos e materiais são registadas como despesas
+     correntes do projecto pelo MINISTÉRIO DAS COMUNICAÇÔES E TRANSFORMAÇÃO DIGITAL na
+     data do pagamento.
+     Os meios imobilizados do Projecto não são passíveis de amortizações atendendo a que não são apurados
+     lucros ou prejuízos anuais no projecto.
+     No âmbito do trabalho de auditoria corrente tivemos evidências de aquisições de imobilizado ocorridas no
+     período conforme a lista da página a seguir:
+        Item___            Fornecedor                                       Descrição                                Localização   Custo (MZN)
+                                                     Tovota Hilux 4x4, matricula AJR 872 MP,
+                                                                                             cor castanha   N1INIST.JUSTICA
+                                                     Toyota Hilux 4x4, matricula AJS 677 MP, cor castanha                -IN2,64J,287C0
+                                                     Toyota Hilux 4x4, matricula AJO 888 MP, cor castanha 1       NG          12,640,287.04
+      __               _ _ _                _         Toyota Hilux 4x4, matricula AJP 931 MP, cor cinzento
+           29         TRIANA BUSINESs               Equipamento informatico, Servidores e equipatnento de rede       MCTES-TIC       16,277,610.95
+
+                                                                    Equipamento informatico
+                                                                        Power T350 server
+                                                                  dual port lG, on board LOM
+           30         COMPLET.ENTERP.S                 TP LINK TL MR 6400,8 PORT SWITCH CISCO                        INAGE-MIC        2,296,767.15
+                                                               NET CRJ 45, ACESS POINT
+                                                              SMART BOARD NET IP 0065
+                                                        NETWORK TOOLKIT, KIT FERRAMENTE
+                       ____         _CRYSTAL, GENERIC TOOLKIT                                                    |
+                                                             2 computadores HP 290 G4microtower                        MIIC                      ¯
+           31          REAL BLUSINESS                     6la:to 250 G8 Notebook, core 7 8G13 RAM                     INAGE           14,985,183.05
+                ___    _       _   _    _       -        jimpressoara HP Officejet Pro 9013 all in one       1         MC
+
+                                                                                                                                     46,199,848.19
+                                                                                                              15
+
+ MINISTÉRIO DAS COMUNICAÇÕES E TRANSFORMAÇÃO DIGITAL
+
+ PROJECTO DE ECONOMIA DIGITAL E GOVERNO ELECTRÓNICO - EDGE (Doação n° D9060)
+
+ NOTAS ÀS DEMONSTRAÇÕES FINANCEIRAS
+
+ PARA O ANO FINDO EM 31 DE DEZEMBRO DE 2024
+
+
+ 2.    Políticas contabilísticas significativas (Continuação)
+
+
+ d)   Caixa e equivalentes de caixa
+
+      Caixa e equivalentes de caixa incluem dinheiro em caixa e dinheiro em banco reembolsável à vista em
+      qualquer banco ou outra instituição financeira.
+
+      Conta Designada Forex e as contas das CERCs que recebem diretamente os fundos do doador, e a CUT
+      MZN que recebe valores convertidos para a moeda de execução
+
+e)    Comparativos
+
+      Quando necessário, os comparativos foram ajustados para se adequar às mudanças na apresentação no
+      ano corrente.
+
+f)    Receitas
+
+      A receita é reconhecida quando os fundos são recebidos. Os desembolsos dos recursos disponibilizados
+      pelos doadores são feitos por meio de transferências bancárias directas, por eles ecfetuadas, directamente
+      para as contas bancárias da Organização ou por Pagamento directo aos fornecedores pelo Banco Mundial,
+      a pedido da agência implementadora, principalmente quando se trata de montantes elevados
+
+g)    Despesas
+
+      Os gastos são reconhecidos no exercício em que ocorre o respectivo compromisso ou pagamento. Algumas
+      despesas são reconhecidas pelo regime de competência, quando apropriado.
+
+h)    Custos com pessoal
+
+      A remuneração do pessoal da Equipa Técnica de Coordenação é paga mediante a apresentação de uma
+      factura e relatório de actividades mensais.
+
+
+i)    Deslocações
+
+      Uma deslocação em serviço, é definida como sendo uma movimentação realizada para fora do meio
+      habitual onde a organização desempenha as suas actividades, com o objectivo de levar a cabo actividades
+      com ela relacionadas a luz do Diploma Ministerial 69/2019 de 10 de Julho.
+                                                                                                                        16
+
+
+MINISTÉRIO DAS COMUNICAÇÕES E TRANSFORMAÇÃO DIGITAL
+
+PROJECTO DE ECONOMIA DIGITAL E GOVERNO ELECTRÓNICO - EDGE (Doação n° D9060)
+
+NOTAS ÀS DEMONSTRAÇÕES FINANCEIRAS
+
+PARA O ANO FINDO EM 31 DE DEZEMBRO DE 2024
+
+3.    Receitas do período
+
+      Estas receitas referem-se às transferências feitas pelo MINISTÉRIO DA ECONOMIA E FINANÇAS a favor do MINISTÉRIO DAS
+      COMUNICAÇÕES E TRANSFORMAÇÃO DIGITAL (MCTD), de parcelas do financiamento concedido pela ASSOCIAÇÃO
+      INTERNACIONAL PARA O DESENVOLVIMENTO (BANCO MUNDIAL), durante o período de 1 de Janeiro de 2024 a 31 de
+      Dezembro de 2024 e as transfêrencias feitas da ASSOCIAÇÃO INTERNACIONAL PARA O DESENVOLVIMENTO (BANCO
+      MUNDIAL) para as CERC no ambito do Projecto EDGE.
+      Descrição                                                                                       2024           2024
+                                                                                                    USD             NIZN
+3.1   Transferências feitas pelo Banco Mundial para Conta CUT USD
+              Fevereiro 2024                                                                     859,119       54,356,459
+             Junho - 2024                                                                         145,966       9,235,269
+             Novembro - 2024                                                                     908,321       57,469,470
+                                                                                              1,913,406      121,061,198
+3.1   Pagamentos Directos
+             Janeiro - Dezembro 2024 EDGE                                                      2,210,607      139,865,117
+             Janeiro - Dezembro 2024 MISAU                                                     1,826,030      115,532,912
+                                                                                          4,036,637          255,398,029
+3.3   Recebimento de valor do Ministério da Justiça Assuntos Constitucionais e Religiosos
+      Devolução de valores utilizados indevidamente - CUT MZN
+                                 L3WMCET255,428
+                                                                    -
+
+
+
+
+      L34WBMCTEST                                                                                              15,875,046
+      Despesas pagas pelo Mozskills                                                            6,233             402,288
+                                                                                               261,661       16,277,334
+                                  Total                                                       6,211,704     392,736,561
+                                                                                                                                                                                            17
+
+
+MINISTÉRIO DAS COMUNICAÇÕES E TRANSFORMAÇÃO DIGITAL
+
+PROJECTO DE ECONOMIA DIGITAL E GOVERNO ELECTRÓNICO - EDGE (Doação n° D9060)
+
+NOTAS ÀS DEMONSTRAÇÕES FINANCEIRAS
+
+PARA O ANO FINDO EM 31 DE DEZEMBRO DE 2024
+
+                                                                        Pagamentos              Pagamentos        Pagamentos enm          Pagamentos em            Despesas          Despesas
+                                                                           directos                directos                N1ZN                    NI1.N               Total             Total
+                                                                               2024                   2024                 2024                    2024                2024              2024
+                                                                               LSD                    NZN                   US1D                   MZN                [~SD              MZN
+4.      Demais Despesas com Pessoal
+        Ajudas de custo dentro do Pais para Pessoalchil                                                   -                   12,686             818.700              [2,686           818.70
+        Ajudas de custo fora do Pais para pessoal cis_                           -      .                -            _       41,886           2.703.350              4l.886         2.03,350
+                                                                                                                - -         _54,572           3,522,050              54,572        3,522,050
+5.   Bens e Sen,iços
+5.1. Bens
+      Combustveis e lubrificantes                                                                        -      __             3,099             200.000               3.099          200,000
+                                                                         . .                                                  3,099             200,000               3,099          200,000
+5.2.    Se rviços
+         Passagens Fora do País                                                28.421               [,798200                  5.715              368,826              34,136         2,167.026
+         Géneros alimentícios                                                     -                      -                    4.587              295.995               4,58?           295,995
+         Material de consmno para escritório                                   [6.804               l,063J75                                         ..               16.804         1.063,75
+        Seguros                                                                 1.126                  '1.233                     93               5,986               1219           7-219
+        Festividades. homenagens e premiaçâo                                                                                   4,922             317,650               4,922         3[7.650
+        Energia eléctrica                                                                                -                     4,585             295.8"1               4.585         295.8~'l
+        Consultoria e assisténcia técnica residente - pessoa colectia                                    -                   262.790          [6,959,476             262.790      16,959.476
+        Limpeza e conser%ação                                                                                                    99
+                                                                                                                               3. 3              257,696               3.993         25",696
+        Outros serviços                                                        32,598              2,062.486                  12,814             826,508              45.412       2,888,994
+        Transferencias Correntes                                                                        -                    757,695          48,420,513             75.695       48,420,513
+                                                                           78,949           ___ 4,995,094                 1,057,194          67,748,521           1,136,143      72,743,615
+
+6.      Despesa de Capital
+         Equipantenos de escritório                                         819.472               51,84,999                     -                       -           819,472       5t,847,999
+        Automoóvel ligeiro                                                   199,783              12,640287                     -99,783                                           12.640287
+        Outras maquinarias, equipamentos e mobiliários                     1,112,403              70,38 1.738                   -                                  1,112,403
+                                                                                                                                                        -                         70.381,38
+                                                                         2,131,658              134,870,024                                         -            2,131,688      134,870,024
+7.      CERCs
+        EDM - Componente de resposta e emaergéncia pós Freddy                    -                                         3,849,222         243.540,297           3,849222        243,540,297
+        ENDS - Componente de resposta e emnergéncia pós Freddy                                                          17,689.162          1,119,193291          17,689.162     1, 119,193291
+        FUNA E - Componente de resposta e emergéncia pós Freddy                                                            100,005              6,327,310            100.005          6,327,10
+        MINEDH - Componente de resposta e etergéncia pós Freddv                 -                                        2,551,680            161.445.062          2,551,680       16 1,445,062
+        MISAIU Cotmponente de resposta eetergéncia pós Freddy             1.826,030              115,532,912             3,781,823           239_276,028    ____   5.607.853    _ 354,808,940
+                                                                         1,826,030             115,532,912            27,971,892          1,769,781,988          29,797,922    1,885,314,900
+                                    Total                                4,036,637             255,398,030            29,086,757          1,841,252,559          33,123,394    2,096,050,589
+
+
+
+
+8. Eventos subsequentes
+
+       Não houve eventos subsequentes após a data das demonstrações financeiras que pudessem ter impacto
+       significativo sobre as demonstrações financeiras ou que requeiram divulgação.
+ .. х:f:.
+ыаs:_
+
+
+
+
+                                       Ё
+
+
+
+
+            '   .   ...   '   ..   .   '.
+
+
+
+
+                                       S
+

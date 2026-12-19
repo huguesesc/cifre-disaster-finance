@@ -1,0 +1,124 @@
+pdf_page,printed_page,table,row_seq,row_type,province_or_municipality,budget_group,label,flat_km,done_km,done_un,realization_pct,budget_kmt,expense_kmt,execution_pct,budget_mzn,expense_mzn,note
+77,75,Tabela 60,1,summary,,,National Highway Administration (provincial total),2582,2507,357,97,2611952.68,2342182.43,90,2611952680.00,2342182430.00,sum of provincial budget cells; printed in thousands of MT
+77,75,Tabela 60,2,summary,Gaza,,Gaza,281,278,75,99,338422.11,309205.79,91,338422110.00,309205790.00,
+77,75,Tabela 60,3,road,Gaza,G1,R451: Mandlakazi-Chibonzane,22,22,20,100,,,,,,
+77,75,Tabela 60,4,road,Gaza,G1,R851: Cross. N1-Xai Xai Beach,10,10,,100,,,,,,
+77,75,Tabela 60,5,road,Gaza,G1,NC: Xai Xai-Chilaulene,13,13,3,100,,,,,,
+77,75,Tabela 60,6,group_budget,Gaza,G1,[merged budget cell G1] R451: Mandlakazi-Chibonzane | R851: Cross. N1-Xai Xai Beach | NC: Xai Xai-Chilaulene,,,,,191168.84,191168.84,100,191168840.00,191168840.00,budget of the merged cell spanning the listed road rows
+77,75,Tabela 60,7,road,Gaza,G2,N222: Mapai-Maxaila,117,114,27,97,,,,,,
+77,75,Tabela 60,8,group_budget,Gaza,G2,[merged budget cell G2] N222: Mapai-Maxaila,,,,,77291.89,52533.41,68,77291890.00,52533410.00,budget of the merged cell spanning the listed road rows
+77,75,Tabela 60,9,road,Gaza,G3,NC: Ndonga-Ndindiza,119,119,25,100,,,,,,
+77,75,Tabela 60,10,group_budget,Gaza,G3,[merged budget cell G3] NC: Ndonga-Ndindiza,,,,,69961.38,65503.54,94,69961380.00,65503540.00,budget of the merged cell spanning the listed road rows
+77,75,Tabela 60,11,summary,Inhambane,,Inhambane,654,622,83,95,943614.36,871925.32,92,943614360.00,871925320.00,
+77,75,Tabela 60,12,road,Inhambane,I1,N222: Mapinhane-Mabote,115,115,12,100,,,,,,
+77,75,Tabela 60,13,road,Inhambane,I1,R481: Funhalouro-Mabote,147,147,14,100,,,,,,
+77,75,Tabela 60,14,group_budget,Inhambane,I1,[merged budget cell I1] N222: Mapinhane-Mabote | R481: Funhalouro-Mabote,,,,,260094.40,226027.48,87,260094400.00,226027480.00,budget of the merged cell spanning the listed road rows
+77,75,Tabela 60,15,road,Inhambane,I2,NC: Cross. N1-Chicuque-Monguê,12,8,,67,,,,,,
+77,75,Tabela 60,16,road,Inhambane,I2,NC: New Mambone-Matasse,7,7,2,100,,,,,,
+77,75,Tabela 60,17,road,Inhambane,I2,NC: Inhassoro-Nhamabwe,24,24,0,100,,,,,,
+77,75,Tabela 60,18,road,Inhambane,I2,R457: Cross. R912-Zinave National Park,77,77,3,100,,,,,,
+77,75,Tabela 60,19,road,Inhambane,I2,N1: Vulanjane-Rio Save,3,3,1,100,,,,,,
+77,75,Tabela 60,20,road,Inhambane,I2,R922: Tessolo-Cruz. R457 (Jofane),77,77,17,100,,,,,,
+77,75,Tabela 60,21,group_budget,Inhambane,I2,[merged budget cell I2] NC: Cross. N1-Chicuque-Monguê | NC: New Mambone-Matasse | NC: Inhassoro-Nhamabwe | R457: Cross. R912-Zinave National Park | N1: Vulanjane-Rio Save | R922: Tessolo-Cruz. R457 (Jofane),,,,,402756.34,380208.79,94,402756340.00,380208790.00,budget of the merged cell spanning the listed road rows
+77,75,Tabela 60,22,road,Inhambane,I3,R481: Furvela-Mucodoene,23,21,7,92,,,,,,
+77,75,Tabela 60,23,road,Inhambane,I3,R902: Cross. N1-Cambine-Mocodoene,25,22,3,86,,,,,,
+77,75,Tabela 60,24,road,Inhambane,I3,R900: Morrumbene-Sitila,35,19,3,53,,,,,,
+77,75,Tabela 60,25,road,Inhambane,I3,R914: Cross. N1-Morrungulo,14,8,,58,,,,,,
+77,75,Tabela 60,26,group_budget,Inhambane,I3,[merged budget cell I3] R481: Furvela-Mucodoene | R902: Cross. N1-Cambine-Mocodoene | R900: Morrumbene-Sitila | R914: Cross. N1-Morrungulo,,,,,69111.62,56033.77,81,69111620.00,56033770.00,budget of the merged cell spanning the listed road rows
+77,75,Tabela 60,27,road,Inhambane,I4,R482: Maxixe-Homoine,23,23,3,100,,,,,,
+77,75,Tabela 60,28,road,Inhambane,I4,R918: Nhaguiviga-Marrengo,17,17,6,100,,,,,,
+77,75,Tabela 60,29,road,Inhambane,I4,NC: Chindjingir-Mubalo,25,25,10,100,,,,,,
+77,75,Tabela 60,30,road,Inhambane,I4,R919: Panda-Urene,30,30,2,100,,,,,,
+77,75,Tabela 60,31,group_budget,Inhambane,I4,[merged budget cell I4] R482: Maxixe-Homoine | R918: Nhaguiviga-Marrengo | NC: Chindjingir-Mubalo | R919: Panda-Urene,,,,,211652.01,209655.29,99,211652010.00,209655290.00,budget of the merged cell spanning the listed road rows
+77,75,Tabela 60,32,summary,Sofala,,Sofala,107,107,21,100,145400.28,140104.55,96,145400280.00,140104550.00,
+77,75,Tabela 60,33,road,Sofala,S1,N283: Caia-Sena-Chemba,30,30,1,100,,,,,,
+77,75,Tabela 60,34,road,Sofala,S1,R1005: Maringue-Chauaua,2,2,1,100,,,,,,
+77,75,Tabela 60,35,group_budget,Sofala,S1,[merged budget cell S1] N283: Caia-Sena-Chemba | R1005: Maringue-Chauaua,,,,,62852.74,61420.78,98,62852740.00,61420780.00,budget of the merged cell spanning the listed road rows
+77,75,Tabela 60,36,road,Sofala,S2,NC: Cross. R1003-Sengo,20,20,11,100,,,,,,
+77,75,Tabela 60,37,road,Sofala,S2,N282: Dondo-Matondo,55,55,8,100,,,,,,
+77,75,Tabela 60,38,group_budget,Sofala,S2,[merged budget cell S2] NC: Cross. R1003-Sengo | N282: Dondo-Matondo,,,,,82547.53,78683.77,95,82547530.00,78683770.00,budget of the merged cell spanning the listed road rows
+78,76,Tabela 60,39,summary,Manica,,Manica,304,304,118,100,166217.59,159970.51,96,166217590.00,159970510.00,
+78,76,Tabela 60,40,road,Manica,M1,R521: Chitobe-Cruz. Chibabava,78,78,89,100,,,,,,
+78,76,Tabela 60,41,road,Manica,M1,R953: Cross. R522 (Save)-Locality Mazissanga,48,48,1,100,,,,,,
+78,76,Tabela 60,42,road,Manica,M1,R522: Chitobe-Save,48,48,15,100,,,,,,
+78,76,Tabela 60,43,group_budget,Manica,M1,[merged budget cell M1] R521: Chitobe-Cruz. Chibabava | R953: Cross. R522 (Save)-Locality Mazissanga | R522: Chitobe-Save,,,,,139514.28,133324.59,96,139514280.00,133324590.00,budget of the merged cell spanning the listed road rows
+78,76,Tabela 60,44,road,Manica,M2,R529: Cross. N7-Nhacolo,130,130,13,100,,,,,,
+78,76,Tabela 60,45,group_budget,Manica,M2,[merged budget cell M2] R529: Cross. N7-Nhacolo,,,,,26703.30,26645.92,100,26703300.00,26645920.00,budget of the merged cell spanning the listed road rows
+78,76,Tabela 60,46,summary,Tete,,Tete,302,292,13,97,212286.29,206917.91,97,212286290.00,206917910.00,
+78,76,Tabela 60,47,road,Tete,T1,N322: Madamba-Mutarara-Rio Chire,257,257,11,100,,,,,,
+78,76,Tabela 60,48,group_budget,Tete,T1,[merged budget cell T1] N322: Madamba-Mutarara-Rio Chire,,,,,159383.38,156645.47,98,159383380.00,156645470.00,budget of the merged cell spanning the listed road rows
+78,76,Tabela 60,49,road,Tete,T2,N300: Nhamayabue-New Frontier Village,45,35,2,78,,,,,,
+78,76,Tabela 60,50,group_budget,Tete,T2,[merged budget cell T2] N300: Nhamayabue-New Frontier Village,,,,,52902.91,50272.44,95,52902910.00,50272440.00,budget of the merged cell spanning the listed road rows
+78,76,Tabela 60,51,summary,Zambezia,,Zambezia,570,555,32,97,603390.93,486820.43,81,603390930.00,486820430.00,
+78,76,Tabela 60,52,road,Zambezia,Z1,N324: Maganja da Costa-Mocubela,77,77,2,100,,,,,,
+78,76,Tabela 60,53,group_budget,Zambezia,Z1,[merged budget cell Z1] N324: Maganja da Costa-Mocubela,,,,,76846.65,68350.55,89,76846650.00,68350550.00,budget of the merged cell spanning the listed road rows
+78,76,Tabela 60,54,road,Zambezia,Z2,R652: Derre-Alto Benfica,56,56,2,100,,,,,,
+78,76,Tabela 60,55,road,Zambezia,Z2,N1: Nicoadala-Moon Moon,60,60,,100,,,,,,
+78,76,Tabela 60,56,road,Zambezia,Z2,N11: Alto Benfica-Milange-Malawi Border,110,110,,100,,,,,,
+78,76,Tabela 60,57,group_budget,Zambezia,Z2,[merged budget cell Z2] R652: Derre-Alto Benfica | N1: Nicoadala-Moon Moon | N11: Alto Benfica-Milange-Malawi Border,,,,,103415.01,100674.92,97,103415010.00,100674920.00,budget of the merged cell spanning the listed road rows
+78,76,Tabela 60,58,road,Zambezia,Z3,R1113: Molumbo-Regone,60,49,6,82,,,,,,
+78,76,Tabela 60,59,road,Zambezia,Z3,R650: Milange-Molumbo (Cruz. Lioma-Rio Lúrio),28,28,1,100,,,,,,
+78,76,Tabela 60,60,road,Zambezia,Z3,N103: Magige-Cruz. Lioma-Lúrio River,14,14,17,100,,,,,,
+78,76,Tabela 60,61,road,Zambezia,Z3,R649: Mongue-Muanhambo,18,14,2,80,,,,,,
+78,76,Tabela 60,62,group_budget,Zambezia,Z3,[merged budget cell Z3] R1113: Molumbo-Regone | R650: Milange-Molumbo (Cruz. Lioma-Rio Lúrio) | N103: Magige-Cruz. Lioma-Lúrio River | R649: Mongue-Muanhambo,,,,,315661.07,210662.19,67,315661070.00,210662190.00,budget of the merged cell spanning the listed road rows
+78,76,Tabela 60,63,road,Zambezia,Z4,R1114: Ile-Cruz. N1 (Mugulama),43,43,2,100,,,,,,
+78,76,Tabela 60,64,road,Zambezia,Z4,R1102: Regone-Gurué,44,44,,100,,,,,,
+78,76,Tabela 60,65,road,Zambezia,Z4,R653: Mocuba-Lugela,60,60,1,100,,,,,,
+78,76,Tabela 60,66,group_budget,Zambezia,Z4,[merged budget cell Z4] R1114: Ile-Cruz. N1 (Mugulama) | R1102: Regone-Gurué | R653: Mocuba-Lugela,,,,,107468.19,107132.77,100,107468190.00,107132770.00,budget of the merged cell spanning the listed road rows
+78,76,Tabela 60,67,road,Zambezia,Z5,R650: Milange-Morire,,,,0,,,,,,
+78,76,Tabela 60,68,group_budget,Zambezia,Z5,[merged budget cell Z5] R650: Milange-Morire,,,,,0.00,0.00,0,0.00,0.00,budget of the merged cell spanning the listed road rows
+78,76,Tabela 60,69,summary,Niassa,,Niassa,365,350,15,96,202621.13,167237.93,83,202621130.00,167237930.00,
+78,76,Tabela 60,70,road,Niassa,N1,N14: Majune-Marrupa,63,48,1,75,,,,,,
+78,76,Tabela 60,71,road,Niassa,N1,R734: Metangula-Cobue,111,111,14,100,,,,,,
+78,76,Tabela 60,72,group_budget,Niassa,N1,[merged budget cell N1] N14: Majune-Marrupa | R734: Metangula-Cobue,,,,,83055.05,78405.37,94,83055050.00,78405370.00,budget of the merged cell spanning the listed road rows
+78,76,Tabela 60,73,road,Niassa,N2,R720: Cuamba-Mecanhelas,91,91,,100,,,,,,
+78,76,Tabela 60,74,road,Niassa,N2,N360: Maua-Metarica,80,80,,100,,,,,,
+78,76,Tabela 60,75,road,Niassa,N2,R625: Cuamba-Etatara-Rio Lúrio,20,20,,100,,,,,,
+78,76,Tabela 60,76,group_budget,Niassa,N2,[merged budget cell N2] R720: Cuamba-Mecanhelas | N360: Maua-Metarica | R625: Cuamba-Etatara-Rio Lúrio,,,,,119566.08,88832.56,74,119566080.00,88832560.00,budget of the merged cell spanning the listed road rows
+79,77,Tabela 60,77,road,Niassa,N3,N13: Cuamba-Mandimba,,,,0,,,,,,
+79,77,Tabela 60,78,group_budget,Niassa,N3,[merged budget cell N3] N13: Cuamba-Mandimba,,,,,,,0,,,budget of the merged cell spanning the listed road rows; no budget/expense printed in PDF (blank)
+79,77,Tabela 60,79,summary,Quelimane,,Quelimane,8,6,4,75,356281.63,351307.28,99,356281630.00,351307280.00,
+79,77,Tabela 60,80,road,Quelimane,Q1,Rehabilitation of Paulo Samuel Kankomba Avenue,2,1,,89,,,,,,
+79,77,Tabela 60,81,road,Quelimane,Q1,Liberty Avenue,3,2,,53,,,,,,
+79,77,Tabela 60,82,road,Quelimane,Q1,Av. 7 de Setembro and Av. Karl Marx,1,0,,89,,,,,,
+79,77,Tabela 60,83,road,Quelimane,Q1,Rehabilitation of Streets 3040 and 3042,3,2,,94,,,,,,
+79,77,Tabela 60,84,road,Quelimane,Q1,Rehabilitation of 4000 Street,1,0,,52,,,,,,
+79,77,Tabela 60,85,group_budget,Quelimane,Q1,[merged budget cell Q1] Rehabilitation of Paulo Samuel Kankomba Avenue | Liberty Avenue | Av. 7 de Setembro and Av. Karl Marx | Rehabilitation of Streets 3040 and 3042 | Rehabilitation of 4000 Street,,,,,177433.40,177433.40,100,177433400.00,177433400.00,budget of the merged cell spanning the listed road rows
+79,77,Tabela 60,86,road,Quelimane,Q2,Construction of a Bridge over the Inhangombe River,,,1,80,,,,,,
+79,77,Tabela 60,87,road,Quelimane,Q2,Construction of a Bridge over the Ilalane River,,,1,100,,,,,,
+79,77,Tabela 60,88,road,Quelimane,Q2,Repair of the Metal Bridge over the Incidua River,,,1,96,,,,,,
+79,77,Tabela 60,89,road,Quelimane,Q2,Repair of the Metal Bridge over the Namuinho River,,,1,100,,,,,,
+79,77,Tabela 60,90,road,Quelimane,Q2,Repair of the Metal Bridge over the Ivagalane River,,,0,30,,,,,,
+79,77,Tabela 60,91,group_budget,Quelimane,Q2,[merged budget cell Q2] Construction of a Bridge over the Inhangombe River | Construction of a Bridge over the Ilalane River | Repair of the Metal Bridge over the Incidua River | Repair of the Metal Bridge over the Namuinho River | Repair of the Metal Bridge over the Ivagalane River,,,,,178848.22,173873.87,97,178848220.00,173873870.00,budget of the merged cell spanning the listed road rows
+79,77,Tabela 60,92,summary,Matola,,Matola,4,4,0,100,190140.80,188658.75,99,190140800.00,188658750.00,
+79,77,Tabela 60,93,road,Matola,MA1,Jossias Tongagare,1,1,,100,,,,,,
+79,77,Tabela 60,94,road,Matola,MA1,Patrice Lumumba-T3,0,0,,100,,,,,,
+79,77,Tabela 60,95,road,Matola,MA1,Patrice Lumumba-Singathela,1,1,,100,,,,,,
+79,77,Tabela 60,96,road,Matola,MA1,Machava Socimol (km 15)-Nkobe,0,0,,100,,,,,,
+79,77,Tabela 60,97,group_budget,Matola,MA1,[merged budget cell MA1] Jossias Tongagare | Patrice Lumumba-T3 | Patrice Lumumba-Singathela | Machava Socimol (km 15)-Nkobe,,,,,145545.81,144423.58,99,145545810.00,144423580.00,budget of the merged cell spanning the listed road rows
+79,77,Tabela 60,98,road,Matola,MA2,Mutateia Avenue,1,1,,100,,,,,,
+79,77,Tabela 60,99,road,Matola,MA2,African Union Avenue,1,1,,100,,,,,,
+79,77,Tabela 60,100,road,Matola,MA2,Joaquim Chissano Avenue,1,1,,100,,,,,,
+79,77,Tabela 60,101,group_budget,Matola,MA2,[merged budget cell MA2] Mutateia Avenue | African Union Avenue | Joaquim Chissano Avenue,,,,,44594.99,44235.17,99,44594990.00,44235170.00,budget of the merged cell spanning the listed road rows
+79,77,Tabela 60,102,summary,Alto Molocue,,Alto Molocue,0,0,2,100,9658.71,9455.77,98,9658710.00,9455770.00,
+79,77,Tabela 60,103,road,Alto Molocue,AM1,Bridge over the Molocue River,,,1,100,,,,,,
+79,77,Tabela 60,104,road,Alto Molocue,AM1,Metallic Bridge over Rio Mucaca,,,1,100,,,,,,
+79,77,Tabela 60,105,group_budget,Alto Molocue,AM1,[merged budget cell AM1] Bridge over the Molocue River | Metallic Bridge over Rio Mucaca,,,,,9658.71,9455.77,98,9658710.00,9455770.00,budget of the merged cell spanning the listed road rows
+80,78,Tabela 60,106,summary,Quissico,,Quissico,0,0,0,0,0.00,0.00,0,0.00,0.00,
+80,78,Tabela 60,107,road,Quissico,QS1,NC: Cross. N1-Access to Salinas Bridge,,,0,0,,,,,,
+80,78,Tabela 60,108,group_budget,Quissico,QS1,[merged budget cell QS1] NC: Cross. N1-Access to Salinas Bridge,,,,,0.00,0.00,0,0.00,0.00,budget of the merged cell spanning the listed road rows
+80,78,Tabela 60,109,summary,Lichinga,,Lichinga,0,0,2,100,13762.49,13762.49,100,13762490.00,13762490.00,
+80,78,Tabela 60,110,road,Lichinga,L1,Sambula Aqueduct,,,1,100,,,,,,
+80,78,Tabela 60,111,road,Lichinga,L1,Bridge over the Chiulucuto River,,,1,100,,,,,,
+80,78,Tabela 60,112,group_budget,Lichinga,L1,[merged budget cell L1] Sambula Aqueduct | Bridge over the Chiulucuto River,,,,,13762.49,13762.49,100,13762490.00,13762490.00,budget of the merged cell spanning the listed road rows
+80,78,Tabela 60,113,summary,Milange,,Milange,0,0,2,100,12550.79,10844.21,86,12550790.00,10844210.00,
+80,78,Tabela 60,114,road,Milange,MI1,NC: Cruz. Mussusso-EPC Josina Machel,,,1,100,,,,,,
+80,78,Tabela 60,115,group_budget,Milange,MI1,[merged budget cell MI1] NC: Cruz. Mussusso-EPC Josina Machel,,,,,7857.84,6966.70,89,7857840.00,6966700.00,budget of the merged cell spanning the listed road rows
+80,78,Tabela 60,116,road,Milange,MI2,NC: Cross. R650-Municipal Building,,,1,100,,,,,,
+80,78,Tabela 60,117,group_budget,Milange,MI2,[merged budget cell MI2] NC: Cross. R650-Municipal Building,,,,,4692.95,3877.51,83,4692950.00,3877510.00,budget of the merged cell spanning the listed road rows
+80,78,Tabela 60,118,summary,,,Supervision and Monitoring Services,0,0,0,0,213766.63,173668.09,81,213766630.00,173668090.00,
+80,78,Tabela 60,119,group_budget,Supervision,S-GI,Provinces of Gaza and Inhambane,,,,,64815.71,49357.67,76,64815710.00,49357670.00,supervision/M&E consultancy; no road rows
+80,78,Tabela 60,120,group_budget,Supervision,S-SMT,"Provinces of Sofala, Manica and Tete",,,,,50172.58,42819.79,85,50172580.00,42819790.00,supervision/M&E consultancy; no road rows
+80,78,Tabela 60,121,group_budget,Supervision,S-ZN,Provinces of Zambezia and Niassa,,,,,98778.34,71215.26,72,98778340.00,71215260.00,supervision/M&E consultancy; no road rows
+80,78,Tabela 60,122,group_budget,Supervision,S-ME,CERC Monitoring and Evaluation,,,,,,10275.37,0,,10275370.00,supervision/M&E consultancy; no road rows
+80,78,Tabela 60,123,summary,,,TOTAL CERC,2594,2517,367,97,3408113.73,3089879.01,91,3408113730.00,3089879010.00,expense printed split across two lines: 3 089 / 879.01

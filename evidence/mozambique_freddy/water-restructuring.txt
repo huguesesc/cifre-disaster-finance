@@ -1,0 +1,969 @@
+Public Disclosure Authorized
+
+
+
+
+                                                                                 $
+                                                                                                                   Report No: RES00205
+
+
+
+                                                                  RESTRUCTURING PAPER
+Public Disclosure Authorized
+
+
+
+
+                                                                             ON A
+                                                             PROPOSED PROJECT RESTRUCTURING
+                                                                                 OF
+
+
+                                                       Rural and Small Towns Water Security Project
+                                                                APPROVED ON 14-Dec-2021
+
+                                                                                 TO
+Public Disclosure Authorized
+
+
+
+
+                                                                  Republic of Mozambique
+
+
+
+                               Water
+                               Eastern And Southern Africa
+Public Disclosure Authorized
+
+
+
+
+                                                      Regional Vice President:       Victoria Kwakwa
+                                                           Regional Director:        Iain G. Shuker
+                                                            Country Director:        Zviripayi Idah Pswarayi Riddihough
+                                                           Practice Manager:         Francis Ghesquiere
+                                                        Task Team Leader(s):         Chantal Richey, Jaime Palalane
+        The World Bank
+        Rural and Small Towns Water Security Project (P173518)
+
+
+
+ABBREVIATIONS AND ACRONYMS
+
+
+AIAS        Water and Sanitation Infrastructures Administration (Administração das Infra‐estruturas de Água e
+            Saneamento)
+ANE         National Roads Administration of Mozambique (Administração Nacional de Estradas)
+CERC        Contingency Emergency Reconstruction Component
+CRI         Corporate Results Indicator
+DNAAS       National Directorate of Water Supply and Sanitation (Direcção Nacional de Abastecimento de Água e
+            Saneamento)
+DNGRH       National Directorate of Water Resources Management (Direcção Nacional de Gestão de Recursos Hídricos)
+ESMF        Environmental and Social Management Framework
+E&S         Environmental and Social
+GRM         Grievance redress mechanism
+IDA         International Development Association
+IRM         Immediate Response Mechanism
+IRI         Intermediate Results Indicator
+FIPAG       Water Supply Asset Holding and Investment Fund (Fundo de Investimento e Património do Abastecimento de
+            Água)
+MADER       Ministry of Agriculture and Rural Development (Ministério da Agricultura e Desenvolvimento Rural)
+MAEFP       Ministry of State Administration and Public Service (Ministério da Administração Estatal e Função Pública)
+MEF         Ministry of Economy and Finance (Ministério das Finanças)
+MINEDH      Ministry of Education and Human Development (Ministério da Educação e Desenvolvimento Humano)
+MISAU       Ministry of Health (Ministério da Saúde)
+MOPHRH      Ministry of Public Works, Housing and Water Resources (Ministério das Obras Públicas, Habitação e Recursos
+            Hídricos)
+PAP         Project Affected People
+PDO         Project Development Objective
+PIU         Project Implementation Unit
+SC          Steering Committee
+SDR         Special Drawing Rights
+The World Bank
+Rural and Small Towns Water Security Project (P173518)
+        The World Bank
+        Rural and Small Towns Water Security Project (P173518)
+
+
+
+
+@#&OPS~Doctype~OPS^dynamics@restrhybridbasicdata#doctemplate
+
+BASIC DATA
+
+Product Information
+
+Operation ID                                               Operation Name
+P173518                                                    Rural and Small Towns Water Security Project
+
+Product/Financing Instrument                               Geographical Identifier
+
+Investment Project Financing (IPF)                         Mozambique
+
+Approval Date                                              Current Closing Date
+
+14-Dec-2021                                                30-Jun-2027
+
+Environmental and Social Risk Classification (ESRC)
+Substantial
+
+
+
+
+Organizations
+Borrower                                                  Responsible Agency
+Republic of Mozambique                                    Ministry of Public Works, Housing, and Water Resources
+@#&OPS~Doctype~OPS^dynamics@restrhybridoperationstatus#doctemplate
+OPERATION STATUS
+
+Project Development Objective (DO)
+
+Original Development Objective
+The objective of the project is to increase access to improved water supply and sanitation services in selected small
+towns and rural areas of Mozambique.
+
+Disbursement Summary (in USD million)
+
+    Source of Funds            Net Commitment              Disbursed              Undisbursed            % Disbursed
+
+IBRD                                              --                      --                      --                    0
+
+
+
+                                                                                                                        i
+         The World Bank
+         Rural and Small Towns Water Security Project (P173518)
+
+
+
+IDA                                        138.57                 57.37   82.19   41.11
+
+Grants                                          --                   --      --      0
+
+Policy Waivers
+Does this restructuring trigger the need for any policy
+waiver(s)?                                                                          No
+@#&OPS~Doctype~OPS^dynamics@restrhybridmpa#doctemplate
+@#&OPS~Doctype~OPS^dynamics@restrhybridmpa#doctemplate
+
+
+
+
+                                                                                      ii
+      The World Bank
+      Rural and Small Towns Water Security Project (P173518)
+
+
+
+
+                                                               TABLE OF CONTENTS
+
+
+I. PROJECT STATUS AND RATIONALE FOR RESTRUCTURING ........................................................................................1
+II. DESCRIPTION OF PROPOSED CHANGES ....................................................................................................................3
+III. PROPOSED CHANGES................................................................................................................................................8
+IV. DETAILED CHANGE(S) ...............................................................................................................................................8
+       The World Bank
+       Rural and Small Towns Water Security Project (P173518)
+
+
+
+I. PROJECT STATUS AND RATIONALE FOR RESTRUCTURING
+
+ A.   Project Description
+
+ 1. The Rural and Small Towns Water Security Project is supporting investments to reduce the access gap to
+ improved water supply and sanitation services in rural spaces and small towns. The project interventions focus on
+ Nampula and Zambezia provinces, two of the most populated and poorest provinces of the country. Those two
+ provinces are also characterized by the lowest access rates to safe water and sanitation. The project was approved on
+ December 14, 2021, signed on December 27, 2021, and declared effective on March 16, 2022. The project is entirely
+ financed by the International Development Association (IDA) in the original amount of SDR106 million (US$150 million
+ equivalent). The Project Development Objective (PDO) is to increase access to improved water supply and sanitation
+ services in selected small towns and rural areas of Mozambique. The project consists of four components: Component
+ 1: Enhancement of Water Supply and Sanitation Services in Small Towns; Component 2: Enhancement of water supply
+ and sanitation services in rural areas; Component 3: Institutional and project management support; and Component 4
+ - Contingency Emergency Response.
+ 2. The Project Development Objective (PDO) is to increase access to improved water supply and sanitation services
+ in selected small towns and rural areas of Mozambique. The project consists of the following four components:
+ 3. Component 1: Enhancement of Water Supply and Sanitation Services in Small Towns (allocation US$99.5 million
+ equivalent): The objective of this component is to increase access to improved water supply and sanitation in small
+ towns and to finance the performance improvement of services.
+ 4. Component 2: Enhancement of water supply and sanitation services in rural areas (allocation US$33.5 million
+ equivalent): The objective of this component is to increase access to improved water supply and sanitation in rural
+ areas.
+ 5. Component 3: Institutional and project management support (US$17.0 million equivalent): This component is
+ financing a set of activities that will support the institutional development of the sector, women’s empowerment, and
+ the strengthening of the regulatory role, besides providing technical assistance to support the project implementation.
+ 6.   Component 4 - Contingency Emergency Response (CERC) with a zero allocation.
+
+
+
+ B. Overall Status
+ 7. The overall implementation of the project is progressing well in relation to the original objectives with
+ disbursement at 41 percent, slightly above the level projected at the design stage. Currently, 76% of the funds have
+ been committed, with contracts signed and works under implementation for the construction of the investments in
+ the water supply infrastructure. Consultations for the design of the complementary water supply investments are
+ ongoing and are expected to be completed by the end of the first half of 2025. The main challenge of the project is
+ related to the relatively slow progress in the procurement of key consultancy services that will help define the
+ sanitation investments to be supported by the project. The likelihood of achieving the PDO is high, and implementation
+ progress is moderately satisfactory, reflecting good progress on water supply investments and delays in the design of
+ sanitation investments.
+ 8. The project has acceptable fiduciary arrangements. The implementing agencies remain committed to and comply
+ with the Bank's procurement rules. The quality of the project's tender documents and reports is improving. Minor
+ shortcomings relate to the length of time taken to complete procurement procedures, which is being addressed by
+ strengthening procurement capacity and evaluation teams. The Implementing Agencies continue to maintain financial
+ management arrangements acceptable to the Bank and submit interim financial reports of acceptable quality;
+
+                                                                                                                 Page 1
+      The World Bank
+      Rural and Small Towns Water Security Project (P173518)
+
+
+however, the component implemented by DNAAS has an overdue audit report. To improve FM practices, the
+implementing agencies are in the process of introducing accounting software.
+9. Safeguards are in place and considered adequate for the risk assessment and mitigation required. The project
+continues to comply with the Environmental and Social Commitment Plan (ESCP), supported by regular reporting and
+monthly meetings between the Bank and the Project Implementing Units (PIU). The PIU at AIAS and DNAAS continues
+to function as a unified team, supported by Environmental and Social (E&S) specialists, including a full-time Gender-
+Based Violence (GBV) specialist. The provincial E&S teams in Zambezia and Nampula are operational. Staffing has been
+strengthened through the Young Female Talents Initiative, which involves female trainees at central and provincial
+levels. Regular reporting is being observed, with semi-annual E&S compliance reports being submitted, and the Bank
+is holding monthly meetings with the PIUs to address challenges and ensure ESF compliance. The project's Grievance
+Redress Mechanism (GRM) is operational, and several channels have been established to address general and SEA/SH-
+specific grievances. The GBV service provider has been recruited and will start operations in December 2024.
+
+C.   Rationale for restructuring
+
+10. The rationale for the restructuring is to accommodate and reflect the activation of the Contingency Emergency
+Reconstruction Component (CERC) for the project, which was approved in May 2023 by the World Bank. The CERC
+activation was in response to the destruction caused by Cyclone Freddy and the pressing need to support rehabilitation
+in the transport, education, health, energy, water supply and sanitation, agriculture, and urban sectors across the
+country as a result.
+11. Cyclone Freddy caused significant damage to social and economic infrastructure, displacement of the
+population, and disruption of the provision of basic services. Tropical Cyclone (TC) Freddy made landfall twice in
+Mozambique in February and March of 2023. It made its first landfall on February 24, 2023, in Vilanculos District, in
+Inhambane Province, as a Moderate Tropical Storm and affected five provinces in Mozambique (Sofala, Inhambane,
+Gaza, Maputo province, and Maputo city). The Province of Inhambane was by far the hardest hit. TC Freddy made its
+second landfall on March 11, 2023, in the Namacurra district, in Zambezia province as a Category 4 Cyclone, affecting
+six provinces (Zambezia, Tete, Niassa, Sofala, Manica, and Nampula), with Zambezia by far the most affected province.
+Overall, the cyclone affected 1,187,265 people, with 698 wounded and 183 confirmed deaths; 283,618 houses reported
+severe damages, including 132,364 houses destroyed and 67,912 houses flooded. In addition, 123 health units and
+2,549 classrooms (in 1,268 schools) reported damages, affecting over 230,329 students and 4,337 teachers. In the
+transport sector, over 4,334 km of roads and 9 critical bridges were damaged, and 73 roads were temporarily
+impassable. Water supply, energy, agriculture, and fisheries were also affected, with recorded damages to 15 water
+supply systems, 164 boreholes, and 637 electricity poles. The storm also affected a total of 390,043 hectares of crops,
+246 fishing gear, and 306 pisciculture tanks.
+12. On April 14, 2023, the Government requested the World Bank activation of the CERC of US$151 million for
+supporting Government efforts for emergency response. The proposed emergency response focused on the rapid
+restoration of transport infrastructure, the provision of education, health, energy, water supply, and sanitation
+services, and the resumption of agricultural activity in the affected areas, including in the municipalities hardly hit, such
+as the cities of Maputo, Matola and Quelimane, and key towns in the provinces of Inhambane, Tete, Niassa, and
+Nampula. On May 3, 2023, the World Bank approved the activation of the CERC of US$150 million for emergency
+response in the affected areas, mobilized from the following IPF operations: Digital Governance and Economy Project
+(P172350, IDA-D9060), with a contribution of US$ 50 million; Mozambique Northern Urban Development Project
+(P175266, IDA-D9430), US$ 20 million; Rural and Small Towns Water Security Project (P173518, IDA-D9410), US$ 30
+million; and Mozambique Digital Acceleration Project (P176459; IDA-71820), US$50 million, respectively. These
+projects were selected for CERC activation based on their high rates of non-disbursed and non-committed resources
+(over 85%), and their young implementation age ranging from 4 to 5 years to the closing date.
+
+                                                                                                                     Page 2
+       The World Bank
+       Rural and Small Towns Water Security Project (P173518)
+
+
+ 13. The Ministry of Economy and Finance (MEF) serves as the CERC Coordinating Authority. The CERC activities are
+ being implemented for a period between 12 to 18 months, through ten (10) existing World Bank-funded Project
+ Implementation Units (PIU) already in place in the sectors. A CERC Steering Committee (SC) chaired by the Minister of
+ Economy and Finance and composed of the Ministers of Public Works, Housing and Water Resources (MOPHRH),
+ Agriculture and Rural Development (MADER), Education and Human Development (MINEDH), Health (MISAU), Energy
+ and Mineral Resources (MIREME) and State Administration and Public Service (MAEFP) was established to provide
+ high-level political orientation and oversight of the implementation of CERC activities in all sectors and municipalities.
+ 14. The CERC activation for this project entails reallocating US$30 million to the CERC Component (Component 4)
+ from the other components, adjusting project activities and indicators accordingly and adding new Implementing
+ Agency (IA) arrangement.
+ 15. The restructuring does not require changes to the Project Development Objective (PDO), and the Theory of
+ Change will remain as it was under the design of the project. However, the restructuring does impact the original
+ target indicator values at PDO and Intermediate levels due to changes in the reduced financing which necessitates
+ changes in project activities and scope, as detailed below. The restructuring does not affect the closing date.
+ Additionally, there will be no change to the environmental and social (E&S), procurement, or financial management
+ arrangements.
+
+
+
+II. DESCRIPTION OF PROPOSED CHANGES
+
+ 16. To reallocate US$ 30 million to Component 4 for the CERC, two other components of the project were reduced,
+ namely Infrastructure Components 1 and 2. In addition, the restructuring will be used to make minor adjustments to
+ improve the clarity of project activities. As the allocations for Components 1 and 2 were reduced, the project is
+ prioritizing investments with more advanced designs (readiness for implementation) and those that will contribute
+ most to the PDO (maximizing impact).
+ 17. Component 1: Enhancement of Water Supply and Sanitation Services in Small Towns (decreased to US$77.9
+ million equivalent; previous allocation US$99.5 million equivalent). The number of small towns' water supply systems
+ to be intervened reduced from 17 to 11, the number of rural growth poles systems from 22 to 9, and the upgrade of
+ 29 school toilets was canceled. The original scope of sanitation investments in small towns at the household level was
+ maintained.
+ 18. Component 2: Enhancement of Water Supply and Sanitation Services in rural areas (decreased to US$25.1
+ million equivalent; previous allocation US$33.5 million equivalent). The number of multiuse solar systems to be
+ installed reduced from 100 to 22, while the number of dispersed water points to be built was kept at the original scope
+ of 400. The upgrade of 150 school toilets was canceled. The original scope of sanitation investments at the household
+ level was maintained.
+ 19. Component 3: Institutional Development and Project Management Support (US$17.0 million equivalent). This
+ component will remain unchanged.
+ 20. Component 4: Contingent Emergency Response Component (increased to US$30 million equivalent). The CERC
+ activities for Rural and Small Towns Project entails investments in water supply, sanitation and water resources
+ management infrastructure, specifically: (i) rehabilitation of rural water supply systems and dispersed waterpoints with
+ handpumps, and the supply of disinfection kits for water treatment at household level and improved pit latrine slabs,
+ interventions to be implemented by the National Directorate of Water Supply and Sanitation (Direcção Nacional de
+ Abastecimento de Água e Saneamento - DNAAS); (ii) strengthening of dam safety, repair of dykes and replacement of
+ hydrological monitoring stations, interventions to be implemented by DNAAS on behalf of the National Directorate of
+
+                                                                                                                   Page 3
+      The World Bank
+      Rural and Small Towns Water Security Project (P173518)
+
+
+Water Resources Management (Direcção Nacional de Gestão de Recursos Hídricos - DNGRH); (iii) rehabilitation of small
+towns water supply systems, interventions to be implemented by the Water and Sanitation Infrastructures
+Administration (Administração das Infra‐estruturas de Água e Saneamento - AIAS); and (iv) rehabilitation of urban
+water supply systems, interventions to be implemented by the Water Supply Asset Holding and Investment Fund
+(Fundo de Investimento e Património do Abastecimento de Água – FIPAG; new IA).
+21. The CERC also entails activities to be implemented by institutions not from the water sector, specifically: (i) the
+rehabilitation of roads across the country and will be implemented by the National Roads Administration of
+Mozambique (Administração Nacional de Estradas - ANE; new IA), which is the agency responsible for the
+implementation of road infrastructure projects including World Bank-financed projects; and (ii) the rehabilitation of
+damaged health infrastructure, interventions to be implemented by the MISAU (new IA).
+22. Reallocations. The reallocation of US$30 million to Component 4 for the CERC and the addition of CERC activities
+will require reallocation between disbursement categories, moving SDR22,769,188.73 equivalent of US$30 million into
+Category 4 (emergency expenditures) from Category 1 (goods, works, non-consultancy services, consultancy services,
+block grants, operational costs and trainings).
+23. Results Framework. The results framework is being amended to reflect the reduced scope for components 1 and
+2, and the activation of the CERC component 4. The PDO indicators and five intermediate results indicators (IRI) have
+their end targets adjusted. Three intermediate indicators were added to account for beneficiaries from CERC activities.
+Table 1 summarizes these changes. To account for the project contribution to the new World Bank Corporate
+Scorecards, there was an alignment of the PDO indicators with the Corporate Results Indicator (CRI) millions of people
+provided with water, sanitation, and hygiene, of which (%) is safely managed (CRI#1). Four other IRI were added to
+account for the project contribution to the following CRI: millions of displaced people and people in host communities
+provided with services and livelihoods (CRI#2), and millions of people benefitting from greater gender equality, of
+which (%) from actions that expand and enable economic opportunities (CRI#3).
+Table 1 – Summary of changed indicators and targets
+                                      Indicator                                  CRI    Previous target       Revised target
+ PDO Indicators
+
+                                                                                                487,000                534,900
+ People provided with at least basic water (Number of people) [revised]
+ Of which are female (50%)
+                                                                                CRI#1           243,500                267,450
+ Of which are youth (66%) [new]
+                                                                                                          -            353,000
+ Of which from post-cyclone restored services [new]
+                                                                                                          -            206,800
+
+ People provided with improved access to safely managed sanitation (Number of                   282,000                276,880
+ people) [revised]
+ Of which are female (50%)                                                                      141,000                138,440
+                                                                                CRI#1
+ Of which are youth (66%) [new]                                                                           -            182,740
+
+ Of which from post-cyclone restored services [new]                                                       -             98,800
+
+ Intermediate Results Indicators
+
+ Small towns and rural growth centers water supply systems with new systems,
+                                                                                                      39                       20
+ rehabilitated or expanded under the project (Number) [revised]
+
+
+
+                                                                                                                       Page 4
+      The World Bank
+      Rural and Small Towns Water Security Project (P173518)
+
+
+
+                                      Indicator                                       CRI    Previous target       Revised target
+Piped household water connections that are resulting from the project intervention
+(newly constructed or rehabilitated) in small towns and rural growth centers                           36,500                17,500
+(Number) [revised]
+
+Delegated small-towns water supply schemes fully covering operational costs
+                                                                                                           17                       12
+(Number) [revised]
+
+Girls provided with access to improved school sanitation facilities and MHM
+                                                                                                       14,500                        -
+education programs supported by the project in small towns (Number) [removed]
+
+Internally displaced persons supported with accessing and utilizing services and
+                                                                                                               -              5,200
+livelihoods (Number of people) [new]
+                                                                                     CRI#2                     -              2,600
+Of which are female (50%)
+                                                                                                               -              3,430
+Of which are youth (66%)
+
+People in host communities supported with accessing and utilizing services and
+                                                                                                               -             14,650
+livelihoods (Number of people) [new]
+                                                                                     CRI#2                     -              7,325
+Of which are female (50%)
+                                                                                                               -              9,660
+Of which are youth (66%)
+
+Functioning multiuse solar water points and mini-systems built under the project
+                                                                                                          100                       30
+(Number) [revised]
+
+Girls provided with access to improved school sanitation facilities and MHM
+                                                                                                       37,500                        -
+education programs supported by the project in small towns (Number) [removed]
+
+People benefiting from actions to expand and enable economic opportunities
+                                                                                                               -                160
+(Number of people) [new]
+                                                                                     CRI#3                     -                120
+Of which are female (75%)
+                                                                                                               -                    80
+Of which are youth (50%)
+
+
+People benefiting from actions to expand women’s participation in decision-making
+                                                                                                               -                100
+(Number of people) [new]                                                             CRI#3
+                                                                                                               -                    50
+Of which are youth (50%)
+
+
+Women WASH entrepreneurs provided with business development grants and
+                                                                                                               -                    50
+training under the Project (Number of people) [revised]
+                                                                                     CRI#3                     -                    50
+Of which are female (100%) [new]
+                                                                                                               -                    25
+Of which are youth (50%) [new]
+
+Water supply system afected by Cyclone Freddy restored (Number) [new]                                          -                    43
+Primary systems                                                                                                -                    12
+Small towns and rural systems                                                                                  -                    31
+
+Dispersed water points with hand pumps afected by Cyclone Freddy restored [new]                                -                100
+
+
+
+                                                                                                                            Page 5
+      The World Bank
+      Rural and Small Towns Water Security Project (P173518)
+
+
+
+                                     Indicator                               CRI      Previous target       Revised target
+Households benefiting from slabs to restore toilets [new]                                               -             16,650
+
+
+
+
+Summary of Performance of E&S Risk Compliance
+24. The Project's environmental and social performance rating remains Moderately Satisfactory (MS) after the
+ISM (November 2024). The PIU at AIAS and DNAAS continues to function as a unified team, supported by E&S
+specialists, including a full-time GBV Specialist. Provincial E&S teams in Zambezia and Nampula are operational, with
+staffing reinforced by the "Young Female Talents Initiative," engaging women trainees at central and provincial levels.
+Capacity building is ongoing, with all E&S staff completing ESF training and participating in a World Bank-led
+workshop. The recruitment of a replacement E&S Specialist at DNAAS is in the final stages, with onboarding expected
+shortly. Progress continues on the design of the Environmental and Social Management System (ESMS), although
+delays in the approval of the operational manual are impacting timelines. Key E&S instruments, including ESMPs for
+CERC and other activities, are under preparation. Environmental licensing processes for dispersed water sources in
+Zambezia and Nampula are progressing. Regular reporting is being observed, with semiannual E&S compliance
+reports submitted, and the Bank holds monthly meetings with the PIUs to address challenges and ensure ESF
+compliance. The project’s GRM is operational, with multiple channels established to address general and SEA/SH-
+specific complaints. Grievance Redress Committees are being set up in intervention areas, and sensitization on
+grievance processes is ongoing. The updated SEP has been redisclosed, and stakeholder engagement is progressing
+effectively. The GBV Service Provider has been recruited, with operations starting in December 2024. Sensitization
+campaigns, supported by provincial gender directorates, are underway, and mapping of GBV services around
+intervention areas has begun. SEA/SH-sensitive GRM channels are being integrated, and community focal points have
+received targeted training. CERC activities face challenges due to their geographic dispersion. A Corrective Action Plan
+has been developed, involving local authorities and entities like ARA-Sul and FIPAG in E&S monitoring. Community
+sensitization on GRM and SEA/SH risks is being intensified to address gaps. The project’s environmental and social
+performance rating remains as Moderately Satisfactory (MS) and will be reviewed after the next ISM. The project
+remains in compliance with the ESCP, supported by regular reporting and monthly Bank-PIU meetings. The
+anticipated onboarding of the DNAAS E&S Specialist will further strengthen the project’s capacity to manage E&S
+risks effectively. The project remains in compliance with the ESCP, supported by regular reporting and monthly Bank-
+PIU meetings. The anticipated onboarding of the DNAAS E&S Specialist will further strengthen the project’s capacity
+to manage E&S risks effectively.
+
+Describe any E&S issues and impacts associated with the change in project design. Identify and describe any
+potential large scale, significant and/or irreversible impacts.
+25. The activities proposed under CERC focus on rehabilitation and building-back better of existing damaged
+infrastructures, hence it is expected that most of anticipated risks and impacts will be site-specific, temporary,
+reversible, and easily manageable. There are also several positive environmental and social impacts that will arise
+from the proposed activities which include restoration of communication and transport, improved access for relief
+activities in crisis-hit areas, improved livelihoods, clearing of debris, etc. These activities are not expected to cause
+significant impacts related to land acquisition/ land taking, land use change, physical or economic displacement of
+Project Affected People (PAP) or conversion natural habitats
+
+Describe any potential indirect and/or long-term impacts due to anticipated future activities in the project areas.
+
+                                                                                                                     Page 6
+     The World Bank
+     Rural and Small Towns Water Security Project (P173518)
+
+
+
+26. The proposed CERC activities are not expected to cause long-term impacts or those that cannot be reversed
+such as land acquisition/ land taking, land use change, physical or economic displacement of Project Affected People
+(PAP) or conversion natural habitats.
+
+Describe any project alternatives (if relevant) considered to help avoid or minimize adverse impacts.
+27. In order to minimise adverse social impacts, including the reduction of funds for the main project investments,
+the restructuring is being carried out by prioritising activities that maximise the number of beneficiaries and
+focusing on underserved areas. In addition, the design of the project intervention considers a phased approach to
+ensure that an initial investment can be made in the maximum number of small towns and rural areas. As part of this
+phased approach, project investments will prioritise upstream investments to mobilise additional water and use
+performance-based contracts to incentivise operators to allocate part of their revenues to extending service to parts
+of the population not covered in the first phase. The activities proposed under CERC focus on rehabilitating and
+upgrading existing damaged infrastructure, so it is expected that most of the anticipated risks and impacts will be
+site-specific, temporary, reversible and easily manageable.
+
+Describe measures taken by the borrower to address E&S policy issues. Provide an assessment of borrower capacity
+to plan and implement the measure described.
+
+28. The borrower prepared, consulted upon and publicly disclosed a CERC-ESMF which identifies and proposes
+mitigation measures for the risks and impacts associated with planned CERC activities in line with the Mozambican
+environmental and social legal framework as well as the World Bank’s safeguards policies. The guidance under the
+CERC-ESMF is being used to prepare site-specific instruments for each CERC component activities that is being
+supported under this project. The Bank has reviewed the TORs for the site-specific instruments and provided
+clearance accordingly.
+
+Identify key stakeholders and describe the mechanism for consultation and disclosure on E&S policies, with an
+emphasis of potentially affected people.
+
+29. The four projects used for CERC activation provide for establishment of a Grievance Redress Mechanism (GRM)
+sensitive for GBV/SEA/SH risks and impacts prepared as part of the SEP. The Grievance Redress Mechanisms (GRM)
+was deployed to register and address issues faced by beneficiaries, system users, stakeholders and the local
+communities and project workers. The GRMs focus on the inclusion of vulnerable and marginalized individuals or
+groups, and it will include ad hoc measures to ethically and safely collect and handle SEA/SH-related cases. Similarly,
+the RSTWSP ((P173518) prepared and disclosed prior to appraisal (25/Aug/2021) a detailed Stakeholder Engagement
+Plan (SEP). The SEP includes details of types, frequency and approach to consultations, information sharing and
+Grievance Redress Mechanism (GRM) related procedures. The SEP mapped out the various stakeholders and sat out
+a strategy on how they will be engaged throughout the life cycle of the project; how and what project information
+will be shared at the different levels; how stakeholder concerns and feedback must be considered during the project
+design and implementation phases and how the project intends to manage grievances through the implementation
+of a project Grievance Readiness Mechanism (GRM). The SEP also allows for meaningful consultation in a participatory
+manner and was tailored to ensure involvement of disadvantaged and vulnerable groups in the communities,
+including specific provisions for the use of local language and information methods and communication techniques
+appropriate to the level of literacy of the stakeholders.
+
+
+
+
+                                                                                                                Page 7
+                   The World Bank
+                   Rural and Small Towns Water Security Project (P173518)
+
+
+
+
+     @#&OPS~Doctype~OPS^dynamics@restrhybridsummarychanges#doctemplate
+Summary changes
+
+
+
+
+III. PROPOSED CHANGES
+
+      Operation Information               Proposed Changes           Operation Information             Proposed Changes
+
+      Results                                        Yes             Reallocations                           Yes
+      Clients                                        Yes             Institutional Arrangement               Yes
+      Components                                     Yes             Loan Closing Date Extension             No
+      Development Objective                          No              Loan Cancellations                      No
+      Summary Description
+                                                     No              Financial Management                    No
+      (Operation Abstract)
+      Legal Operational Policies                     No              Procurement                             No
+      MFD/PCE                                        No              Implementation Schedule                 No
+      Risks                                          No
+      Legal Covenants                                No
+      Conditions                                     No
+      Implementation Modalities                      No
+      Disbursements Estimates                        No
+      Disbursements Arrangements                     No
+      DDO                                            No
+      Appraisal Summary                              No
+
+     @#&OPS~Doctype~OPS^dynamics@restrhybriddetailedchanges-disclose#doctemplate
+    IV. DETAILED CHANGE(S)
+
+
+     COMPONENTS
+                      Current                 Current                                   Proposed            Proposed Cost
+                                                                Action
+                  Component Name             Cost (USD)                              Component Name             (USD)
+     Component 1: Enhancement                                               Component 1: Enhancement
+     of Water Supply and                                                    of Water Supply and
+                                            99,500,000.00      Revised                                       77,900,000.00
+     Sanitation Services in Small                                           Sanitation Services in Small
+     Towns.                                                                 Towns.
+     Component 2: Enhancement                                               Component 2: Enhancement
+                                            33,500,000.00      Revised                                       25,100,000.00
+     of Water Supply and                                                    of Water Supply and
+
+
+                                                                                                                   Page 8
+        The World Bank
+        Rural and Small Towns Water Security Project (P173518)
+
+
+
+Sanitation Services in Rural                                         Sanitation Services in Rural
+Areas                                                                Areas
+Component 3: Institutional                                           Component 3: Institutional
+and Project Management              17,000,000.00    No Change       and Project Management               17,000,000.00
+Support                                                              Support
+Component 4: Contingent                                              Component 4: Contingent
+Emergency Response                            0.00    Revised        Emergency Response                   30,000,000.00
+Component (CERC)                                                     Component (CERC)
+TOTAL                             150,000,000.00                                                        150,000,000.00
+
+
+COSTS & FINANCING
+
+ Private Capital Facilitation
+
+ Is this an MFD-Enabling Project (MFD-EP)?
+
+
+
+ Is this project Private Capital Enabling (PCE)?
+
+
+
+LOANS
+
+
+Reallocations
+IDA-D9410-001                                            Cancellations (if any):              New Allocation:
+                                     Currency: XDR
+                                                         0.00                                 0.00
+
+                                                                                                    Financing %
+                                                                                                    (Type Total)
+Category        Expenditure             Current        Actuals +            Proposed
+  No.             Category             Allocation     Committed             Allocation       Current         Proposed
+   1        Gds,Wks,Ncs,Cs,Blk       104,590,000.0   11,774,122.37      81,820,811.00         100.00          100.00
+            Gnts,Oc,Tr;                     0
+    2       Resettlement Costs        690,000.00         0.00             690,000.00           0.00           100.00
+            under Project;
+    3       Refund of Project          720,000.00        0.00             720,000.00           0.00           100.00
+            Preparation Advan;
+    4       Emergency                     0.00       4,697,358.81       22,769,189.00          0.01           100.00
+            Expendtures Pt 4;
+            Total                    106,000,000.0                      106,000,000.0
+                                           0                                  0
+
+ENVIRONMENTAL & SOCIAL
+
+                                                                                                                   Page 9
+        The World Bank
+        Rural and Small Towns Water Security Project (P173518)
+
+
+
+
+Environmental & Social Assessment
+
+According to the E/S Specialist are there changes proposed to the operation’s design that                 Yes
+would impact the Bank’s E&S assessment?”
+
+CLIENTS
+Ministry of Public Works, Housing, and Water Resources
+Type                             Role                             Country
+Line Ministry/Ministerial
+                                 Implementing Agency              Mozambique
+Department
+
+
+Name                             Email                          Phone                       Survey
+Raul Mutevuie (Director)         bombatejunior@gmail.com        258                         Yes
+
+
+Republic of Mozambique
+Type                             Role                             Country
+Country/Regional
+                                 Borrower/Recipient               Mozambique
+Organization
+
+
+Name                             Email                          Phone                       Survey
+
+
+
+
+                                                                                                     Page 10
+         The World Bank
+         Rural and Small Towns Water Security Project (P173518)
+
+
+
+
+                                                                                        RESULTS
+                                                                               COUNTRY: Mozambique
+                                                                    Rural and Small Towns Water Security Project
+
+
+@#&OPS~Doctype~OPS^dynamics@restrannexpolicyandresult#doctemplate
+PDO Indicators by PDO Outcomes
+
+
+Number of people provided with improved access to water supply services
+           Indicator Name                          Baseline                       Actual (Previous)                Actual (Current)              Closing Period
+                                          Result              Month/Year       Result             Date        Result                  Date   Result         Month/Year
+New People provided with at least            0                 Jun/2021                                            0          15-May-2024    534,900         Jun/2027
+basic water (Number of people) CRI
+       New People provided with at           0                 Jun/2021                                            0          15-May-2024    267,450         Jun/2027
+       least basic water - Female
+       (Number of people) CRI
+       New People provided with at           0                 Jun/2021                                            0          15-May-2024    353,000         Jun/2027
+       least basic water - Youth
+       (Number of people) CRI
+       New People benefiting from            0                 Jun/2023                                            0          15-May-2024    206,800         Dec/2024
+       post-cyclone restored at least
+       basic water supply services
+       (Number of people)
+Number of people provided with access to safely managed sanitation services
+           Indicator Name                          Baseline                       Actual (Previous)                Actual (Current)              Closing Period
+                                          Result              Month/Year       Result             Date        Result                  Date   Result         Month/Year
+New People provided with safely              0                 Jun/2021                                            0          15-May-2024    276,880         Jun/2027
+managed sanitation (Number of
+people) CRI
+
+
+
+                                                                                                                                                                         Page 11
+          The World Bank
+          Rural and Small Towns Water Security Project (P173518)
+
+
+
+
+       New People provided with              0                 Jun/2021                                      0             15-May-2024        138,440         Jun/2027
+       safely managed sanitation -
+       Female (Number of people)
+       CRI
+       New People provided with              0                 Jun/2021                                      0             15-May-2024        182,740         Jun/2027
+       safely managed sanitation -
+       Youth (Number of people)
+       CRI
+       New People benefiting from            0                 Jun/2023                                      0             15-May-2024        98,800          Dec/2024
+       post-cyclone restored safely
+       managed sanitation services
+       (Number) (Number of
+       people)
+
+
+
+Intermediate Results Indicators by Components
+
+
+Component 1: Enhancement of Water Supply and Sanitation Services in Small Towns. Revised
+           Indicator Name                          Baseline                        Actual (Previous)                Actual (Current)                Closing Period
+                                          Result              Month/Year      Result               Date          Result                Date       Result       Month/Year
+Revise Small towns and rural growth        0.00                Jun/2021        0.00            15-May-2024       0.00           04-Dec-2024        20           Jun/2027
+centers water supply systems with
+new systems, rehabilitated or
+expanded under the project
+(Number)
+Revise Piped household water               0.00                Jun/2021        0.00            15-May-2024       0.00           04-Dec-2024     17,500.00       Jun/2027
+connections that are resulting from
+the project intervention (newly
+constructed or rehabilitated) in small
+towns and rural growth centers.
+(Number)
+
+
+
+
+                                                                                                                                                                           Page 12
+          The World Bank
+          Rural and Small Towns Water Security Project (P173518)
+
+
+
+
+Revise Delegated small-towns water          3.00                Jun/2021        3.00            15-May-2024   3.00           04-Dec-2024    17.00          Jun/2027
+supply schemes fully covering
+operational costs (Number)
+Revise Household receiving safely           0.00                Jun/2021        0.00            15-May-2024   0.00           04-Dec-2024   13,600.00       Jun/2027
+managed sanitation services under
+the project in small towns
+(Number)
+Revise Percentage of female staff          14.00                Jun/2021       14.00            15-May-2024   14.00          22-Nov-2024    33.00          Jun/2027
+employed in water supply schemes
+benefiting from project interventions.
+(Percentage)
+Revise Percentage of female staff          14.00                Jun/2021       14.00            15-May-2024   14.00          22-Nov-2024    33.00          Jun/2027
+employed in water supply schemes
+benefiting from project interventions.
+(Percentage)
+Revise Water supply systems achieving       0.00                Jun/2021        0.00            15-May-2024   0.00           04-Dec-2024     6.00          Jun/2027
+at least 10 percent average reduction
+in water loss / increase in energy
+efficiency (Number)
+Component 2: Enhancement of Water Supply and Sanitation Services in Rural Areas Revised
+           Indicator Name                           Baseline                        Actual (Previous)            Actual (Current)              Closing Period
+                                           Result              Month/Year      Result               Date      Result                Date    Result        Month/Year
+New Internally displaced persons             0                  Jun/2021                                        0           15-May-2024     5,200          Jun/2027
+supported with accessing and
+utilizing services and livelihoods
+(Number of people) CRI
+       New Internally displaced              0                  Jun/2023                                        0           15-May-2024     2,600          Jun/2027
+       persons supported with
+       accessing and utilizing services
+       and livelihoods - Female
+       (Number of people) CRI
+
+
+
+
+                                                                                                                                                                      Page 13
+          The World Bank
+          Rural and Small Towns Water Security Project (P173518)
+
+
+
+
+       New Internally displaced            0       Jun/2023                              0     15-May-2024    3,430      Jun/2027
+       persons supported with
+       accessing and utilizing services
+       and livelihoods - Youth
+       (Number of people) CRI
+New People in host communities             0       Jun/2023                              0     15-May-2024    14,650     Jun/2027
+supported with accessing and
+utilizing services and livelihoods
+(Number of people) CRI
+       New People in host                  0       Jun/2023                              0     15-May-2024    7,325      Jun/2027
+       communities supported with
+       accessing and utilizing services
+       and livelihoods - Female
+       (Number of people) CRI
+       New People in host                  0       Jun/2023                              0     15-May-2024    9,660      Jun/2027
+       communities supported with
+       accessing and utilizing services
+       and livelihoods - Youth
+       (Number of people) CRI
+Revise Functioning multiuse solar         0.00     Jun/2021        0.00   15-May-2024   0.00   04-Dec-2024      30       Jun/2027
+water points & mini-systems built
+under the project . (Number)
+Revise Functioning dispersed water        0.00     Jun/2021        0.00   15-May-2024   20     04-Dec-2024    400.00     Jun/2027
+points with hand pumps built by the
+project (Number)
+Revise Household receiving safely         0.00     Jun/2021        0.00   15-May-2024   0.00   04-Dec-2024   20,000.00   Jun/2027
+managed sanitation services under
+the project in rural areas (Number)
+Revise Number of participatory District   0.00     Jun/2021        0.00   15-May-2024   0.00   04-Dec-2024    88.00      Jun/2027
+WASH annual plans that reflect
+contributions/views of community
+representatives with at least one-
+third of female participants
+(Number)
+
+
+                                                                                                                                    Page 14
+          The World Bank
+          Rural and Small Towns Water Security Project (P173518)
+
+
+
+
+Revise Number of districts with local     0.00                Jun/2021    0.00            15-May-2024   0.00           04-Dec-2024   22.00         Jun/2027
+units for monitoring and supervision
+of water supply and sanitation
+services established, trained and
+reporting with at least one-third of
+female members (Number)
+Component 3: Institutional and Project Management Support
+           Indicator Name                         Baseline                    Actual (Previous)            Actual (Current)            Closing Period
+                                         Result              Month/Year   Result              Date      Result                Date   Result       Month/Year
+Revise People benefiting from actions      0                  Jun/2021                                    0           15-May-2024     160          Jun/2027
+to expand and enable economic
+opportunities (Number of people)
+CRI
+       Revise People benefiting from       0                  Jun/2021                                    0           15-May-2024     120          Jun/2027
+       actions to expand and enable
+       economic opportunities -
+       Female (Number of people)
+       CRI
+       Revise People benefiting from       0                  Jun/2021                                    0           15-May-2024     80           Jun/2027
+       actions to expand and enable
+       economic opportunities -
+       Youth (Number of people)
+       CRI
+New Women WASH entrepreneurs               0                  Jun/2021                                    0           15-May-2024     50           Jun/2027
+provided with business development
+grants and training under the Project
+(Number of people)
+       New Women WASH                      0                  Jun/2021                                    0           15-May-2024     50           Jun/2027
+       entrepreneurs provided with
+       business development grants
+       and training under the Project
+       - Female (Number of
+       people)
+
+
+
+                                                                                                                                                              Page 15
+          The World Bank
+          Rural and Small Towns Water Security Project (P173518)
+
+
+
+
+       New Women WASH                      0            Jun/2021                                               0                15-May-2024    25           Jun/2027
+       entrepreneurs provided with
+       business development grants
+       and training under the Project
+       - Youth (Number of people)
+Revise People benefiting from actions      0            Jun/2021                                               0                15-May-2024    100          Jun/2027
+to expand women’s participation in
+decision-making (Number of people)
+CRI
+       Revise People benefiting from       0            Jun/2021                                               0                15-May-2024    50           Jun/2027
+       actions to expand women’s
+       participation in decision-
+       making - Youth (Number of
+       people) CRI
+Revise Developed and implemented         0.00           Jun/2021                 0.00   15-May-2024          0.00               04-Dec-2024   3.00          Jun/2027
+instruments to improve inclusive,
+participatory, decentralized planning,
+implementation and monitoring of
+WASH investments and services
+(Number)
+Component 4: Contingent Emergency Response Component (CERC) Revised
+           Indicator Name                                Baseline                                     Actual (Current)                          Closing Period
+                                         Result                     Month/Year            Result                         Date                 Result       Month/Year
+New Water supply system afected by         0                         Jun/2023               0                      15-May-2024                 43           Dec/2024
+Cyclone Freddy restored (Number)
+       New Of which primary systems        0                         Jun/2023               0                      15-May-2024                 12           Dec/2024
+       (Number)
+       New Of which secondary              0                         Jun/2023               0                      15-May-2024                 31           Dec/2024
+       systems (Number)
+New Dispersed water points with hand       0                         Jun/2023               0                      15-May-2024                 100          Dec/2024
+pumps afected by Cyclone Freddy
+restored (Number)
+
+
+
+                                                                                                                                                                       Page 16
+         The World Bank
+         Rural and Small Towns Water Security Project (P173518)
+
+
+
+
+New Households benefiting from slabs   0                  Jun/2023   0   15-May-2024   16,650   Dec/2024
+to restore toilets (Number)
+
+
+
+
+                                                                                                           Page 17
+
