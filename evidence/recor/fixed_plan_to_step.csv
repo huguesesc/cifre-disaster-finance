@@ -1,0 +1,14 @@
+reference,cohort,baseline_planned_signing,step_signed,days_after_baseline_target,days_after_first_positive_month_last_disbursement_field,amount_committed_usd,wb_contract_number,link_status
+RW-RTDA-431877-CW-DIR,direct_selection,2024-08-18,2025-05-16,271,164,9468391.22,1856812,exact
+RW-RTDA-431882-CW-DIR,direct_selection,2024-08-18,2025-04-26,251,144,2142688.04,1836739,exact
+RW-RTDA-431889-CW-DIR,direct_selection,2024-08-18,2025-04-14,239,132,1522280.07,1836771,exact
+RW-RTDA-431897-CW-DIR,direct_selection,2024-08-18,2025-05-14,269,162,2218492.04,1839765,exact
+RW-RTDA-431902-CW-DIR,direct_selection,2024-08-18,2025-05-12,267,160,1564556.78,1836768,exact
+RW-RTDA-431908-CW-DIR,direct_selection,2024-08-18,2025-04-11,236,129,2134881.24,1836914,exact
+RW-RTDA-431912-CW-DIR,direct_selection,2024-08-18,,,,,,unmatched
+RW-RTDA-431915-CW-DIR,direct_selection,2024-08-18,2025-04-11,236,129,1975229.45,1836763,exact
+RW-RTDA-431917-CW-DIR,direct_selection,2024-08-18,2025-04-11,236,129,2320802.21,1836766,exact
+RW-RTDA-431923-CW-DIR,direct_selection,2024-08-18,2025-10-08,416,309,8445912.34,1868570,exact
+RW-RTDA-460194-CW-RFB,cancelled_apr_2025,,,,,,,unmatched
+RW-RTDA-460237-CW-RFB,cancelled_apr_2025,,,,,,,unmatched
+RW-RTDA-460249-CW-RFB,cancelled_apr_2025,,,,,,,unmatched

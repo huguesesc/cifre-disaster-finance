@@ -1,0 +1,434 @@
+Public Disclosure Authorized
+
+
+                                               The World Bank                                                      Implementation Status & Results Report
+                                               Mozambique Digital Acceleration Project (P176459)
+
+
+
+                               Mozambique Digital Acceleration Project (P176459)
+
+                               EASTERN AND SOUTHERN AFRICA | Mozambique | IBRD/IDA | Investment Project Financing (IPF) | FY 2023 | Seq No: 6 |
+                               Archived on 27-Jun-2025 | ISR04766
+
+
+
+                               1. OBJECTIVE
+Public Disclosure Authorized
+
+
+
+
+                                1.1 Development Objective
+                                  Original Development Objective (Approved as part of Approval package on 15-Jul-2022)
+                                  To increase digital adoption and inclusion, and to support selected foundations for accelerated digital transformation
+                                  Has the Development Objective been changed since Board Approval of the Project Objective?
+
+                                  No
+
+
+                               2. COMPONENTS
+Public Disclosure Authorized
+
+
+
+
+                                Name
+                                Component 1: Digital Access and Inclusion:(Cost 90,000,000.00)
+
+                                Component 2: Foundations for Accelerated Digital Transformation:(Cost 50,000,000.00)
+
+                                Component 3: Project Management, Institutional Coordination and Citizen Engagement:(Cost 10,000,000.00)
+
+                                Component 4: Contingent Emergency Response Component:(Cost 50,000,000.00)
+
+
+                               3. OVERALL RATINGS
+
+                                Name                                                 Previous                          Current
+Public Disclosure Authorized
+
+
+
+
+                                Progress towards achievement of PDO                  Moderately Satisfactory          Moderately Satisfactory
+
+                                Overall Implementation Progress (IP)                 Moderately Satisfactory          Moderately Unsatisfactory
+
+                                Overall Risk Rating                                  Substantial                      Substantial
+
+
+
+
+                               4. KEY ISSUES & STATUS
+
+
+                                4.1 Implementation Status and Key Decisions
+
+
+                                Jun 27, 2025                                                                                                      Page 1 of 11
+               The World Bank                                                       Implementation Status & Results Report
+               Mozambique Digital Acceleration Project (P176459)
+
+
+
+  The Mozambique Digital Acceleration Project, approved in July 2022, is now three years into implementation and has
+  disbursed 36% of total project funds, most of which followed the activation of the Contingency Emergency Response
+  Component (CERC) in response to the devastation caused by Cyclone Freddy in the spring of 2023. The project is currently
+  in the process of launching its priority activities, including connectivity investments in rural areas and educational
+  institutions, digital inclusion initiatives, provision of IT equipment for various target groups, and technical assistance on
+  cybersecurity.
+
+
+
+
+5. SYSTEMATIC OPERATIONS RISK-RATING TOOL
+
+                                                    Rating at Approval    Last Approved Rating
+Risk Category                                       Approval Package -    ISR Seq. 05 - 19 Dec     Proposed Rating
+                                                    15 Jul 2022           2024
+
+Political and Governance                            Moderate             Substantial             Substantial
+
+Macroeconomic                                       Substantial          Moderate                Moderate
+
+Sector Strategies and Policies                      Substantial          Substantial             Moderate
+
+Technical Design of Project or Program              Substantial          Substantial             Moderate
+
+Institutional Capacity for Implementation and
+                                                    Moderate             Substantial             Substantial
+Sustainability
+
+Fiduciary                                           Substantial          High                    High
+
+Environment and Social                              Substantial          Substantial             Substantial
+
+Stakeholders                                        Substantial          Substantial             Moderate
+
+Overall                                             Substantial          Substantial             Substantial
+
+
+
+
+Jun 27, 2025                                                                                                       Page 2 of 11
+                  The World Bank                                                                                               Implementation Status & Results Report
+                  Mozambique Digital Acceleration Project (P176459)
+
+
+
+     6. RESULTS
+
+
+      6.1 PDO Indicators by PDO Outcomes
+
+
+     To expand digital adoption and inclusion
+                                                    Baseline                  Actual (Previous)                Actual (Current)                  Closing Period
+                Indicator Name
+                                              Value        Month/Year        Value           Date            Value            Date            Value        Month/Year
+                                       0                       Jul/2022                                 0                 20-Jun-2025 1,550,000             Jun/2028
+                                           Comments on                    The project measures access across three categories: New Access, Inferred (Indirect) Access,
+     People using broadband
+                                           achieving targets              and Enhanced Access. New Access refers to people and institutions directly benefiting from
+     internet (new use) (Number
+                                                                          project-financed activities such as connectivity for schools, universities, TVETs, and
+     of people) CRI
+                                                                          Community Multimedia Centers; expansion into rural areas through new telecom towers;
+                                                                          and distribution of digital devices.
+               People using            0                       Jul/2022                                 0                 20-Jun-2025 790,500               Jun/2028
+               broadband internet
+               (new use) - Female
+               (Number of people)
+               CRI
+               People using            0                       Jul/2022                                 0                 20-Jun-2025 542,500               Jun/2028
+               broadband internet
+               (new use) - Youth
+               (Number of people)
+               CRI
+                                       0                       Jul/2022                                 0                 20-Jun-2025 2,700,000             Mar/2028
+     People using broadband
+                                           Comments on                    Inferred Access captures new users who are able to connect as a result of improved
+     internet (inferred use)
+                                           achieving targets              affordability driven by policy and regulatory reforms, as well as those supported through
+     (Number of people) CRI
+                                                                          digital literacy initiatives that expand usage.
+
+
+Jun 27, 2025                                                                                                                                              Page 3 of 11
+                   The World Bank                                                                                                  Implementation Status & Results Report
+                   Mozambique Digital Acceleration Project (P176459)
+
+
+
+               People using              0                       Jul/2022                                    0                20-Jun-2025 1,377,000              Jun/2028
+               broadband internet
+               (inferred use) - Female
+               (Number of people)
+               CRI
+               People using              0                       Jul/2022                                    0                20-Jun-2025 945,000                Jun/2028
+               broadband internet
+               (inferred use) - Youth
+               (Number of people)
+               CRI
+     People using broadband              0                       Jul/2022                                    0                20-Jun-2025 3,400,000              Jun/2028
+     internet (enhanced use)                 Comments on                     Enhanced Access refers to existing users who now benefit from lower prices and improved
+     (Number of people) CRI                  achieving targets               service quality due to sector reforms supported by the project.
+               People using              0                       Jul/2022                                    0                20-Jun-2025 1,734,000              Jun/2028
+               broadband internet
+               (enhanced use) -
+               Female (Number of
+               people) CRI
+               People using              0                       Jul/2022                                    0                20-Jun-2025 1,190,000              Jun/2028
+               broadband internet
+               (enhanced use) - Youth
+               (Number of people)
+               CRI
+                                         0.00                Jun/2023       0.00             31-Oct-2024 0.00                 20-Jun-2025 8,300,000.00            Jul/2028
+                                             Comments on                     Number of unique mobile broadband subscribers (3G and above, using GSMA definition)
+     People provided with new or
+                                             achieving targets               divided by the total population (UN Population Division projections).
+     enhanced access to
+     broadband internet
+     (Number)
+                                                                            In July-August 2022, GSMA released a major update of its dataset which significantly impacted
+                                                                            this indicator: while unique subscribers were previously calculated at country level as a subset
+Jun 27, 2025                                                                                                                                                   Page 4 of 11
+                  The World Bank                                                                                                 Implementation Status & Results Report
+                  Mozambique Digital Acceleration Project (P176459)
+
+
+
+                                                                        of the total population, the new method shifted to look at population growth separately
+                                                                        across two age group subsets (5-17 and 18+). According to GSMA, the updated estimates
+                                                                        allow to determine SIM ownership more accurately. On average at continental level, this
+                                                                        means that the new estimates are lower than previously reported (33% vs 37% previously
+                                                                        reported in 2021). At country level, Mozambique is one of the countries most affected by this
+                                                                        update (-10%).
+                                                                        To avoid confusion with the newly added corporate indicator on broadband access, this
+                                                                        indicator will be removed during the next project restructuring.
+               People provided with    0.00                Jun/2023     0.00               31-Oct-2024 0.00               20-Jun-2025 3,400,000.00          Jul/2028
+               new or enhanced          Comments on                      Share of female adult population with an active broadband internet subscription. Baseline
+               access to broadband      achieving targets                data to be collected (estimated present value based on the gender gap in other digital
+               internet (female)                                         dimensions, e.g. Internet use, GSMA data.)
+               (Percentage)
+     Beneficiaries obtaining a         0.00                Jun/2022     0.00               31-Oct-2024 0.00                 20-Jun-2025 20,000.00                Jul/2028
+     certificate in digital literacy    Comments on                      Number of beneficiaries obtaining a certificate in digital literacy after completing digital skills
+     under the project (Number)         achieving targets                trainings under the project
+               Of which female         0.00                Jun/2022     0.00               31-Oct-2024 0.00                 20-Jun-2025 12,000.00                Jul/2028
+               beneficiaries            Comments on                      Number of female beneficiaries obtaining a certificate in digital literacy
+               (Number)                 achieving targets
+                                       0.00                Jun/2022     0.00               31-Oct-2024 0.00                 20-Jun-2025 12,000.00                Jul/2028
+               Of which under age 25
+                                        Comments on                      Number of beneficiaries under 25 obtaining a certificate in digital literacy
+               (Number)
+                                        achieving targets
+     To support selected foundations for accelerated digital transformation
+                                                    Baseline                    Actual (Previous)                Actual (Current)                   Closing Period
+                Indicator Name
+                                              Value        Month/Year          Value           Date           Value             Date             Value        Month/Year
+     Civil servants in MDAs/public     20.00               Jun/2022     20.00              31-Oct-2024 20.00                31-Oct-2024 22.00                    Jul/2028
+     institutions connected to          Comments on                      Percentage of civil servants in government offices, schools, hospitals, etc., connected to
+     broadband internet services        achieving targets                internet
+     (Percentage)
+Jun 27, 2025                                                                                                                                                  Page 5 of 11
+                   The World Bank                                                                                                Implementation Status & Results Report
+                   Mozambique Digital Acceleration Project (P176459)
+
+
+
+     Students benefitting from            0.00                Jun/2022     0.00               31-Oct-2024 0.00              20-Jun-2025 15,000.00              Jul/2028
+     new or improved access to             Comments on                      Number of students in secondary schools, higher education institutions or TVETs benefitting
+     learning thanks to digital            achieving targets                from new or improved access to learning thanks to digital technologies
+     technologies (Number)
+                                          0.00                Jun/2022     0.00               31-Oct-2024 0.00              20-Jun-2025 7,000.00              Jun/2027
+               Of which female
+                                           Comments on                      Number of female students benefitting from new or improved access to learning thanks to
+               students (Number)
+                                           achieving targets                digital technologies
+
+
+
+      6.2 Intermediate Results Indicators by Components
+
+
+     Component 1: Digital Access and Inclusion
+                                                       Baseline                    Actual (Previous)              Actual (Current)                  Closing Period
+                Indicator Name
+                                                 Value        Month/Year          Value           Date           Value          Date             Value        Month/Year
+                                          1.33                Jun/2022     0.78               31-Oct-2024 0.78              31-Oct-2024 0.77                   Jul/2028
+                                           Comments on                      Retail price of mobile broadband sub-basket, prepaid handset-based, 1 GB (3G and above),
+     Retail price of 1 GB per              achieving targets                in US$.
+     month of pre-paid mobile
+     data (Amount(USD))
+                                                                           https://www.cable.co.uk/mobiles/worldwide-data-pricing/
+
+               Retail price of 1 GB per   6.98                             2.13                           2.13                            2.00
+               month of pre-paid           Comments on                      Retail price of mobile broadband sub-basket, prepaid handset-based, 1 GB (3G+), as a
+               mobile data as a            achieving targets                percentage of GNI per capita
+               percentage of monthly
+               GNI per capita
+               (Percentage)
+                                          0.00                Jun/2022     0.00               31-Oct-2024 0.00              20-Jun-2025 200.00                 Jul/2028
+
+
+Jun 27, 2025                                                                                                                                                Page 6 of 11
+                  The World Bank                                                                                                 Implementation Status & Results Report
+                  Mozambique Digital Acceleration Project (P176459)
+
+
+
+     Villages, previously with no        Comments on                      Number of villages provided with enhanced mobile cellular coverage under the project
+     mobile broadband coverage,          achieving targets
+     connected to
+     telecommunications and
+     broadband networks under
+     the project (Number)
+     Private sector investment          0.00                Jun/2022     0.00               31-Oct-2024 0.00                20-Jun-2025 50,000,000.00          Jul/2028
+     leveraged in response to            Comments on                      Private sector investment in digital infrastructure and services leveraged in response to
+     schemes deployed under the          achieving targets                project supported activities
+     project (Amount(USD))
+     Newly built or upgraded            0.00                Jun/2022     0.00               31-Oct-2024 0.00                20-Jun-2025 90.00                  Jul/2028
+     infrastructure that is resilient    Comments on                      Newly built and upgraded infrastructure under the project subject to quality standards,
+     to climate relate shocks and        achieving targets                including compliance with requirements for disaster response and climate change mitigation
+     follows energy efficiency and                                        (to be elaborated in bidding documents)
+     renewable energy standards
+     (Percentage)
+     Beneficiaries able to own a        0.00                Jun/2022     0.00               31-Oct-2024 0.00                20-Jun-2025 300,000.00             Jul/2028
+     broadband compatible                Comments on                      Number of beneficiaries of the device asset financing scheme. Devices include smartphones,
+     device through the project          achieving targets                laptops, tablets or other internet-connected device
+     (Number)
+                                        0.00                Jun/2022     0.00               31-Oct-2024 0.00                20-Jun-2025 175,000.00             Jul/2028
+               Of which female
+                                         Comments on                      Female beneficiaries benefitting from the device affordability scheme under the project
+               (Number)
+                                         achieving targets
+     Beneficiaries accessing skills     0.00                Jun/2022     0.00               31-Oct-2024 0.00                20-Jun-2025 30,000.00              Jul/2028
+     training schemes under the          Comments on                      Number of beneficiaries benefiting from the digital skills trainings
+     project (Number)                    achieving targets
+     Component 2: Foundations for Accelerated Digital Transformation
+                                                     Baseline                    Actual (Previous)               Actual (Current)                   Closing Period
+                Indicator Name
+                                               Value        Month/Year          Value           Date           Value            Date             Value        Month/Year
+
+Jun 27, 2025                                                                                                                                                Page 7 of 11
+                 The World Bank                                                                                                Implementation Status & Results Report
+                 Mozambique Digital Acceleration Project (P176459)
+
+
+
+     Number of individuals             0.00                Jun/2022     182.00             31-Oct-2024 222.00             20-Jun-2025 500.00                Jul/2028
+     trained on cybersecurity           Comments on                      Number of individuals trained on cybersecurity skills and awareness under the project
+     under the project (Number)         achieving targets
+     Number of educational             0.00                Jun/2022     0.00               31-Oct-2024 0.00               20-Jun-2025 500.00                Jul/2028
+     institutions using digital         Comments on                      Number of educational institutions using digital technologies for improved learning thanks
+     technologies for improved          achieving targets                to connectivity and/or equipment and digital tools supported under the project
+     learning (Number)
+     Existing telecommunications       0.00                Jun/2023     0.00               31-Oct-2024 0.00               20-Jun-2025 9.00                 Jun/2028
+     regulations revised to             Comments on                      Existing telecommunications regulations by INCM revised to incorporate cybersecurity
+     incorporate cybersecurity          achieving targets                obligations/standards either through the issuance of a decree or through revisions to the
+     obligations/standards                                               regulations
+     (Number)
+     Reduction in average time to      0.00                Jun/2023     0.00               31-Oct-2024 0.00               20-Jun-2025 25.00                Jun/2028
+     recover from an incident by        Comments on                      The percentage of reduction in downtime for a given period to recover from a cyber
+     the national Computer              achieving targets                incident, captured through the sectoral CIRTS supported by the project
+     Security Incident Response
+     Team (Percentage)
+                                       No                  Jun/2023     No                 31-Oct-2024 No                 20-Jun-2025 Yes                  Jun/2028
+     Establishment of the Data
+                                        Comments on                      Establishment of the DPO
+     Protection Office (Yes/No)
+                                        achieving targets
+     Component 3: Project Management, Institutional Coordination and Citizen Engagement
+                                                    Baseline                    Actual (Previous)               Actual (Current)                Closing Period
+               Indicator Name
+                                              Value        Month/Year          Value           Date           Value           Date           Value        Month/Year
+     Grievances registered related     0.00                Jun/2022     100.00             31-Oct-2024 100.00             20-Jun-2025 100.00                Jul/2028
+     to delivery of project benefits    Comments on                      Percentage of grievances responded to and/or resolved within the stipulated service
+     addressed within the               achieving targets                standards for response time
+     stipulated service standards
+     for response times
+     (Percentage)
+
+Jun 27, 2025                                                                                                                                             Page 8 of 11
+                 The World Bank                                                                                             Implementation Status & Results Report
+                 Mozambique Digital Acceleration Project (P176459)
+
+
+
+     Component 4: Contingent Emergency Response Component
+                                                   Baseline                    Actual (Previous)             Actual (Current)               Closing Period
+               Indicator Name
+                                             Value        Month/Year       Value              Date       Value             Date          Value        Month/Year
+     Repair and improvement of        0.00                Jun/2023     2,984             15-May-2024 2,999             20-Jun-2025 1,700.00            Jun/2025
+     road carriageway and              Comments on                      Kms of road reconstructed and enhanced under the CERC of the project
+     construction of hydraulic         achieving targets
+     structures (Kilometers)
+
+
+
+
+Jun 27, 2025                                                                                                                                         Page 9 of 11
+               The World Bank                                                               Implementation Status & Results Report
+               Mozambique Digital Acceleration Project (P176459)
+
+
+
+   7. DATA ON FINANCIAL PERFORMANCE
+
+
+   7.1 Cumulative Disbursements
+
+
+
+
+   7.2 Disbursements (by loan)
+
+
+   Loan/Credit/TF      Status         Original    Revised       Cancelled      Disbursed        Undisbursed           % Disbursed
+
+   IDA-71820           Effective       200.00      202.52           0.00           71.50              129.70                35.54%
+
+
+
+   7.3 Key Dates (by loan)
+
+
+  Loan/Credit/TF        Status       Approval         Signing               Effectiveness         Orig. Closing   Rev. Closing
+
+  IDA-71820             Effective   15-Jul-2022       26-Aug-2022           08-Nov-2022           31-Jul-2028     31-Jul-2028
+
+
+   8. KEY DATES
+
+Jun 27, 2025                                                                                                             Page 10 of 11
+               The World Bank                                              Implementation Status & Results Report
+               Mozambique Digital Acceleration Project (P176459)
+
+
+
+
+   Key Events                                                Planned                Actual
+
+   Approval                                                  15-Jul-2022            15-Jul-2022
+
+   Effectiveness                                             08-Nov-2022            08-Nov-2022
+
+   Mid-Term Review No. 01                                    04-Aug-2025            26-May-2025
+
+   Operation Closing/Cancellation                            31-Jul-2028
+
+
+   9. RESTRUCTURING HISTORY
+
+   Restructuring Level 2 Approved on 27-Jun-2023
+
+   10. ASSOCIATED OPERATION(S)
+
+   There are no associated operations
+
+
+
+
+Jun 27, 2025                                                                                            Page 11 of 11
+

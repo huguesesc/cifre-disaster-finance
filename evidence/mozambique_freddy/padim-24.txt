@@ -1,0 +1,653 @@
+Public Disclosure Authorized
+
+
+
+
+                               7
+Public Disclosure Authorized
+
+
+
+
+                               Ministério de Transportes e Logística
+                               - MTL
+
+                                   Projecto de    Aceleração                   Digital   de
+Public Disclosure Authorized
+
+
+
+
+                                   Moçambique (PADIM)
+
+
+                                   Relatório de Auditoria Financeira
+
+                                   Para o ano findo a 31 de Dezembro de 2024
+Public Disclosure Authorized
+
+
+
+
+                                                                                              0
+
+                               Audit.Tax. Accounting.Advisory
+                                                              ÍNDICE
+
+
+
+
+DECLARAÇÃO DE RESPONSABILIDADES DA DIRECÇÃO .................................................. 2
+
+Os agentes de financiamento e implementação ................................................................. 3
+
+Visão geral do empréstimo .................................................................................................... 4
+
+Objectivos do projecto ............................................................................................................ 4
+
+RELATÓRIO DO AUDITOR INDEPENDENTE ........................................................................ 5
+
+Introdução ................................................................................................................................ 5
+
+Âmbito do trabalho .................................................................................................................. 5
+
+Relatório e resumo dos resultados ....................................................................................... 5
+
+RELATÓRIO SOBRE AS DEMONSTRAÇÕES FINANCEIRAS ............................................... 6
+
+Demonstração de Recebimentos e Pagamentos Consolidado ........................................ 10
+
+Demonstração de Uso de Fundos por Componentes ....................................................... 14
+
+NOTAS ÀS DEMONSTRAÇÕES FINANCEIRAS ................................................................... 15
+
+
+
+
+                                                                                                                                           1
+Introdução
+
+Os agentes de financiamento e implementação
+
+O Banco Mundial é uma instituição financeira, sediada na cidade de Washington (Estados Unidos), que realiza
+
+diversos aportes transacionais, com destaque para empréstimos em dinheiro, principalmente para países em
+
+desenvolvimento. Esta organização tem um papel fundamental no financiamento de políticas publicas e obras de
+
+infraestruturas de diversos países, que recorrem aos empréstimos financeiros oferecidos pela instituição em
+
+condições vantajosas quando comparadas ao sector privado.
+
+
+Existem especialmente quatro categorias de produtos financeiros utilizados em Moçambique, e na maioria dos
+
+países beneficiários da IDA na África Subsariana, da seguinte forma:
+
+
+            Investiment Project Financing (IPF): fornece financiamento aos governos para actividades que criem
+
+             as infraestruturas físicas e sociais necessárias para reduzir a pobreza e criar desenvolvimento
+
+             sustentável;
+
+            Multiphase Programmatic Approach (MPA): permite que os países estruturem um envolvimento
+
+             longo, grande ou complexo como um conjunto de operações ligadas menores (ou fases), ao abrigo
+
+             de um mesmo programa;
+
+            Development Policy Financing (DPF): fornece apoio orçamental aos governos para as reformas
+
+             políticas e institucionais através de financiamentos orçamentais gerais não-consignados que sujeitos
+
+             aos próprios processos e sistemas de execução do país beneficiário.
+
+            Program-for-Results Financing (PforR): introduzido em 2012 liga o desenvolvimento dos fundos do
+
+             Banco Mundial diretamente à entrada de resultados definidos, ajudando os países a melhorar a
+
+             concepção e implementação dos seus próprios programas de desenvolvimento e a alcançar
+
+             resultados duradouros, reforçando suas intuições, seus sistemas e aumentando a sua capacidade.
+
+
+O Governo de Moçambique (GdM) através do Ministério dos Transportes e Logística – MTL, está a levar a cabo o
+
+Projecto de Aceleração Digital de Moçambique por um período de 6 anos, avaliado em SDR 148.800.000,
+
+equivalentes a USD 200.000.000, aprovados e financiados pelo Banco Mundial através do Acordo de Financiamento
+
+(CREDIT NUMBER 7182-MZ), assinado a 26 de Agosto de 2022.
+
+
+
+
+                                                                                                               3
+Os fundos são canalizados pelo Banco Mundial para uma conta bancária designada do Projecto aberta junto do
+
+Banco de Moçambique.
+
+
+
+
+Visão geral do empréstimo
+
+
+ Número do crédito                          7182-MZ
+ Montante do Empréstimo                     (SDR) 148,800,000 | USD 200.000.000
+ Desembolsado                               (SDR) 48,732,000 | USD 65.500.000
+ Instrumento de empréstimo                  IPF - Financiamento de Projetos de Investimento
+ Tipo de empréstimo                         IDA - IDA Credit
+ Mutuário Registado                         Ministério das Finanças
+ Data de assinatura                         28 de Agosto de 2022
+ Data efectiva                              08 de Novembro de 2022
+ Prazo do empréstimo                        38 Anos
+ Período de carência                        6 Anos
+
+
+
+
+Objectivos do projecto
+
+
+O objectivo geral do desenho e implementação do Projecto de Aceleração Digital de Moçambique é aumentar a
+
+adoção e inclusão digital, e apoiar fundações selecionadas para uma transformação digital acelerada. Este projeto
+
+tem quatro componentes, nomeadamente:
+
+
+Componente 1 - Acesso e Inclusão Digital: Fornecimento de apoio para expandir o acesso e a inclusão digital, para
+
+que os cidadãos possam beneficiar da revolução digital e ser social e economicamente incluídos através do acesso
+
+às tecnologias digitais.
+
+
+Componente 2 - Bases para uma Transformação Digital acelerada: fornecimento de apoio para construir as bases
+
+digitais críticas, a economia e os empregos do futuro.
+
+
+Componente 3 – Gestão do projeto, coordenação institucional e engajamento cidadão: Fornecimento de apoio às
+
+funções de gestão e implementação do projecto, bem como ao reforço da capacidade de coordenação e gestão.
+
+
+Componente 4 – Resposta de emergência contingente: Fornecimento de resposta imediata a uma crise de
+
+emergência elegível, conforme necessário.
+
+
+
+
+                                                                                                               4
+RELATÓRIO DO AUDITOR INDEPENDENTE
+
+
+Introdução
+
+
+NEXIA Mozambique foi contratada pelo Ministério dos Transportes e Logística – MTL para realizar uma auditoria
+
+financeira às contas do Projecto de Aceleração Digital de Moçambique para o ano findo a 31 de Dezembro de 2024.
+
+
+
+
+Âmbito do trabalho
+
+O âmbito da auditoria financeira é realizar uma auditoria de acordo com as Normas Internacionais de Auditoria, a
+
+fim de expressar uma opinião sobre se as Demonstrações Financeiras para o exercício findo em 31 de dezembro
+
+de 2024 foram preparadas, em todos os aspectos materialmente relevantes, de acordo com as bases contabilísticas
+
+adoptada pela entidade.
+
+
+Adicionalmente, avaliar o desenho dos controlos internos sobre os fluxos das transacções chave e confirmar se os
+
+controlos estiveram efectivamente operacionais durante o ano, bem como avaliar se os recebimentos e
+
+pagamentos estão em conformidade com os Termos dos Acordos, Leis e Regulamentos relevantes para o projecto,
+
+com a devida atenção à economia e eficiência, e exclusivamente para os fins para os quais o financiamento foi
+
+outorgado – Acordo de Financiamento entre a Republica de Moçambique e a International Development
+
+Association, rubricado aos 28 de Agosto de 2022, com referência CREDIT NUMBER 7182-MZ.
+
+
+
+Relatório e resumo dos resultados
+
+O nosso relatório é apresentado como segue:
+
+
+       Auditoria das demonstrações financeiras – O nosso relatório para o exercício findo em 31 de dezembro
+        de 2024 contém uma opinião não qualificada.
+
+       Avaliação dos controles internos do projeto – O nosso relatório indica que existem algumas deficiências
+        vistas no decurso do nosso trabalho que são tratadas em carta separada (Carta das recomendações).
+
+
+
+
+                                                                                                              5
+Ministério dos Transportes e Logística - MTL
+“Projecto de Aceleração Digital de Moçambique”
+                     Notas às demonstrações Financeiras para o ano findo a 31 de Dezembro de 2024
+                                                              (Montantes expressos em US dólares)
+NOTAS ÀS DEMONSTRAÇÕES FINANCEIRAS
+
+
+1. PRINCIPAIS POLÍTICAS CONTABILISTICAS
+
+
+a) Base contabilística
+
+
+O princípio fundamental para o relato financeiro do projeto é o regime de caixa puro, segundo o qual
+as receitas e despesas são reconhecidos quando o respectivo montante tiver sido, respectivamente,
+recebido ou pago no período a que se refere.
+
+
+Foram também observadas as normas de gestão financeira aplicadas no Estado Moçambicano e normas
+do Banco Mundial, incluindo os Termos dos Acordos, Leis e Regulamentos relevantes para o projecto,
+com a devida atenção à economia e eficiência, e exclusivamente para os fins para os quais o
+financiamento foi outorgado – Acordo de Financiamento entre a Republica de Moçambique e o Banco
+Mundial, representado pelo International Development Association, rubricado aos 26 de Agosto de
+2022, com referência CREDIT NUMBER 7182-MZ.
+
+
+Nestes termos, aplica-se ao projecto as directrizes do Banco Mundial e o previsto nas seguintes Leis:
+
+
+   Lei nº 9/2002, de 13 de fevereiro, que cria o sistema de administração financeira do Estado, Lei nº
+    14/2020, de 23 de Dezembro, que estabelece os princípios e normas de organização e
+    funcionamento do Sistema de Administração Financeira do Estado, abreviadamente designado por
+    SISTAFE.
+   Lei nº 14/2014, de 14 de Agosto, alterada e republicada pela Lei nº8 /2015, de 6 de Outubro, que
+    aprova a Lei da Organização, Funcionamento e Processo da Secção de Contas Publicas do Tribunal
+    Administrativo.
+   Diploma Ministerial nº 181/2013 de 14 de outubro, que Actualiza o Manual de Administração
+    Financeira e Procedimentos Contabilísticos, abreviadamente designado MAF, e revoga o Diploma
+    Ministerial n.º 169/2007, de 31 de Dezembro,
+   Decreto nº 79/2022 de 30 de Dezembro que aprova o Regulamento de Contratação de Empreitadas
+    de Obras Públicas, Fornecimento de Bens e Prestação de Serviços ao Estado.
+
+
+
+
+b) Base de preparação das demonstrações financeiras
+
+
+A demonstração de recebimentos e pagamentos foi preparada com base nos registos contabilísticos,
+os quais são feitos e mantidos no software de contabilidade PHC e Excel, observando o regime de
+caixa puro.
+
+
+
+
+                                                                                                    15
+Ministério dos Transportes e Logística - MTL
+“Projecto de Aceleração Digital de Moçambique”
+                     Notas às demonstrações Financeiras para o ano findo a 31 de Dezembro de 2024
+                                                              (Montantes expressos em US dólares)
+c) Moeda funcional e Moeda de apresentação
+
+
+A moeda funcional e de reporte do projecto é o Dólar Norte-Americano (USD). Os fundos são recebidos
+em uma conta designada aberta junto do Banco de Moçambique (BdM) em moeda estrangeira (USD).
+Em regra geral, as transações são realizadas em Meticais e pagas através da conta designada (USD)
+ao câmbio em vigor no BdM na data da transação. Existem, no entanto, alguns pagamentos efectuados
+através de uma conta bancária em MZN, também aberta junto do Banco de Moçambique com o número
+5457519017, para outras receitas e despesas da instituição.
+
+
+
+
+d) Receitas recebidas
+Compreendem os fundos recebidos na conta designada provenientes do Banco Mundial. Encontram-se
+ainda representados na rubrica de receitas recebidas o montante dos pagamentos directos efectuados
+pelo Banco Mundial.
+
+
+
+
+e) Despesas
+Consistem em pagamentos de bens, serviços e remunerações necessárias para a prossecução das
+actividades do projecto. Estas são registadas nos livros do projecto logo que são pagas através da conta
+designada ou pagamentos directos.
+Os pagamentos directos são efectuados apenas a pedido do Ministério dos Transportes e Logística –
+MTL e mediante aprovação do Banco Mundial. Estes, estão sujeitos, em todos os aspectos, aos termos
+e condições do acordo de financiamento.
+
+
+
+
+f) Saldo em bancos
+Os saldos finais apresentados na nota 3 representam os saldos das contas bancárias do projecto abertas
+junto do Banco de Moçambique a 31 de Dezembro de 2023 de acordo com os registos contabilísticos
+reconciliados com os extractos bancários à mesma data.
+
+
+
+
+g) Activos imobilizados
+Os activos imobilizados são classificados como bens de capital e registados como despesa no período
+da sua aquisição.
+
+
+
+
+                                                                                                     16
+Ministério dos Transportes e Logística - MTL
+“Projecto de Aceleração Digital de Moçambique”
+                     Notas às demonstrações Financeiras para o ano findo a 31 de Dezembro de 2024
+                                                              (Montantes expressos em US dólares)
+2. Mudanças nas políticas contabilísticas, estimativas e erros
+
+
+Reexpressão de erros do período anterior
+
+
+As principais políticas contabilísticas aplicadas na preparação das demonstrações financeiras acima
+resumidas, foram consistentemente aplicadas a todos os exercícios apresentados, com excepção dos
+erros de períodos anteriores, que, levaram a unidade de gestão do projecto a ajustar as demonstrações
+financeiras do exercício de 2023, conforme descrito a seguir.
+
+Natureza e motivo da reexpressão
+
+No exercício de 2024, o Ministério dos Transportes e Logística – MTL (“Projecto de Aceleração Digital
+de Moçambique”) identificou a necessidade de ajustar as demonstrações financeiras do projecto
+relativas ao exercício findo a 31 de Dezembro de 2023, para incorporar o desembolso e uso do fundo
+de USD 50.000.000 alocado ao “CERC - Resposta às emergências contingentes “.
+
+
+No âmbito do pedido formulado pelo governo de Moçambique para a activação e uso do fundo previsto
+para a componente de “CERC - Resposta às emergências contingentes “, o Banco Mundial aprovou a
+realocação de USD 150.000.000 para responder ao Tropical Freddy, com efeitos a partir de 28 de Abril
+de 2023, nos termos da carta datada de 03 de Maio de 2023. Desse montante, USD 50.000.000 foram
+realocados nos fundos do projecto PADIM, o que veio a efetivar-se através de um pagamento directo
+(feito pelo Banco Mundial) para as contas da ANE – Administração Nacional de Estradas a 20 de Junho
+de 2023. Sucede-se que, na preparação das contas do projecto PADIM referentes ao exercício de 2023,
+não foram incluídos o desembolso e uso do fundo alocado ao CERC.
+
+
+Destarte, a coordenação do projecto entendeu, com base na informação disponível, que a não
+representação do desembolso e uso do fundo de USD 50.000.000 alocado ao CERC, representa erro
+nas demonstrações financeiras, tal como disposto no parágrafo 5 da NIC 8 – Políticas contabilísticas,
+alterações de estimativas e erros, pelo que foram corrigidos retrospectivamente e o comparativo
+devidamente ajustado.
+
+
+
+
+                                                                                                  17
+Ministério dos Transportes e Logística - MTL
+“Projecto de Aceleração Digital de Moçambique”
+                     Notas às demonstrações Financeiras para o ano findo a 31 de Dezembro de 2024
+                                                              (Montantes expressos em US dólares)
+3. Recebimentos
+
+
+Os valores desembolsados pelo Banco Mundial para o ano de 2024 podem ser apresentadas como
+segue:
+
+                                                               Original currency              USD
+                                                                               2024
+
+ Conta Designada - MTL (USD)                              a)        14 000 000         14 000 000
+ Conta Designada - MTL (MZN)                              b)           968 353             15 305
+ Pagamentos Directos                                                         -                  -
+ Total                                                             14 968 353         14 015 305
+
+
+
+a) Recebimentos durante o Ano
+
+                                                               Original currency              USD
+                                                                               2024
+ TRF MN- 29/04/2024                                                   5 000 000          5 000 000
+ TRF MN- 20/06/2024                                                   9 000 000          9 000 000
+
+ Total de recebimentos                                            14 000 000          14 000 000
+
+
+
+
+b) Devoluções recebidas e outras receitas
+
+                                                               Original currency              USD
+ Data                                                                          2024
+ 24/01/24                                                                 42 000               663
+ 31/01/24                                                                 14 000               221
+ 05/10/24                                                                182 470             2 884
+ 05/10/24                                                                182 470             2 884
+ 05/10/24                                                                182 470             2 884
+ 05/10/24                                                                182 470             2 884
+ 05/10/24                                                                182 470             2 884
+
+ Total                                                                968 353              15 305
+
+Trata-se de devoluções de ajudas de custos não efectivadas, no entanto, contabilizadas como custo na
+conta Designada - MTL (USD)
+
+
+
+
+                                                                                                 18
+Ministério dos Transportes e Logística - MTL
+“Projecto de Aceleração Digital de Moçambique”
+                     Notas às demonstrações Financeiras para o ano findo a 31 de Dezembro de 2024
+                                                              (Montantes expressos em US dólares)
+4. Saldo final em bancos
+
+
+Os saldos em bancos a 31 de Dezembro de 2024 apresentam-se da seguinte forma:
+
+                                                        Original currency      USD        Original currency      USD
+
+ Saldo final                                                         2024                              2023
+
+
+ MTL - 5457601007 - Banco de Moçambique USD                  11 048 453      11 048 453           797 918        797 918
+ MTL - 5457519017 - Banco de Moçambique MZN                     272 777          4 311              58 000             917
+ ANE - 4158601021 - Banco de Moçambique USD (a)   (a)         6 887 317       6 887 317        49 987 116      49 987 116
+ Total                                                      18 208 547      17 940 081        50 843 034      50 785 951
+
+
+
+(a) Conta bancária usada pertencente a ANE, aberta para a gestão dos fundos do CERC - Resposta às
+    emergências contingentes. Para além da gestão dos USD 50.000.000 recebidos do projecto PADIM,
+    esta conta é usada também para receber e administrar outros fundos destinados ao CERC -
+    Resposta às emergências contingentes, mas provenientes de outros projectos. Desse modo, o saldo
+    aqui apresentado não corresponde ao saldo da conta, mas sim o saldo dos USD 50.000.000
+    recebidos do PADIM.
+
+
+
+
+                                                                                                                        19
+Ministério dos Transportes e Logística - MTL
+“Projecto de Aceleração Digital de Moçambique”
+                                                                                      Notas às demonstrações Financeiras para o ano findo a 31 de Dezembro de 2024
+                                                                                                                               (Montantes expressos em US dólares)
+5. Pagamentos
+5.1. Componente 1 - Acesso e Inclusão Digital
+
+
+                                                                            Conta designada     Pagamentos directos       Conta designada CERC         Total
+
+
+
+ Ambiente propiciador para investimentos, inclusão e resiliência digitais            132 924                          -                          -      132 924
+ - $7,5 milhões
+ Conectividade e acesso digital rural - $42,5 milhões                                221 829                          -                          -      221 829
+ Iniciativas de inclusão digital - 40 milhões                                              -                          -                          -            -
+ Total                                                                              354 753                           -                          -       354 753
+
+
+
+
+5.2. Componente 2 - Bases para uma Transformação Digital acelerada
+
+
+                                                                            Conta designada     Pagamentos directos       Conta designada CERC         Total
+
+
+
+ Infraestrutura núcleos de serviços digitais para o Governo e sector                2 068 165                         -                          -     2 068 165
+ privado - $65 milhões
+ Governança e protecção de dados, prontidão à nuvem e segurança                      403 653                          -                          -      403 653
+ cibernética 15 milhões
+ Adopção de tecnologia digital e desenvolvimento de habilidades no                    94 834                          -                          -       94 834
+ sector de educação 22 milhões
+ Total                                                                            2 566 651                           -                                2 566 651
+
+
+
+
+                                                                                                                                                                  20
+Ministério dos Transportes e Logística - MTL
+“Projecto de Aceleração Digital de Moçambique”
+                                                                       Notas às demonstrações Financeiras para o ano findo a 31 de Dezembro de 2024
+                                                                                                                (Montantes expressos em US dólares)
+5.3. Componente 3: Gestão de Projectos, Coordenação Institucional e Engajamento do Cidadão
+
+
+
+                                                                      Conta designada       Pagamentos directos       Conta designada CERC        Total
+
+
+
+
+ Gestão de Projectos, Coordenação Institucional e Engajamento do               839 971                            -                          -     839 971
+ Cidadão
+ Total                                                                        839 971                             -                                 839 971
+
+
+
+
+5.4. Componente 4: Respostas a emergências contingentes
+
+
+
+
+                                                                      Conta designada       Pagamentos directos       Conta designada CERC        Total
+
+
+
+ CERC - Reposição e reparação de danos nas ruas, pontes, e redes de                     -                                       43 099 800       43 099 800
+ drenagens
+ Total                                                                                  -                         -                              43 099 800
+
+
+
+
+                                                                                                                                                             21
+Ministério dos Transportes e Logística - MTL
+“Projecto de Aceleração Digital de Moçambique”
+                                                                                     Notas às demonstrações Financeiras para o ano findo a 31 de Dezembro de 2024
+                                                                                                                              (Montantes expressos em US dólares)
+6.   Notas por categoria
+6.1. Serviços “não consultoria”
+
+
+ Descrição                                                                            Conta designada           Conta MZN           CERC               Total
+                                                                                                                                                                      -
+  Ambiente propiciador para investimentos, inclusão e resiliência digitais - $7,5
+                                                                                                 132 872                       -                  -           132 872
+ milhões
+ Conectividade e acesso digital rural - $42,5 milhões                                            137 879                       -                  -           137 879
+ Iniciativas de inclusão digital - 40 milhões                                                                                                                       -
+ Infraestrutura núcleos de serviços digitais para o Governo e sector privado - $65
+                                                                                                 253 172                       -                  -           253 172
+ milhões
+ Governança e protecção de dados, prontidão à nuvem e segurança cibernética 15
+                                                                                                 361 244             10 323                       -           371 567
+ milhões
+ Adopção de tecnologia digital e desenvolvimento de habilidades no sector de
+                                                                                                  94 834                       -                  -            94 834
+ educação 22 milhões
+ Gestão de Projectos, Coordenação Institucional e Engajamento do Cidadão                         182 112                       -                  -           182 112
+ CERC - Reposição e reparação de danos nas ruas, pontes, e redes de drenagens                              -                   -          136 119             136 119
+ Total                                                                                        1 162 113             10 323                136 119        1 308 555
+
+
+
+6.2. Custos operacionais
+
+
+ Descrição                                                                           Conta designada           Conta MZN           CERC               Total
+                                                                                                                                                                  -
+ Ambiente propiciador para investimentos, inclusão e resiliência digitais - $7,5
+                                                                                                    52                     -                  -                 52
+ milhões
+ Conectividade e acesso digital rural - $42,5 milhões                                                  6                   -                  -                  6
+ Iniciativas de inclusão digital - 40 milhões                                                                                                                    -
+ Infraestrutura núcleos de serviços digitais para o Governo e sector privado - $65
+                                                                                                   204                     -                  -                204
+ milhões
+ Governança e protecção de dados, prontidão à nuvem e segurança cibernética 15
+                                                                                                    85                     1                  -                 86
+ milhões
+ Adopção de tecnologia digital e desenvolvimento de habilidades no sector de
+                                                                                                                                                                  -
+ educação 22 milhões
+ Gestão de Projectos, Coordenação Institucional e Engajamento do Cidadão                        105 579                37                     -           105 617
+ CERC - Reposição e reparação de danos nas ruas, pontes, e redes de drenagens                         -                 -                   302               302
+ Total                                                                                         105 926                 38                   302          106 266
+
+
+
+                                                                                                                                                                  22
+Ministério dos Transportes e Logística - MTL
+“Projecto de Aceleração Digital de Moçambique”
+                                                                                           Notas às demonstrações Financeiras para o ano findo a 31 de Dezembro de 2024
+                                                                                                                                    (Montantes expressos em US dólares)
+6.3. Serviços de Consultoria
+
+
+ Descrição                                                                                   Conta designada      Conta MZN                 CERC                 Total
+                                                                                                                                                                     -
+ Ambiente propiciador para investimentos, inclusão e resiliência digitais - $7,5 milhões                     -              -                   -                    -
+ Conectividade e acesso digital rural - $42,5 milhões                                                  69 452               -                   -               69 452
+ Iniciativas de inclusão digital - 40 milhões                                                                                                                        -
+ Infraestrutura núcleos de serviços digitais para o Governo e sector privado - $65
+                                                                                                                                                                     -
+ milhões
+ Governança e protecção de dados, prontidão à nuvem e segurança cibernética 15
+                                                                                                       32 000               -                   -               32 000
+ milhões
+ Adopção de tecnologia digital e desenvolvimento de habilidades no sector de
+                                                                                                                                                                     -
+ educação 22 milhões
+ Gestão de Projectos, Coordenação Institucional e Engajamento do Cidadão                              445 141           1 549                   -              446 690
+                                                                                                                                                                     -
+ Total                                                                                               546 593           1 549                    -             548 142
+
+
+
+
+6.4. Bens
+
+
+ Descrição                                                                                   Conta designada      Conta MZN                 CERC                 Total
+                                                                                                                                                                     -
+ Conectividade e acesso digital rural - $42,5 milhões                                                  14 491               -                   -               14 491
+ Infraestrutura núcleos de serviços digitais para o Governo e sector privado - $65
+                                                                                                     1 711 596              -                   -            1 711 596
+ milhões
+ Gestão de Projectos, Coordenação Institucional e Engajamento do Cidadão                              105 552               -                   -              105 552
+ CERC - Reposição e reparação de danos nas ruas, pontes, e redes de drenagens                                -              -              12 995               12 995
+ Total                                                                                             1 831 640                -             12 995            1 844 635
+
+
+
+
+                                                                                                                                                                    23
+
